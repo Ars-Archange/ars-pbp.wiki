@@ -11,7 +11,7 @@ Ars MAgica
 * [[grogs|The grogs]]
 
 
-To propose a Character sheet, Edit this page to add a page entry like the ones below (link should have the format : //test-sheetX|Character sheet proposal X//)
+To propose a Character sheet, Edit this page to add a page entry like the ones below (link should have the format : _test-sheetX|Character sheet proposal X_)
 Then create your template proposition.
 
 * [[test-sheet1|Character sheet proposal 1]]
