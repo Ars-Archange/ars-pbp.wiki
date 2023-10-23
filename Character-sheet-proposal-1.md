@@ -1,10 +1,10 @@
-| Name             |                |       | Age (apparent)    |                        |                | 0           |             | Player   |  |
-| ---------------- | -------------- | ----- | ----------------- | ---------------------- | -------------- | ----------- | ----------- | -------- |  |
-| House            | Ex Miscellanea |       | Age (Actual)      |                        |                | 28          |             | Saga     |  |
-| Religion         |                |       | Birth year        |                        |                | 1192        |             | Covenant |  |
-| Gender           | M              |       | Current year      |                        |                | 1220        |             | Tribunal |  |
-|                  |                |       |                   |                        |                |             |             |          |  |
-| Warping          | 0              |       | Decrepitude       |                        |                | Personality |             | | |
+| Name             |                |       | Age (apparent)    |                        |                | 0           |             | Player   |  
+| ---------------- | -------------- | ----- | ----------------- | ---------------------- | -------------- | ----------- | ----------- | -------- |  
+| House            | Ex Miscellanea |       | Age (Actual)      |                        |                | 28          |             | Saga     |  
+| Religion         |                |       | Birth year        |                        |                | 1192        |             | Covenant |  
+| Gender           | M              |       | Current year      |                        |                | 1220        |             | Tribunal |  
+|                  |                |       |                   |                        |                |             |             |          |  
+| Warping          | 0              |       | Decrepitude       |                        |                | Personality |             | | 
 | Warping Effects: |                |       | Ageing Effects:   |                        |                |             | 0           | 0        |
 |                  |                |       |                   |                        |                |             | 0           | 0        |
 |                  |                |       |                   |                        |                |             | 0           | 0        |
@@ -26,10 +26,14 @@
 
 
 | Virtues                |       
+| ---              |
 | Hermetic Magus, Diedne |
+|0 |
 
 | Flaws |       
-| |
+| ---              |
+|0 |
+|0 |
 
 
                 
