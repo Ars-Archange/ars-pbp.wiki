@@ -10,23 +10,32 @@ At its very heart, an imposing structure of weathered stone stood tall and proud
 
 **Boons**
 * Aura x 2 (minor)
+
 * Conscious space (major)
+
   The forest is the resting place of many druids and started to grow some form of consciousness aver the time...
 * Mystery boon to be discovered
 
 
 **Hooks**
 * Uncontrolled portal (minor)
+
 The Diedne of old arrived here from Hibernia. Unfortunately, no one knows how they did it. But maybe the portal can be found and reoppened...
+
 * Dark Secret (minor)
+
 The members of this covenant follow the cult of Diedne. They'd be all Dead if someone were to learn this.
 * Pagan (Major)
+
 Most of the covenant inhabitants are Pagans, following the cult of Diedne. They know better than to advertise it but their lack of basic christian knowledge can Sometme cause unwanted attention. 
 * Faery Court (minor)
+
 There is a cave nearby that leads to some hidden faery valley. The covenant charter forbid to even get close to it but sometime, something go out and wander next to the covenant's valley...
 * Vis Salary (minor)
+
 There is a vis payment system based on what actions are made for the covenant. 
 * Hermetic politics
+
 In the provençal tribunal, favors for vote, resources of access to a good summa are common. The old mages made a lot of these kind of arrangements and now you all owe a debt to 3 covenant. But also are owed one from 3 other covenants...
 
 
