@@ -20,7 +20,8 @@
 
 ++ Abilities
 
-|~ Ability |~ Speciality |~ Start XP |~ Game XP |~ Score |~ XP ||~ Comment |
+|Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
+|---|---|---|---| --|---|---|
 | Occitan | Provençal | native |  | 5 | - | - |
 | Latin | Hermetic | 50 | - | 4 | - | - |
 
