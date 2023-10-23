@@ -21,13 +21,14 @@
 ++ Abilities
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
-|---|---|---|---| --|---|---|
+|---|---|---|---|---|---|---|
 | Occitan | Provençal | native |  | 5 | - | - |
 | Latin | Hermetic | 50 | - | 4 | - | - |
 
 ++ Arts
 
-|~ Ability |~ Start XP |~ Game XP |~ Score |~ XP |~ Comment |
+| Ability | Start XP | Game XP | Score | XP | Comment |
+|---|---|---|---|---|---|
 | Creo |  15 |  | 5 | - | - |
 
 ++ Spells
