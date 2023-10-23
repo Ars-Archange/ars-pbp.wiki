@@ -8,7 +8,7 @@ Ars MAgica
 
 * [[Mages|The Mages]]
 * [[Companions|The Companions]]
-* [[Grogs|The grogs]]
+* [[Grogs|The Grogs]]
 
 
 To propose a Character sheet, Edit this page to add a page entry like the ones below (link should have the format : _test-sheetX|Character sheet proposal X_)
