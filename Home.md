@@ -3,6 +3,9 @@ Ars MAgica
 * [[Setting]]
 * [[covenant|The Covenant]]
 
+
+***
+
 * [[mages|The Mages]]
 * [[companions|The Companions]]
 * [[grogs|The grogs]]
