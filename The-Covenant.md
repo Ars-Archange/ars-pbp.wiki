@@ -13,7 +13,7 @@ At its very heart, an imposing structure of weathered stone stood tall and proud
 
 * Conscious space (major)
 
-  The forest is the resting place of many druids and started to grow some form of consciousness aver the time...
+The forest is the resting place of many druids and started to grow some form of consciousness aver the time...
 * Mystery boon to be discovered
 
 
@@ -34,7 +34,7 @@ There is a cave nearby that leads to some hidden faery valley. The covenant char
 * Vis Salary (minor)
 
 There is a vis payment system based on what actions are made for the covenant. 
-* Hermetic politics
+* Hermetic politics (minor)
 
 In the provençal tribunal, favors for vote, resources of access to a good summa are common. The old mages made a lot of these kind of arrangements and now you all owe a debt to 3 covenant. But also are owed one from 3 other covenants...
 
