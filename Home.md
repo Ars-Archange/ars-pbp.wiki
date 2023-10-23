@@ -2,7 +2,7 @@ Ars MAgica
 
 [[Setting]]
 
-[covenant|The Covenant]]
+[[covenant|The Covenant]]
 
 
 
@@ -18,9 +18,7 @@ To propose a Character sheet, Edit this page to add a page entry like the ones b
 Then create your template proposition.
 
 * [[test-sheet1|Character sheet proposal 1]]
-
 * [[test-sheet2|Character sheet proposal 2]]
-
 * [[test-loke|Character sheet proposal by loke]] (Keep it simple)
 
 
