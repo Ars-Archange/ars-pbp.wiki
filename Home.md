@@ -2,15 +2,19 @@ Ars MAgica
 
 [[Setting]]
 
-[[covenant|The Covenant]]
+
+Game is set in the [[Provençal tribunal|tribunal]].
+
+The [[covenant]] name is XXX.
 
 
+The most important members of the covenant are :
 
-[[Mages|The Mages]]
+[[The Mages|mages]]
 
-[[Companions|The Companions]]
+[[The Companions|companions]]
 
-[[Grogs|The Grogs]]
+[[The Grogs|grogs]]
 
 
 To propose a Character sheet, Edit this page to add a page entry like the ones below (link should have the format : _test-sheetX|Character sheet proposal X_)
