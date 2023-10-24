@@ -38,7 +38,7 @@ Supernatural Nuisance
 ###  Abilities
 
 |Ability|Speciality|Score|XP|Comment|
-|---|---|---|---|---|---|---|
+|---|---|---|---|---|
 | Area Lore: Massif Central | animals | 1 | 5 | - |
 | Area Lore: Montpellier | hiding places | 1 | -
 | Artes Liberales | ceremonial magic | 1 | 5 | - |
