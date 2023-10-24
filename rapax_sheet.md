@@ -6,7 +6,7 @@
 
  Age : 31
 
- Born : 1189
+ Born : 1169
 
  Confidence : 1 (3)
 
