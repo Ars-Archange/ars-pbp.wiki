@@ -1,0 +1,5 @@
+The Provençal Tribunal, a vast expanse encompassing all the Covenants in the South of France, stands as a formidable bastion of order and organization. Here, little room remains for hedge traditions and other obscure perils that occasionally threatened the Order.
+
+However, the Tribunal's peripheral code, unlike the Peripheral Code, governing many other regions under the Order's influence, bore a distinctive character of unruliness. This chaos stems from the deeply ingrained practice of inter-Covenant favors and exchanges, rendering some rules practically unenforceable. After all, what purpose did a decree serve when everyone indebted to you for a favor would willingly sway the tide in your favor, no matter the circumstances?
+
+As a result, the chief Quaesitor has a Herculean task at hand during Tribunal sessions, one that demanded all their wit and determination, as they sought to maintain decorum and ward off the encroachment of corruption, lest the delicate equilibrium of the Provençal Tribunal be disrupted.
