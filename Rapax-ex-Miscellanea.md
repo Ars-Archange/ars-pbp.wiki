@@ -15,25 +15,25 @@
 
 * The Gift*
 * Hermetic Magus*
-Shapeshifter*
-Minor Magical Focus (Self transformation)*
-Short-Ranged Magic*
-Affinity with Animal
-Affinity with Corpus
-Animal Ken
-Diedne Magic
-Inoffensive to Animals
-Lightning Reflexes
-Puissant Brawl
-Secondary Insight
-Tough
-Unbound Tongue
-Compassionate(minor)
-Deficient Intellego
-Hedge Wizard
-Poor Student
-Reckless(minor)
-Supernatural Nuisance
+* Shapeshifter*
+* Minor Magical Focus (Self transformation)*
+* Short-Ranged Magic*
+* Affinity with Animal
+* Affinity with Corpus
+* Animal Ken
+* Diedne Magic
+* Inoffensive to Animals
+* Lightning Reflexes
+* Puissant Brawl
+* Secondary Insight
+* Tough
+* Unbound Tongue
+* Compassionate(minor)
+* Deficient Intellego
+* Hedge Wizard
+* Poor Student
+* Reckless(minor)
+* Supernatural Nuisance
 
 ###  Abilities
 
