@@ -2,7 +2,7 @@
 
  Characteristics : Int +2, Per +1, Com -1, Pre 0, Sta +2, Str 0, Dex 0, Qik +1
 
- Personality Traits : Compassionate +3, Animalistic +1, Curious +2
+ Personality Traits : Compassionate +3, Animalistic +1, Reckless +2
 
  Age : 31
 
@@ -67,10 +67,10 @@
 | Muto | 10 | 55 | - |
 | Perdo | 3 | 7 | - |
 | Rego | 5 | 15 | - |
-| Animal | 14 | x | - |
+| Animal | 14 | 105 | - |
 | Aquam | 0 | 0 | - |
 | Auram | 0 | 0 | - |
-| Corpus | 14 | x | - |
+| Corpus | 14 | 105 | - |
 | Herbam | 5 | 15 | - |
 | Ignem | 0 | 0 | - |
 | Imaginem | 0 | 0 | - |
@@ -79,7 +79,18 @@
 | Vim | 0 | 0 | - |
 
 ###  Spells
+| Spell | Arts | Level | Comments |
+|---|---|---|---|
+| True Rest of the Injured Brute | Creo Animal | 20 | ArM5 p117 |
+| Form of the Great Hunter | Muto Animal | 10 | - |
+| The Beast's Stony Hide | Muto Animal | 20 | - |
+| Assume the Perfection of the Great Beast | Muto Animal  | 30 | - |
+| Gift of Leo | Muto Corpus | 20 | Req: Animal |
+| Cloak of Black Feathers | Muto Corpus | 30 | Req: Animal. ArM5 p131 |
+| To Run With the Pack | Muto Corpus | 35 | Req: Animal |
+| Clothe the Naked Form | Creo Herbam | 10 | Magi of Hermes p 58 |
 
 ### Equipment
+Woolen and fur robes, a nice set of fur robe, survival supplies
 
 ###  Advancement log
