@@ -2,7 +2,9 @@
 
 (Player: Bartomeus / Fat Viking 66) 
 
-![Bartomeus ex Bonisagus 1200](https://github.com/Ars-Archange/ars-pbp/assets/148808780/99b5039c-50a6-4d8a-b20c-edea935c02d6)
+<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/99b5039c-50a6-4d8a-b20c-edea935c02d6" width="500" />
+
+Bartomeus in 1200
 
 Note: Under Construction
 
