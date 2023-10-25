@@ -50,12 +50,6 @@ Note: Up to Gauntlet
 
 ###  Abilities
 
-|Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
-|---|---|---|---|---|---|---|
-| Occitan | Provençal | native |  | 5 | - | - |
-| Latin | Hermetic | 50 | - | 4 | - | - |
-
-
 Abilities | Specialty | Score | XP Total | Early Childhood (45) | Early Life (1 year 15) | Apprentice (240 + 60) | Post Gauntlet | Game XP | Comments
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Total |   |   | 185 | 45 | 15 | 125 | 0 |   |  
@@ -80,15 +74,6 @@ Academic Abilities |   |   | 0 |   |   |   |   |   |  
 Artes   Liberales | Ritual Magic | 1 | 5 |   |   | 5 |   |   |  
 Latin | Hermetic Usage | 4 | 50 |   |   | 50 |   |   |  
 Philosophiae | Ritual Casting | 1 | 5 |   |   | 5 |   |   |  
-
-
-
-</body>
-
-</html>
-
-
-
 
 
 ###  Arts
