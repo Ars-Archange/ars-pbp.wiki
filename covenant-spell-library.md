@@ -1,4 +1,5 @@
 |Name|Arts|Level|Base|Range|Duration|Target|Comment|
+|---|---|---|---|---|---|---|---|
 |Purification of the festering wound|CrCo|20|4|Touch|Moon|Ind||
 |Restoration of the defiled body|CrCo|25|20|Touch|Mom|Ind|Ritual|
 |Intuition of the forest|InHe|10|1|Touch|Sun|Group||
