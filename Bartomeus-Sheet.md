@@ -6,7 +6,7 @@ Note: Under Construction
 
  Characteristics : Int +3, Per +2, Com 0, Pre 0, Sta +1, Str -2, Dex 0, Qik 0
 
- Personality Traits : TBD
+ Personality Traits : +6 Curious +3 Reckless +3 Glutton 
 
  Age : TBD
 
