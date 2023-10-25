@@ -5,7 +5,7 @@
 <tr><td>In</td><td>The power of Knowledge</td><td>Summa</td><td>12</td><td>18</td><td>Latin</td></tr>
 <tr><td>Mu</td><td>Alfredo le vert's journey</td><td>Summa</td><td>15</td><td>17</td><td>Latin</td></tr>
 <tr><td>Mu</td><td>Transferring Control</td><td>Tractatus</td><td>11</td><td></td><td>Latin</td></tr>
-<tr><td>Pe</td><td>Magic Combat Technics</td><td>Summa</td><td>12</td><td>16</td><td>Latin</td></tr>
+<tr><td>Pe</td><td>Magic Combat Techniques</td><td>Summa</td><td>12</td><td>16</td><td>Latin</td></tr>
 <tr><td>Re</td><td>Imperium</td><td>Summa</td><td>15</td><td>15</td><td>Latin</td></tr>
 <tr><td>Re</td><td>Mercurian Magic</td><td>Tractatus</td><td>11</td><td></td><td>Latin</td></tr>
 <tr><td>An</td><td>Mundane, Faerie and magic bestiaries</td><td>Summa</td><td>13</td><td>13</td><td>Latin</td></tr>
