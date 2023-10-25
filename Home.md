@@ -5,7 +5,7 @@ Ars MAgica
 
 Game is set in the [[Provençal tribunal|tribunal]].
 
-The [[covenant]] name is XXX.
+The [[covenant]] name is Cantus Arborum.
 
 
 The most important members of the covenant are :
