@@ -1,6 +1,6 @@
 <html><body>
 
-<table><thead><tr><th>Art/skill</th><th>Title</th><th>Type</th><th>Quality</th><th>Level</th></tr></thread><tbody>
+<table><thead><tr><th>Art/skill</th><th>Title</th><th>Type</th><th>Quality</th><th>Level</th><th>Language</th></tr></thread><tbody>
 <tr><td>Cr</td><td>The Source of life</td><td>Summa</td><td>13</td><td>15</td><td>Latin</td></tr>
 <tr><td>In</td><td>The power of Knowledge</td><td>Summa</td><td>12</td><td>18</td><td>Latin</td></tr>
 <tr><td>Mu</td><td>Alfredo le vert's journey</td><td>Summa</td><td>15</td><td>17</td><td>Latin</td></tr>
