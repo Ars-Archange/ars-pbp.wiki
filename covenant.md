@@ -38,7 +38,7 @@ There is a vis payment system based on what actions are made for the covenant.
 
 In the provençal tribunal, favors for vote, resources of access to a good summa are common. The old mages made a lot of these kind of arrangements and now you all owe a debt to 3 covenant. But also are owed one from 3 other covenants...
 
-
+[[Library|covenant-library]]
 
 
 
