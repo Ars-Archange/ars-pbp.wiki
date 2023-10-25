@@ -5,5 +5,7 @@ List of the covenant's mages :
 
 [[Rapax ex Miscellanea|rapax_sheet]] a shape-shifting wild magus
 
+[[Bartomeus ex Bonisagus|bartomeus sheet]] a Bonisagus Archaeologist Seeker
+
 
 
