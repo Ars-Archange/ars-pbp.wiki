@@ -1,5 +1,9 @@
 # Lab for Fridlinus
 
+No lab improvements
+
+## Wishlist and Notes
+
 + Idyllic Surrouindings (free)
     + +2 Health +1 Aesthetics +1 He
 + Lesser Expansion (minor)
