@@ -19,7 +19,7 @@
 <tr><td>Artes Liberales</td><td>De las basas de las arts liberalas</td><td>Summa</td><td>14</td><td>3</td><td>Occitan</td></tr>
 <tr><td>Artes Liberales</td><td>De Inventione </td><td>Tractatus</td><td>10</td><td></td><td>Latin</td></tr>
 <tr><td>Artes Liberales</td><td>De Oratore</td><td>Tractatus</td><td>10</td><td></td><td>Latin</td></tr>
-<tr><td>Artes Liberales (astrology)</td><td rowspan=3>Tetrabiblos</td><td>Tractatus</td><td>11</td><td></td><td>Ancient Greek</td></tr>
+<tr><td>Artes Liberales (astrology)</td><td rowspan=3>Tetrabiblos<br></br>(1 season to read)</td><td>Tractatus</td><td>11</td><td></td><td>Ancient Greek</td></tr>
 <tr><td>Philosophiae</td><td>Tractatus</td><td>6</td><td></td><td></td></tr>
 <tr><td>Medicine</td><td>Tractatus</td><td>3</td><td></td><td></td></tr>
 <tr><td>Magic Theory</td><td>Magus Sententia</td><td>Summa</td><td>13</td><td>7</td><td>Latin</td></tr>
