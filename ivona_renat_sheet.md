@@ -33,7 +33,29 @@
 
 |Ability|Speciality|Score|XP|Comment|
 |---|---|---|---|---|
-| Area Lore: Montpellier | hiding places | 1 | -
+| Athletics | - | 2 | - | - |
+| Artes Liberales | musical theory | 2 | - | - |
+| Awareness | eavesdropping | 3 | - | - |
+| Bargain| - | 2 | - | - |
+| Brawl | dodge | 1 | - | - |
+| Carouse | - | 3 | - | - |
+| Charm | - | 3 | - | - |
+| Craft: Poetry | - | 4 | - | - |
+| Etiquette | - | 2 | - | - |
+| Folk Ken | - | 2 | - | - |
+| Guile | - | 3 | - | - |
+| Hunt | - | 1 | - | - |
+| Intrigue | - | 2 | - | - |
+| Language: Occitan | - | 5 | - | Native |
+| Language: Latin | - | 2 | - | - |
+| Music | - | 5 | - | - |
+| Profession: Troubador | - | 4 | - | - |
+| Second Sight | - | 2 | - | - |
+| Single Weapon | - | 2 | - | - |
+| Stealth | - | 1 | - | - |
+| Survival | - | 3 | - | - |
+| Theology | - | 1 | - | - |
+| Wilderness Sense | - | 3 | - | - |
 
 ### Equipment
 TBD
