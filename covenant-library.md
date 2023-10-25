@@ -27,29 +27,38 @@
 | Philosophiae                | De Consolatio Philosophiae                 | Tractatus | 11      |       | Latin         |
 
 
-<table>
-    <thead>
-        <tr>
-            <th>Layer 1</th>
-            <th>Layer 2</th>
-            <th>Layer 3</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td rowspan=4>L1 Name</td>
-            <td rowspan=2>L2 Name A</td>
-            <td>L3 Name A</td>
-        </tr>
-        <tr>
-            <td>L3 Name B</td>
-        </tr>
-        <tr>
-            <td rowspan=2>L2 Name B</td>
-            <td>L3 Name C</td>
-        </tr>
-        <tr>
-            <td>L3 Name D</td>
-        </tr>
-    </tbody>
-</table>
+<html><body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+<table><thead><tr><th>Art/skill</th><th>Title</th><th>Type</th><th>Quality</th><th>Level</th></tr></thread><tbody>
+--
+<tr><td>Cr</td><td>The Source of life</td><td>Summa</td><td>13</td><td>15</td></tr>
+<tr><td>In</td><td>The power of Knowledge</td><td>Summa</td><td>12</td><td>18</td></tr>
+<tr><td>Mu</td><td>Alfredo le vert's journey</td><td>Summa</td><td>15</td><td>17</td></tr>
+<tr><td>Mu</td><td>Transferring Control</td><td>Tractatus</td><td>11</td><td></td></tr>
+<tr><td>Pe</td><td>Magic Combat Technics</td><td>Summa</td><td>12</td><td>16</td></tr>
+<tr><td>Re</td><td>Imperium</td><td>Summa</td><td>15</td><td>15</td></tr>
+<tr><td>Re</td><td>Mercurian Magic</td><td>Tractatus</td><td>11</td><td></td></tr>
+<tr><td>An</td><td>Mundane, Faerie and magic bestiaries</td><td>Summa</td><td>13</td><td>13</td></tr>
+<tr><td>Aq</td><td>Beasts of the deep</td><td>Summa</td><td>14</td><td>14</td></tr>
+<tr><td>Co</td><td>From the dead to the living and vice versa</td><td>Summa</td><td>14</td><td>16</td></tr>
+<tr><td>He</td><td>Black heart of the silver tree</td><td>Summa</td><td>14</td><td>18</td></tr>
+<tr><td>He</td><td>Hibernian plants and trees</td><td>Tractatus</td><td>11</td><td></td></tr>
+<tr><td>Me</td><td>The torturer's 19 questions</td><td>Summa</td><td>11</td><td>15</td></tr>
+<tr><td>Te</td><td>Under our feet</td><td>Summa</td><td>13</td><td>13</td></tr>
+<tr><td>Vi</td><td>Charms of the primordial world</td><td>Summa</td><td>10</td><td>16</td></tr>
+<tr><td>Artes Liberales</td><td>De las basas de las arts liberalas</td><td>Summa</td><td></td><td></td></tr>
+<tr><td>Artes Liberales</td><td>De Inventione </td><td>Tractatus</td><td>10</td><td></td></tr>
+<tr><td>Artes Liberales</td><td>De Oratore</td><td>Tractatus</td><td>10</td><td></td></tr>
+<tr><td>Artes Liberales (astrology)</td><td>Tetrabiblos</td><td>Tractatus</td><td>11</td><td></td></tr>
+<tr><td>Philosophiae</td><td></td><td>Tractatus</td><td>6</td><td></td></tr>
+<tr><td>Medicine</td><td></td><td>Tractatus</td><td>3</td><td></td></tr>
+<tr><td>Magic Theory</td><td>Magus Sententia</td><td>Summa</td><td>13</td><td>7</td></tr>
+<tr><td>Magic Theory</td><td></td><td>Tractatus</td><td>11</td><td></td></tr>
+<tr><td>Magic lore</td><td>Elemental Creatures</td><td>Summa</td><td>11</td><td>5</td></tr>
+<tr><td>Philosophiae</td><td>De Consolatio Philosophiae</td><td>Tractatus</td><td>11</td><td></td></tr>
+</tbody></table>
+
+<!--EndFragment-->
+</body>
+</html>
