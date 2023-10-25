@@ -22,12 +22,10 @@
 * Affinity with Corpus
 * Animal Ken
 * Diedne Magic
+* Flexible Formulaic Magic
 * Inoffensive to Animals
-* Lightning Reflexes
 * Puissant Brawl
-* Secondary Insight
 * Tough
-* Unbound Tongue
 * Compassionate(minor)
 * Deficient Intellego
 * Hedge Wizard
