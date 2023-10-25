@@ -5,6 +5,5 @@ List of the covenant's mages :
 + [[Rapax ex Miscellanea|rapax_sheet]] a shape-shifting wild magus
 + [[Bartomeus ex Bonisagus|bartomeus sheet]] a Bonisagus Archaeologist Seeker
 + [Sylvain](Sylvain) of Merinita (Forest Lore)
-
-
++ [[Melursi ex Mescillenea|Melursi sheet]] a Bee King Necromancer
 
