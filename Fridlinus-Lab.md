@@ -1,6 +1,4 @@
----
-title: Lab for Fridlinus
----
+# Lab for Fridlinus
 
 + Idyllic Surrouindings (free)
     + +2 Health +1 Aesthetics +1 He
