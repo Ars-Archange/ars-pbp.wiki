@@ -1,6 +1,6 @@
 <!--
 ---
-title: Fridlinus of Merinita
+title: Sylvain of Merinita
 categories: PC
 ---
 -->
@@ -8,7 +8,7 @@ categories: PC
 **Note** Under construction
 
 Name
-: Fridlinus of Merinita
+: Sylvain of Merinita
 
 Characteristics
 : Int +2, Per +1, Pre +2, Com -1, Str -2, Sta +3, Dex -1, Qik -1
@@ -26,7 +26,7 @@ Confidence
 : 1 (3)
 
 Laboratory
-: [Fridlinus-Lab](Fridlinus-Lab)
+: [Sylvain-Lab](Sylvain-Lab)
 
 # Virtues and Flaws
 
@@ -118,7 +118,7 @@ Laboratory
 
 # Appearance
 
-Clad as a woodsman or hunter, Fridlinus does not stick much out with the grogs.  He is quite handsome, with brown hair and a serious expression to his face.  He is not unkind, but he rarely smiles.
+Clad as a woodsman or hunter, Sylvain does not stick much out with the grogs.  He is quite handsome, with brown hair and a serious expression to his face.  He is not unkind, but he rarely smiles.
 
 # Advancement Log
 
@@ -141,16 +141,16 @@ strong supporters.  Faerie magic had to them been only cover, and their heart ha
 always been in the nature mysteries.  In 1220 there is a handful of descendants of
 Diana, trying to blend into other lineages of House Merinita.
 
-## Fridlinus
+## Sylvain
 
-Fridlinus was born to a woodsman of small means in the outskirts of the Black Forest.
+Sylvain was born to a woodsman of small means in the outskirts of the Black Forest.
 Growing up in the woods, he was often left to his own devices, learning to find
 his own ways.  Venturing deeper into the forest he encountered several sites of
 power, and the floral spirits took an interest in his Gift.  His intuition of
 the forest grew, and he started on the path of Forest Lore even before he was 
 found by Deidre.
 
-Deidre is a mature magus two generations descended from Diana.  She took Fridlinus
+Deidre is a mature magus two generations descended from Diana.  She took Sylvain
 to the covenant of Fengheld, to train him in the tradition of Diana.   Even with
 great enthusiasm for the Merinita mysteries, each awakened a great curiosity about
 his lost heritage from Diedne.  What could his true ancestors do?  This became his

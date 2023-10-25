@@ -1,4 +1,4 @@
-# Lab for Fridlinus
+# Lab for Sylvain
 
 No lab improvements
 
