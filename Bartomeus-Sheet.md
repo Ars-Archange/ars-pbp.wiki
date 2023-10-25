@@ -1,8 +1,9 @@
 ### Bartomeus ex Bonisagus
 
 (Player: Bartomeus / Fat Viking 66)
+Note: Under Construction
 
- Characteristics : Int +3, Per +1, Com 0, Pre 0, Sta +1, Str -1, Dex 0, Qik 0
+ Characteristics : Int +3, Per +2, Com 0, Pre 0, Sta +1, Str -2, Dex 0, Qik 0
 
  Personality Traits : TBD
 
