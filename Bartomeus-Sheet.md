@@ -2,6 +2,8 @@
 
 (Player: Bartomeus / Fat Viking 66) 
 
+![Bartomeus ex Bonisagus 1200](https://github.com/Ars-Archange/ars-pbp/assets/148808780/99b5039c-50a6-4d8a-b20c-edea935c02d6)
+
 Note: Under Construction
 
 Note: Up to Gauntlet
