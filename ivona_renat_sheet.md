@@ -1,6 +1,6 @@
 # Renat L'Risolièr  | Ivona de Coste
 
- Characteristics : Int 0, Per +1, Pre +3, Com +2, Str -2, Sta -1, Dex +1, Qik 0
+ Characteristics : Int 0, Per +1, Pre +3, Com +3*, Str -2, Sta -1, Dex +1, Qik 0
 
  Personality Traits : Ambitious Dreamer +5, Romantic +2, Content -3
 
@@ -19,7 +19,8 @@
 * Free Expression
 * Inspirational | Prolific Artist?
 * Privileged Upbringing
-* Strong Faerie Blood
+* Second Sight *
+* Strong Faerie Blood (Nymph)
 * Well-Traveled
 * Wilderness Sense
 * Optimistic(major)
