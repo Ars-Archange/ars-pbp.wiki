@@ -15,7 +15,7 @@
 | Me                          | The torturer's 19 questions                | Summa     | 11      | 15    | Latin         |
 | Te                          | Under our feet                             | Summa     | 13      | 13    | Latin         |
 | Vi                          | Charms of the primordial world             | Summa     | 10      | 16    | Latin         |
-| Artes Liberales             | De las basas de las arts liberalas         | Summa     |         |       | Occitan       |
+| Artes Liberales             | De las basas de las arts liberalas         | Summa     | 14      |  3    | Occitan       |
 | Artes Liberales             | De Inventione                              | Tractatus | 10      |       | Latin         |
 | Artes Liberales             | De Oratore                                 | Tractatus | 10      |       | Latin         |
 | Artes Liberales (astrology) | Tetrabiblos                                | Tractatus | 11      |       | Ancient Greek |
