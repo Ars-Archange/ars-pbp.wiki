@@ -24,7 +24,7 @@ Confidence
 : 1 (3)
 
 Laboratory
-: [Fridlinus-lab]()
+: [Fridlinus-Lab]()
 
 # Virtues and Flaws
 
