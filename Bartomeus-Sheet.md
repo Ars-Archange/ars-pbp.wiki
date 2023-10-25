@@ -1,6 +1,6 @@
-### Bartomeus ex Bonisagus
+### Bartomeus ex Bonisagus  
 
-(Player: Bartomeus / Fat Viking 66)
+(Player: Bartomeus / Fat Viking 66) 
 
 Note: Under Construction
 
