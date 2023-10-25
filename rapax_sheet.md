@@ -4,11 +4,11 @@
 
  Personality Traits : Compassionate +3, Animalistic +1, Reckless +2
 
- Age : 31
-
+ Age : 31  
  Born : 1169
 
- Confidence : 1 (3)
+ Confidence : 1 (3)  
+ Warping : 1 (9)
 
 
 ###  Virtues and Flaws
