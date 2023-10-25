@@ -1,0 +1,10 @@
+|Name|Arts|Level|Base|Range|Duration|Target|Comment|
+|Purification of the festering wound|CrCo|20|4|Touch|Moon|Ind||
+|Restoration of the defiled body|CrCo|25|20|Touch|Mom|Ind|Ritual|
+|Intuition of the forest|InHe|10|1|Touch|Sun|Group||
+|Converse with plant and tree|InHe|25|15|Touch|Conc|Ind||
+|Book of images|CrIm|15|2|Touch|Ring|Circle|+1 moving images, +1 intricacy|
+|Separate the wheat from the chaff|In(Pe)Me|30|20|Touch|Mom|Ind|+1 (Pe) Allow to know if the Target is really motivated to devout her life to the cult. If not, the target just forget that the spell was casted|
+|Demon's eternal oblivion|PeVi|20|10|Voice|Mom|Ind|Demon loose 20 might|
+|Aegis of the Earth|ReVi|25|Spe|Touch|Year|Bound|Ritual|
+|Gather the essence of the Forest|ReVi|30|10|Touch|Mom|Group x 10|Like Gathering the essence of the beast, but for a whole forest|
