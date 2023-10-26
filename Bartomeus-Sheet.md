@@ -37,7 +37,7 @@ Current Year: Spring 1200
 * Affinity (Vim) (+1)
 * Faerie Blood (+1)
 * Faerie Sight (+1)
-* Skilled Parens (+1
+* Skilled Parens (+1)
 
 **Flaws**
 * Dark Secret (0)
