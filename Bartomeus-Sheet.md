@@ -22,6 +22,7 @@ Note: Up to Gauntlet
 
  Confidence : 1 (3)
 
+ Familiar : Gwydion
 
 ###  Virtues and Flaws
 
