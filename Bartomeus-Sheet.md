@@ -22,7 +22,7 @@ Note: Up to Gauntlet
 
  Confidence : 1 (3)
 
- Familiar : Gwydion
+ Familiar : [[Gwydion|Gwydion Sheet]]
 
 ###  Virtues and Flaws
 
