@@ -33,29 +33,30 @@
 
 |Ability|Speciality|Score|XP|Comment|
 |---|---|---|---|---|
-| Athletics | - | 2 | - | - |
-| Artes Liberales | musical theory | 2 | - | - |
-| Awareness | eavesdropping | 3 | - | - |
-| Bargain| - | 2 | - | - |
+| Area Lore: Montpellier | nobles | 2 | 15 | - |
+| Athletics | dancing | 2 | 15 | - |
+| Artes Liberales | musical theory | 2 | 15 | - |
+| Awareness | eavesdropping | 3 | 15 | - |
+| Bargain| lodgings | 2 | 15 | - |
 | Brawl | dodge | 1 | - | - |
-| Carouse | - | 3 | - | - |
-| Charm | - | 3 | - | - |
-| Craft: Poetry | - | 4 | - | - |
-| Etiquette | - | 2 | - | - |
-| Folk Ken | - | 2 | - | - |
-| Guile | - | 3 | - | - |
-| Hunt | - | 1 | - | - |
-| Intrigue | - | 2 | - | - |
-| Language: Occitan | - | 5 | - | Native |
-| Language: Latin | - | 2 | - | - |
-| Music | - | 5 | - | - |
-| Profession: Troubador | - | 4 | - | - |
-| Second Sight | - | 2 | - | - |
-| Single Weapon | - | 2 | - | - |
-| Stealth | - | 1 | - | - |
-| Survival | - | 3 | - | - |
-| Theology | - | 1 | - | - |
-| Wilderness Sense | - | 3 | - | - |
+| Carouse | drinking songs | 2 | 15 | - |
+| Charm | courtly love | 3 | 30 | NOT seduction |
+| Craft: Poetry | romances | 4 | 50 | - |
+| Etiquette | nobility | 2 | 15 | - |
+| Folk Ken | audiences | 2 | 15 | - |
+| Guile | alternate personalities | 3 | 30 | - |
+| Hunt | small game | 1 | 5 | - |
+| Intrigue | gossip! | 2 | 15 | - |
+| Language: Occitan | Provencal | 5 | 75 | Native |
+| Language: Latin | clergy | 2 | 15 | - |
+| Music | composing | 5 | 75 | - |
+| Profession: Troubador | what songs to sing | 4 | 50 | - |
+| Second Sight | disguises | 2 | 15 | Faerie |
+| Single Weapon | short sword | 2 | 15 | - |
+| Stealth | in crowds | 1 | 5 | - |
+| Survival | roadside camps | 3 | 30 | - |
+| Theology | heresy | 1 | 5 | - |
+| Wilderness Sense | resources | 3 | 30 | Faerie |
 
 ### Equipment
 TBD
