@@ -1,6 +1,6 @@
 <!--
 ---
-title: Sylvain of Merinita
+title: Felix of Bjornaer
 categories: PC
 ---
 -->
@@ -8,16 +8,16 @@ categories: PC
 **Note** Under construction
 
 Name
-: Sylvain of Merinita
+: Felix of Bjornaer
 
 Characteristics
 : Int +2, Per +1, Pre +2, Com -1, Str -2, Sta +3, Dex -1, Qik -1
 
 Age
-: 23 (apprenticed at 8)
+: 22 (apprenticed at 7)
 
 Personality Traits
-: Stubborn +2, Curious +3, Just +3, Driven +6
+: Stubborn +2, Manipulative +2
 
 Reputation
 : none yet
@@ -30,13 +30,8 @@ Laboratory
 
 # Virtues and Flaws
 
-+ Hermetic Magus (0), the Gift (0), Faerie Magic (0),
-+ Forest Lore (1), Diedne Magic (1), 
-+ Minor Magical Focus: Arboreal [Forest wayfinding and trees] (1),
-+ Skilled Parens (1),
-+ Puissant and Affinity with Forest Lore (2)
-+ Independent Study (1),
-+ Puissant Intellego (1)
++ Hermetic Magus (0), the Gift (0), Heartbeast (0),
++ Diedne Magic (1), 
 
 + Dark Secret (0), Mentor (1), 
 + Driven [Restitution for Diedne] (3),
