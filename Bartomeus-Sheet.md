@@ -119,6 +119,20 @@ Vim | 9 | 50 | 50 |   |   |   | 17 aff xp at G
 
 ###  Spells
 
+Thoughts within   Babble | InMe | 25
+-- | -- | --
+Spams of the Uncontrolled Hand | ReCo | 5
+Curse of the Unruly Tongue | ReCo | 5
+Opening the Intangible Tunnel | ReVi | 5
+Maintaining the demanding spell | ReVi | 25
+Converse with Plant and Tree | InHe | 25
+Lift the Dangling Puppet | ReCo | 15
+Doublet of Impenetrable Silk   (MuAn 15) | MuAn | 15
+500 Pace Step | ReCo | 20
+Call to Slumber | ReMe | 10
+Crystal Dart | ReTe | 10
+
+
 ### Equipment
 
 ###  Advancement log
