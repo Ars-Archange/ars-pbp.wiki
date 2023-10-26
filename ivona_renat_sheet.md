@@ -4,11 +4,10 @@
 
  Personality Traits : Ambitious Dreamer +5, Romantic +2, Content -3
 
- Age : 31  
- Born : 1169
+ Age : 28  
+ Born : 1172
 
  Confidence : 1 (3)  
- Warping : 1 (9)  
  Reputation: Troubadour! 3 (Provencal)
 
 
