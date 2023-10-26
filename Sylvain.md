@@ -30,18 +30,22 @@ Laboratory
 
 # Virtues and Flaws
 
-+ Hermetic Magus (0), the Gift (0), Faerie Magic (0),
-+ Forest Lore (1), Diedne Magic (1), 
++ Hermetic Magus (0), the Gift (0)
++ Faerie Magic (0 - house virtue),
++ Forest Lore (1)
++ Diedne Magic (1), 
 + Minor Magical Focus: Arboreal [Forest wayfinding and trees] (1),
 + Skilled Parens (1),
 + Puissant and Affinity with Forest Lore (2)
 + Independent Study (1),
 + Puissant Intellego (1)
 
-+ Dark Secret (0), Mentor (1), 
-+ Driven [Restitution for Diedne] (3),
-+ Curious (Minor Personality) [Custom, in the «Curiosity killed
-+ the cat», similar to the canon reckless] (1),
++ Dark Secret (0)
++ Mentor (-1), 
++ Driven [Restitution for Diedne] (-3),
++ Curious (-1 - Minor Personality) 
+    + [Custom, in the «Curiosity killed the cat»,
+      similar to the canon reckless] 
 + Vulnerable Magic [Divine Influence] (3)
 + Small Frame (1),
 + Motion Sickness (1)
@@ -60,16 +64,17 @@ Laboratory
 | Craft: Wood        | Figurines         |   5 | | 1 | |  5/45 LL |
 | Latin              | Hermetic          | 50  | | 4 |   |  50/240 App |
 | Artes Liberales    | Ceremonial casting |  5 | | 1 |   |  5/240 App |
+| Philosophia        | Ceremonial casting |  5 | | 1 |   |  5/240 App |
 | Merinita Cult Lore | Self Initiation   | 15  | | 2 |   |  15/240 App |
 | Penetration        | Mentem            |  5  | | 1 |   |  5/240 App |
 | Finesse            | Terram            |  5  | | 1 |   |  5/240 App |
-| Parma Magica       | Mentem            |  5  | 10 | 2 | - |  5/240 App |
+| Parma Magica       | Mentem            |  5  | | 1 | - |  5/240 App |
 | Magic Theory       | Spells            | 30  | | 3 |   | 30/240 App |
 | Faerie Lore        | Woodland faeries  |  5  | | 1 |   |  5/240 App |
-| Magic Lore         | Creatures         |  -  | 5 | 1 |   |  |
-| Infernal Lore      | Rituals           |  -  | 5 | 1 |   |  |
-| Faerie Magic       | Spells            |  -  | | 1 |   |  -/240 App |
-| Forest Lore        |                   | 30  | 12 | 4+2 | 9 | 9 15/45 LL 15/240 App |
+| Magic Lore         | Creatures         |  -  | |   |   |  |
+| Infernal Lore      | Rituals           |  -  | |   |   |  |
+| Faerie Magic       | Spells            |  -  | |   |   |  -/240 App |
+| Forest Lore        |                   | 30  | | 4+2 | 9 | 9 15/45 LL 15/240 App |
 
 + EC 45/45
 + LL 45/45
@@ -85,15 +90,15 @@ Laboratory
 | Muto      | 15 |    |  5 | |  |
 | Perdo     | 15 |    |  5 | |  |
 | Rego      | 21 |    |  6 | |  |
-| Animàl    |  1 |    |  1 | |  |
+| Animàl    |  - |    |  - | |  |
 | Aquam     |    |    |    | |  |
 | Auram     |    |    |    | |  |
 | Corpus    |    |    |    | |  |
 | Herbam    | 55 |    | 10 | |  |
-| Ignem     |  1 |    |  1 | |  |
+| Ignem     |  - |    |  - | |  |
 | Imaginem  |  3 |    |  2 | |  |
 | Mentem    |    |    |    | |  |
-| Terram    |  3 |    |  2 | |  |
+| Terram    |  - |    |  - | |  |
 | Vim       | 21 |    |  6 | |  |
 
 **Sum** 165xp
