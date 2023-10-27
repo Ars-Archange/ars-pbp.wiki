@@ -42,8 +42,8 @@ Laboratory
 + Diedne Magic (1), 
 + Skilled Parens (1),
 + Secondary Insight (1),
-+ Minor Magical Focus: Arboreal [Forest wayfinding and trees] (1),
-+ Puissant Intellego (1)
++ Minor Magical Focus: Wind (1)
++ Elemental Magic (3)
 
 + Dark Secret (0)
 + Pagan (-3 - Story Flaw), 
@@ -66,60 +66,59 @@ Laboratory
 | Concentration      | Spells            |  15 | | 2 | |  15/45 LL |
 | Hunt               | Track             |   5 | | 1 | |  5/45 LL |
 | Intrigue           | Making Allies     |   5 | | 1 | |  5/45 LL |
-| Craft: Wood        | Figurines         |   5 | | 1 | |  5/45 LL |
+| Craft: Wood        | Figurines         |   - | | - | |  5/45 LL |
 | Latin              | Hermetic          | 50  | | 4 |   |  50/240 App |
 | Artes Liberales    | Ceremonial casting |  5 | | 1 |   |  5/240 App |
 | Philosophia        | Ceremonial casting |  5 | | 1 |   |  5/240 App |
 | Merinita Cult Lore | Self Initiation   | 15  | | 2 |   |  15/240 App |
-| Penetration        | Mentem            |  5  | | 1 |   |  5/240 App |
-| Finesse            | Terram            |  5  | | 1 |   |  5/240 App |
+| Penetration        | Auram             |  5  | | 1 |   |  5/240 App |
+| Finesse            | Auram             |  5  | | 1 |   |  5/240 App |
 | Parma Magica       | Mentem            |  5  | | 1 | - |  5/240 App |
 | Magic Theory       | Spells            | 30  | | 3 |   | 30/240 App |
-| Faerie Lore        | Woodland faeries  |  5  | | 1 |   |  5/240 App |
+| Faerie Lore        | Woodland faeries  |  -  | | - |   |  -/240 App |
 | Magic Lore         | Creatures         |  -  | |   |   |  |
 | Infernal Lore      | Rituals           |  -  | |   |   |  |
-| Faerie Magic       | Spells            |  -  | |   |   |  -/240 App |
-| Forest Lore        |                   | 30  | | 3+2 | | 15/45 LL 15/240 App |
+| Faerie Magic       | Spells            |  5  | | 1 |   |  5/240 App |
+| Forest Lore        |                   | 33x1½=50  | | 4+2 | | 20/45 LL 13/240 App |
 
 + EC 45/45
 + LL 45/45
-+ App 135/300
++ App 138/300
 
 # Arts
 
 
 | Art       | Start | XP | Score | xp | Remark |
 |:----------|---:|---:|---:|---:|:---|
-| Creo      | 15 |    |  5 |    |  |
-| Intellego | 15 |    |  5+3 | |  |
+| Creo      | 21 |    |  6 |    |  |
+| Intellego | 21 |    |  6 | |  |
 | Muto      | 15 |    |  5 | |  |
 | Perdo     | 15 |    |  5 | |  |
 | Rego      | 21 |    |  6 | |  |
 | Animàl    |  - |    |  - | |  |
-| Aquam     |    |    |    | |  |
-| Auram     |    |    |    | |  |
+| Aquam     | 3+(4+23) |    |  7 | |  |
+| Auram     | 45+(6) |    |  9 | |  |
 | Corpus    |    |    |    | |  |
-| Herbam    | 55 |    | 10 | |  |
-| Ignem     |  - |    |  - | |  |
-| Imaginem  |  3 |    |  2 | |  |
+| Herbam    |  - |    |  - | |  |
+| Ignem     | 3+(4+23) |    |  7 | |  | 
+| Imaginem  |  - |    |  - | |  |
 | Mentem    |    |    |    | |  |
-| Terram    |  - |    |  - | |  |
-| Vim       | 21 |    |  6 | |  |
+| Terram    | 3+(4+23) |    |  7 | |  | 
+| Vim       | 15 |    |  5 | |  |
 
-**Sum** 165xp
+**Sum** 162xp
 
 
 # Spells
 
 + InAu15 Whispering Winds 
-+ CrHe20 Wall of Thorns 
-+ ReHe25 Lord of Trees [focus]
-+ ReHe25 The Mystical Carpenter [Cov]
-+ ReHe20 Coils of the Entangling Plants 
-+ ReIm10 Wizard's Sidestep 
-+ InVi20 Piercing the Magic Veil 
-+ ReVi15 Opening the Intanglible Tunnel (AC/Diam/Ind) 
++ InVi20 Piercing the Faerie Veil
++ ReVi20 Opening the Intangible Tunnel (AC/Diam/Ind) 
   [custom variant; may be an equivalent canon variant with a different name]
++ CrAu30 Wings of the Soaring Wind
++ CrAu30 Pull of the Skybound Winds
++ ReAu30 Clouds of Thunderous Might
++ PeVi5 Demon's Eternal Oblivion
 + **Sum** 150 levels
 
 
