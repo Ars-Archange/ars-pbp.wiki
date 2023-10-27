@@ -1,5 +1,5 @@
 
-In the annals of history, the figure of Guilhem VIII, Lord of Montpellier, held a position of great import. His city, a nexus in the intricate web of commerce between the Iberian and Italian peninsulas, was famed for its scarlet textiles and exotic spices (most notably its spiced wines).
+In the annals of history, the figure of [[Guilhem VIII|guillem8]], Lord of Montpellier, held a position of great import. His city, a nexus in the intricate web of commerce between the Iberian and Italian peninsulas, was famed for its scarlet textiles and exotic spices (most notably its spiced wines).
 
 In the year 1174, destiny weaved an unexpected tapestry as Guilhem VIII entered into wedlock with Eudoxie Comnène, the radiant granddaughter of the Eastern Roman Emperor. Yet, the passage of fifteen years witnessed the unraveling of their union, for Eudoxie had bestowed upon him but a single daughter, Maria. This deficiency in male progeny led him to repudiate Eudoxie, his heart entwined with ambition for a male heir. In haste, he took Agnès de Castille as his new bride, and she bore him the coveted son who would inherit his legacy.
 
