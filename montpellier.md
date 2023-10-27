@@ -5,7 +5,7 @@ In the year 1174, destiny weaved an unexpected tapestry as Guilhem VIII entered 
 
 However, the ecclesiastical powers, veiled in the robes of the papacy, stood resolute against the annulment of his initial marriage, thereby rendering his union with Agnès de Castille illicit. This grim decree cast a shadow over the legitimacy of the six children born of this subsequent marriage, branding them as bastards in the unforgiving eyes of the Church.
 
-The year 1181 found Guilhem VIII of Montpellier etching his name into the annals of enlightenment. In a bold proclamation, he enshrined the freedom to disseminate the teachings of medicine, regardless of one's origins or faith. Montpellier, a sanctuary of knowledge and refuge, had been a beacon for Jewish physicians fleeing the Almohades' grip in Spain since 1148.
+The year 1181 found Guilhem VIII etching his name into the annals of enlightenment. In a bold proclamation, he enshrined the freedom to disseminate the teachings of medicine, regardless of one's origins or faith. Montpellier, a sanctuary of knowledge and refuge, had been a beacon for Jewish physicians fleeing the Almohades' grip in Spain since 1148.
 
 Yet, the success of this endeavor knew no bounds, and Guilhem VIII ventured further into uncharted territory. With a stroke of his quill, he sanctioned the practice of law and magic within his domain. The persecuted mystics, both Christian and Jewish, who had sought refuge from the Almohades, thrived and formed flourishing communities in the region.
 
