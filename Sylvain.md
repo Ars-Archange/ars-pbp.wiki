@@ -8,10 +8,16 @@ categories: PC
 **Note** Under construction
 
 Name
-: Sylvain of Merinita
+: Sylvain 
+
+Hermetic Name
+: Silvanus of Merinita
+
+Player
+: George
 
 Characteristics
-: Int +2, Per +1, Pre +2, Com -1, Str -2, Sta +3, Dex -1, Qik -1
+: Int +2, Per +1, Pre +1, Com +1, Str -2, Sta +3, Dex -1, Qik -1
 
 Age
 : 23 (apprenticed at 8)
@@ -32,12 +38,11 @@ Laboratory
 
 + Hermetic Magus (0), the Gift (0)
 + Faerie Magic (0 - house virtue),
-+ Forest Lore (1)
++ Forest Lore; Puissant and Affinity with Forest Lore (3) 
 + Diedne Magic (1), 
-+ Minor Magical Focus: Arboreal [Forest wayfinding and trees] (1),
 + Skilled Parens (1),
-+ Puissant and Affinity with Forest Lore (2)
-+ Independent Study (1),
++ Secondary Insight (1),
++ Minor Magical Focus: Arboreal [Forest wayfinding and trees] (1),
 + Puissant Intellego (1)
 
 + Dark Secret (0)
@@ -74,7 +79,7 @@ Laboratory
 | Magic Lore         | Creatures         |  -  | |   |   |  |
 | Infernal Lore      | Rituals           |  -  | |   |   |  |
 | Faerie Magic       | Spells            |  -  | |   |   |  -/240 App |
-| Forest Lore        |                   | 30  | | 4+2 | 9 | 9 15/45 LL 15/240 App |
+| Forest Lore        |                   | 30  | | 3+2 | | 15/45 LL 15/240 App |
 
 + EC 45/45
 + LL 45/45
@@ -123,7 +128,9 @@ Laboratory
 
 # Appearance
 
-Clad as a woodsman or hunter, Sylvain does not stick much out with the grogs.  He is quite handsome, with brown hair and a serious expression to his face.  He is not unkind, but he rarely smiles.
+Clad as a woodsman or hunter, Sylvain does not stick much out with the grogs.
+He is quite handsome, with brown hair and a serious expression to his face.
+He is not unkind, but he rarely smiles.
 
 # Advancement Log
 
@@ -131,44 +138,46 @@ Clad as a woodsman or hunter, Sylvain does not stick much out with the grogs.  H
 
 ## The Lineage of Diana
 
-During the schism war, one young maga of Diedne was given refuge in the House of 
-Merinita.  She had passed her gauntlet after the renounciation of Diedne, and thus
-was unknown to the Order.  Her sponsor quickly initiated her into Faerie Magic and 
-gave her an easy gauntlet to pass her of as his one filia.
+During the schism war, one young maga of Diedne was given refuge in the 
+House of Merinita.
+She had passed her gauntlet after the renounciation of Diedne, and thus
+was unknown to the Order.  Her sponsor quickly initiated her into 
+Faerie Magic and gave her an easy gauntlet to pass her off as his one filia.
 
-After the Schism, all the inner mysteries of Diedne were lost, so Diana developed
-instead the related nature mysteries in Merinita's tradition, trying to blend into
-her new house.  In due course, she trained two apprentices, initiating them into
+After the Schism, all the inner mysteries of Diedne were lost,
+so Diana developed instead the related nature mysteries in Merinita's
+tradition, trying to blend into her new house.
+In due course, she trained two apprentices, initiating them into
 Diedne Magic, Faerie Magic, and usually Forest Lore.
 
-When Agnes introduced the True Merinitæ in 1158, Diana's descendants came forth as
-strong supporters.  Faerie magic had to them been only cover, and their heart had
-always been in the nature mysteries.  In 1220 there is a handful of descendants of
+When Agnes introduced the True Merinitæ in 1158, Diana's descendants
+came forth as strong supporters.
+Faerie magic had to them been only cover, and their heart had
+always been in the nature mysteries.
+In 1220 there is a handful of descendants of
 Diana, trying to blend into other lineages of House Merinita.
 
 ## Sylvain
 
-Sylvain was born to a woodsman of small means in the outskirts of the Black Forest.
-Growing up in the woods, he was often left to his own devices, learning to find
-his own ways.  Venturing deeper into the forest he encountered several sites of
-power, and the floral spirits took an interest in his Gift.  His intuition of
-the forest grew, and he started on the path of Forest Lore even before he was 
-found by Deidre.
+Sylvain was born to a woodsman of small means in the outskirts of
+the Black Forest.  Growing up in the woods, he was often left to
+his own devices, learning to find his own ways.
+Venturing deeper into the forest he encountered several sites of
+power, and the floral spirits took an interest in his Gift.
+His intuition of the forest grew, and he started on the path of 
+Forest Lore even before he was found by Deidre.
 
-Deidre is a mature magus two generations descended from Diana.  She took Sylvain
-to the covenant of Fengheld, to train him in the tradition of Diana.   Even with
-great enthusiasm for the Merinita mysteries, each awakened a great curiosity about
-his lost heritage from Diedne.  What could his true ancestors do?  This became his
-life goal.  To recover the ancient mysteries of Diedne, and restore her House.
+Deidre is a mature magus two generations descended from Diana.
+She took Sylvain to the covenant of Fengheld, to train him in
+the tradition of Diana.
+Even with great enthusiasm for the Merinita mysteries,
+each awakened a great curiosity about
+his lost heritage from Diedne.
+What could his true ancestors do?  This became his life goal.
+To recover the ancient mysteries of Diedne, and restore her House.
 
-Completing the apprenticeship, he was torn between the seekers of Weißdorngilde
-and the diplomats of Lindengilde, and before he could make up his mind, the offer
-to start a covenant in the Black Forest came up.  He want to join a Guild, but 
-at the moment he is drawn to adventure more than to politics.  Maybe in two or three
-years' time.
-
-Deidre still acts as a mentor with links to the other magi of Diana's 
-line (mentor story flaw).
+At the moment he is drawn to adventure more than to politics.
+Maybe in two or three years' time.
 
 # Concept and Notes
 
