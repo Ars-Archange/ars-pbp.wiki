@@ -17,9 +17,11 @@
 
 * Hermetic Magus (0)
 * the Gift (0)
-* Faerie Magic (0)
-* Pagan (-3)
+* Heartbeast (0)
+* Nythic Blood (+3)
 * Diedne Magic (+1)
+* Deft Mentem (+1)
+* 
 * Dark Secret (free major flaw)
 
 

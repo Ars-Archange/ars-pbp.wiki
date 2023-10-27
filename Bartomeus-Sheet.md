@@ -8,15 +8,15 @@ _Bartomeus in 1200_
 
 Note: Under Construction
 
-Note: Up to Gauntlet
+Current Year: Spring 1200
 
  Characteristics : Int +3, Per +2, Com 0, Pre 0, Sta +1, Str -2, Dex 0, Qik 0
 
  Personality Traits : +6 Curious +3 Reckless +3 Glutton 
 
- Age : TBD
+ Age : 30
 
- Born : TBD
+ Born : 1170
 
  Last Updated : Winter 1199
 
@@ -37,7 +37,7 @@ Note: Up to Gauntlet
 * Affinity (Vim) (+1)
 * Faerie Blood (+1)
 * Faerie Sight (+1)
-* Skilled Parens (+1
+* Skilled Parens (+1)
 
 **Flaws**
 * Dark Secret (0)
@@ -51,13 +51,14 @@ Note: Up to Gauntlet
 
 ###  Abilities
 
-Abilities | Specialty | Score | XP Total | Early Childhood (45) | Early Life (1 year 15) | Apprentice (240 + 60) | Post Gauntlet | Game XP | Comments
+
+Abilities | Specialty | Score | XP | Early Child (45) | Child (15) | Apprentice (240 + 60) | Pre-Game (9 yrs) | Game XP | Comments
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Total |   |   | 185 | 45 | 15 | 125 | 0 |   |  
+Total |   |   | 335 | 45 | 15 | 125 | 150 |   |  
 General Abilities |   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |   |  
-Area Lore (TBD) | Roads | 1 | 5 | 5 |   |   |   |   |  
-Area Lore (TBD) | Magical Places |   | 0 |   |   |   |   |   |  
+Area Lore (Occitan) | Roads | 1 | 5 | 5 |   |   |   |   |  
+Area Lore (Local Area TBD) | Magical Places | 1 | 5 |   |   |   | 5 |   |  
 Athletics | Grace |   | 0 |   |   |   |   |   |  
 Awareness | Alertness | 2 | 15 | 15 |   |   |   |   |  
 Charm | First Impression | 1 | 5 | 5 |   |   |   |   |  
@@ -66,25 +67,73 @@ Etiquette | Nobility |   | 0 |   |   |   |   |   |  
 Folk Ken | Townsfolk | 1 | 5 | 5 |   |   |   |   |  
 Guile | Fast Talk | 1 | 5 | 5 |   |   |   |   |  
 Intrigue | Gossip | 1 | 5 |   | 5 |   |   |   |  
-Native Language: Occitan | Northumbria | 5 | 0 |   |   |   |   |   |  
+Native Language: Occitan | TBD | 5 | 0 |   |   |   |   |   |  
 Stealth | Hiding | 1 | 5 | 5 |   |   |   |   |  
-Swim | Diving |   | 0 |   |   |   |   |   |  
+Swim | Diving |   | 5 |   |   |   | 5 |   |  
 Survival | Forests | 1 | 5 | 5 |   |   |   |   |  
   |   |   | 0 |   |   |   |   |   |  
 Academic Abilities |   |   | 0 |   |   |   |   |   |  
 Artes   Liberales | Ritual Magic | 1 | 5 |   |   | 5 |   |   |  
 Latin | Hermetic Usage | 4 | 50 |   |   | 50 |   |   |  
 Philosophiae | Ritual Casting | 1 | 5 |   |   | 5 |   |   |  
+  |   |   |   |   |   |   |   |   |  
+Arcane   Abilities |   |   |   |   |   |   |   |   |  
+Code of Hermes | Mundane Relations | 2 | 15 |   |   | 10 | 5 |   |  
+  |   |   | 0 |   |   |   |   |   |  
+Finesse | Precision | 2 | 15 |   |   | 5 | 10 |   |  
+  |   |   | 0 |   |   |   |   |   |  
+Magic Lore | Regiones | 2 | 15 |   |   |   | 15 |   |  
+Magic Theory | Inventing Spells | 6 | 50 |   |   | 15 | 35 |   |  
+Parma Magica | Mentem | 3 | 30 |   |   | 15 | 15 |   |  
+Penetration | Perdo | 2 | 15 |   |   | 5 | 10 |   |  
+  |   |   |   |   |   |   |   |   |  
+Supernatural Abilities |   |   |   |   |   |   |   |   |  
+Diedne Lore | Sites | 2 | 15 |   |   |   | 15 |   |  
+Faerie Lore | Brownies | 1 | 5 |   | 5 |   |   |   |  
+Comprehend Magic | Magical Beasts | 4 | 50 |   |   | 15 | 35 |   |  
+
 
 
 ###  Arts
 
-| Ability | Start XP | Game XP | Score | XP | Comment |
-|---|---|---|---|---|---|
-| Creo |  15 |  | 5 | - | - |
+
+**Hermetic   Arts | Score | XP Total | At Gauntlet | Post | Aff XP | Game XP | Notes**
+-- | -- | -- | -- | -- | -- | -- | --
+Creo | 2 | 3 | 3 |   |   |   |  
+Intellego | 13 | 92 | 83 | 6 | 3 |   | 28xp aff at G
+Muto | 3 | 6 |   | 6 |   |   |  
+Perdo | 3 | 6 | 6 |   |   |   |  
+Rego | 9 | 45 | 36 | 9 |   |   |  
+Animal | 3 | 6 | 6 |   |   |   |  
+Auram | 3 | 6 |   | 6 |   |   |  
+Aquam | 3 | 6 | 6 |   |   |   |  
+Corpus | 5 | 15 | 6 | 9 |   |   |  
+Herbam | 3 | 6 | 6 |   |   |   |  
+Ignem | 3 | 6 | 6 |   |   |   |  
+Imaginem | 5 | 15 |   | 15 |   |   |  
+Mentem | 5 | 15 | 6 | 9 |   |   |  
+Terram | 8 | 36 | 6 | 30 |   |   |  
+Vim | 9 | 50 | 50 |   |   |   | 17 aff xp at G
+  |   |   |   |   |   |   |  
+  | Total | 313 | 220 | 90 |   |   |  
 
 ###  Spells
+
+Thoughts within   Babble | InMe | 25
+-- | -- | --
+Spasms of the Uncontrolled Hand | ReCo | 5
+Curse of the Unruly Tongue | ReCo | 5
+Opening the Intangible Tunnel | ReVi | 5
+Maintaining the demanding spell | ReVi | 25
+Converse with Plant and Tree | InHe | 25
+Lift the Dangling Puppet | ReCo | 15
+Doublet of Impenetrable Silk   (MuAn 15) | MuAn | 15
+500 Pace Step | ReCo | 20
+Call to Slumber | ReMe | 10
+Crystal Dart | ReTe | 10
+
 
 ### Equipment
 
 ###  Advancement log
+
