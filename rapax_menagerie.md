@@ -2,11 +2,11 @@ Rapax ex Miscellanea Menagerie of Forms
 
 Shapeshifting 3 - Wolf, Otter, Eagle
 
-###Wolf
+### Rapax the Wolf
 > Characteristics: Int +2, Per +1, Pre –2, Com -1, Str –1, Sta +3, Dex +2, Qik +2    
 > Size: –1  
-> Virtues and Flaws: Improved Characteristics (x2), Ferocity (when hungry), Long-Winded, Sharp Ears, Compulsion (killing), Infamous
-> Virtues and Flaws from Human: Animal Ken, Puissant Brawl, Shapeshifter, Tough  
+> Virtues and Flaws: Improved Characteristics (x2), Ferocity (when hungry), Long-Winded, Sharp Ears, Compulsion (killing), Infamous  
+> _Virtues and Flaws from Human: Animal Ken, Puissant Brawl, Shapeshifter, Tough_  
 > Qualities: Aggressive, Hardy, Keen Sense of Smell, Pack Animal/Pack Leader, Pursuit Predator, Sharp Ears, Thick Fur, Vocal  
 > Personality Traits: Brave +3, Cowardly +3  
 > Reputations: Bloodthirsty (local) 4  
@@ -16,3 +16,29 @@ Shapeshifting 3 - Wolf, Otter, Eagle
 > * Soak: +7  
 > Fatigue Levels: OK, 0/0, –1/–1, –3, –5, Unconscious  
 > Wound Penalties: –1 (1–4), –3 (5–8), –5 (9–12), Incapacitated (13–16)  
+
+TEMPORARY
+Falcon (Falco)
+Characteristics: Cun –1, Per +3, Pre –1,
+Com 0, Str –6, Sta +2, Dex +1, Qik +6
+Size: –3
+Confidence Score: 1 (3)
+Virtues and Flaws: Ferocity (swooping at-
+tack), Keen Vision, Fragile Constitution
+Qualities: Accomplished Flier, Fast Flier,
+Keen Eyesight, Pursuit Predator, Extra
+Natural Weapons
+Personality Traits: Fierce +3
+Reputations: None
+Combat:
+Talons: Init +5, Attack +6, Defense +12,
+Damage –4
+Beak: Init +6, Atk +6, Defense +9, Damage –5
+Soak: -2
+Fatigue Levels: OK, 0/0, –1, –3, –5,
+Unconscious
+Wound Penalties: –1 (1–2), –3 (3–4), –5
+(5–6), Incapacitated (7–8), Dead (9+)
+Abilities: Athletics 5 (swift flight), Awareness
+4 (spotting prey), Brawl 2 (talons), Hunt 4
+(game birds), Survival 3 (cold climates)
