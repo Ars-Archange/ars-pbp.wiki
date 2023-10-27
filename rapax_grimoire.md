@@ -36,9 +36,16 @@
 > The caster's hands turn into the massive mauling limbs of a lion. This gives their unarmed brawl the statistics of Large Claws (Init +o, Attack +5, Defense +3, Damage +4)  
 > (Base 10, +1 Part, +1 Diameter)
 
-### To Run with the Pack
-> MuCo(An)35  
-> R: Touch, D: Sun, T: Group  
+### Vile Curse of Set
+> Muto Corpus [Animal] 20  
+> R: Per, D: Diam, T: Part
 > The caster transforms a group of humans into a pack of wolves. Normally, the caster would drape a wolf-hide over ther shoulders as part of the transformation, and remove it to end the spell on the pack with him. The caster may drape the wolfskin over a different target and designate them as the pack's 'leader' for the transformation, instead.  
-> Base 10 +1 Touch +2 Sun +2 Group  
+> (Base 10, +1 Part, +1 Diameter)  
+
+
+### Hekates Dark Gift
+> Muto Corpus [Animal] 25  
+> R: Per, D: Sun, T: Group  
+> Draping a wolf-skull mask over the target's head as part of the casting, they gain the beastial head of a wolf.  For the duration, they can bite as a wolf(Teeth: Init 0, Atk +3, Def +1, Dam +1), and gain the wolf's Keen Sense of Smell and Sharp Ears.  Speech is usually impossible without additional spells.  
+> Base 10, +2 Sun, +1 Part  
 
