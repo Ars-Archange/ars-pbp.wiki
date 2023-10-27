@@ -1,12 +1,16 @@
-### John Doe
+### Felix of Bjornaer
 
  Characteristics : Int +2, Per +1, Com +1, Pre +1, Sta +3, Str -1, Dex -1, Qik -2
 
- Personality Traits : Compassionate +6, Pious +3, Adventurous +2
+ Personality Traits : Petty -2, Controlling +2, Stubborn +2
 
  Age : 23
 
- Born : 1177
+ Born : 1162
+
+ Apprenticed : 1171
+
+ Gauntleted : 1186
 
  Last Updated : Spring 1200
 
