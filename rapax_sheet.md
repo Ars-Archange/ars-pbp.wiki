@@ -85,8 +85,9 @@
 | [The Beast's Stony Hide](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_grimoire#the-beasts-stony-hide) | Muto Animal | 20 | - |
 | [Assume the Perfection of the Great Beast](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_grimoire#assume-the-perfection-of-the-great-beast) | Muto Animal  | 30 | - |
 | [Gift of the Leo](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_grimoire#gift-of-the-leo) | Muto Corpus | 20 | Req: Animal |
+| [Vile Curse of Set](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_grimoire#vile-curse-of-set) | Muto Corpus | 20 | Req: Animal |
+| [Hekate's Dark Gift](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_grimoire#hekates-dark-gift) | Muto Corpus | 25 | Req: Animal |
 | Cloak of Black Feathers | Muto Corpus | 30 | Req: Animal. ArM5 p131 |
-| [Hekate's Dark Gift](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_grimoire#hekates-dark-gift) | Muto Corpus | 35 | Req: Animal |
 | Clothe the Naked Form | Creo Herbam | 10 | Magi of Hermes p 58 |
 
 ### Equipment
