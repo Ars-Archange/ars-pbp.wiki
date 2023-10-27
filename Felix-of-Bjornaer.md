@@ -18,10 +18,14 @@
 * Hermetic Magus (0)
 * the Gift (0)
 * Heartbeast (0)
-* Nythic Blood (+3)
+* Mythic Blood (+3)
 * Diedne Magic (+1)
 * Deft Mentem (+1)
-* 
+* Puissant Magic Theory (+1)
+* Puissant Parma Magica (+1)
+* Second Sight (+1)
+* Premonitions (+1)
+* Nyktophylax (+1)
 * Dark Secret (free major flaw)
 
 
