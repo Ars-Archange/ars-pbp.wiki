@@ -41,14 +41,14 @@ Laboratory
 + Puissant Intellego (1)
 
 + Dark Secret (0)
-+ Mentor (-1), 
-+ Driven [Restitution for Diedne] (-3),
++ Pagan (-3 - Story Flaw), 
++ Compassionate (-3 - Major Personality)
 + Curious (-1 - Minor Personality) 
     + [Custom, in the «Curiosity killed the cat»,
       similar to the canon reckless] 
-+ Vulnerable Magic [Divine Influence] (3)
-+ Small Frame (1),
-+ Motion Sickness (1)
++ Deleterious Circumstances [Hearing Church Bells] (-1)
++ Small Frame (-1),
++ Motion Sickness (-1)
 
 # Abilities
 
