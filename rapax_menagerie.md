@@ -17,6 +17,20 @@ Shapeshifting 3 - Wolf, Otter, Eagle
 > Fatigue Levels: OK, 0/0, –1/–1, –3, –5, Unconscious  
 > Wound Penalties: –1 (1–4), –3 (5–8), –5 (9–12), Incapacitated (13–16)  
 
+### Rapax the Otter
+> Otter
+> Characteristics: Int +2, Per +1, Pre -3, Com -5, Str -5, Sta +2, Qik +3, Dex +2  
+> Size: -3  
+> Virtues and Flaws: Ferocity (against water creatures), Puissant Swim; Carefree.  
+> Qualities: Amphibious, Pursuit Predator  
+
+> Combat:  
+> Teeth: Ini +3, Atk +8, Def +7, Dmg -4  
+> Soak: +2  
+> Fatigue Levels: OK, 0/0, -1, -3, -5, Unconscious  
+> Wound Penalties: -1 (1–2), –3 (3–4), –5 (5–6), Incapacitated (7–8), Dead (9+)  
+> Abilities: Atheltics 3 (running), Brawl 3+2 (natural weapon), Survival 3 (home terrain), Awareness 3 (food), Swim 4+2 (home terrain), Hunt 4 (prey)
+
 TEMPORARY
 Falcon (Falco)
 Characteristics: Cun –1, Per +3, Pre –1,
