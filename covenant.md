@@ -1,5 +1,7 @@
 In the heart of the Arboras Valley, a remote village lay nestled, a good twelve hours' journey on foot from Montpellier.
 
+[[Covenant's Map|covenant-map]]
+
 This secluded hamlet is cocooned within the enchanting embrace of an ancient oak forest, its sprawling branches serving as sentinels, safeguarding its inhabitants from any unwelcome trespassers.
 
 The village itself consist of quaint wooden cottages, their architectural simplicity harmonizing beautifully with the surrounding wilderness.
