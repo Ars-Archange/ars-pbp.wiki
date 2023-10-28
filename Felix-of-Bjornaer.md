@@ -1,6 +1,6 @@
 ### Felix of Bjornaer
 
- Characteristics : Int +2, Per +2, Com +2, Pre +2, Sta +2, Str -2, Dex -2, Qik -2
+ Characteristics : Int +2, Per +2, Com +3, Pre +3, Sta 0, Str 0, Dex -3, Qik -3
 
  Personality Traits : Petty -2, Controlling +2, Stubborn +2
 
@@ -21,17 +21,19 @@
 
 * Hermetic Magus (0)
 * the Gift (0)
-* Puissant Magic Theory (0)
-* Mythic Blood (+3)
+* Heartbeast (Hawthorn) (0)
+* Ways of the Forest (+3)
 * Diedne Magic (+1)
-* Deft Mentem (+1)
+* Quiet Magic (+1)
+* Quiet Magic (+1)
+* Still Magic (+1)
 * Careful Sorcerer (+1)
 * Premonitions (+1)
 * Nyktophylax (+1)
 * Dark Secret (free major flaw)
-* Blind (-3)
+* Necessary Condition [Heartbeast] (-3)
+* Crippled (-3)
 * Busybody (-1)
-* Crippled
 
 
 ###  Abilities
