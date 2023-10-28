@@ -23,7 +23,7 @@ Age
 : 23 (apprenticed at 8)
 
 Personality Traits
-: Stubborn +2, Curious +3, Just +3, Driven +6
+: Stubborn +1, Pious +1, Curious +3, Compassionate +6 
 
 Reputation
 : none yet
@@ -135,48 +135,46 @@ He is not unkind, but he rarely smiles.
 
 # Backstory
 
-## The Lineage of Diana
-
-During the schism war, one young maga of Diedne was given refuge in the 
-House of Merinita.
-She had passed her gauntlet after the renounciation of Diedne, and thus
-was unknown to the Order.  Her sponsor quickly initiated her into 
-Faerie Magic and gave her an easy gauntlet to pass her off as his one filia.
-
-After the Schism, all the inner mysteries of Diedne were lost,
-so Diana developed instead the related nature mysteries in Merinita's
-tradition, trying to blend into her new house.
-In due course, she trained two apprentices, initiating them into
-Diedne Magic, Faerie Magic, and usually Forest Lore.
-
-When Agnes introduced the True Merinitæ in 1158, Diana's descendants
-came forth as strong supporters.
-Faerie magic had to them been only cover, and their heart had
-always been in the nature mysteries.
-In 1220 there is a handful of descendants of
-Diana, trying to blend into other lineages of House Merinita.
-
-## Sylvain
-
-Sylvain was born to a woodsman of small means in the outskirts of
-the Black Forest.  Growing up in the woods, he was often left to
-his own devices, learning to find his own ways.
+Sylvain was born to a woodsman of small means, not very far from
+the covenant.
+Growing up in the woods, he was often left to his own devices,
+learning to find his own ways.
 Venturing deeper into the forest he encountered several sites of
 power, and the floral spirits took an interest in his Gift.
 His intuition of the forest grew, and he started on the path of 
 Forest Lore even before he was found by Deidre.
 
-Deidre is a mature magus two generations descended from Diana.
-She took Sylvain to the covenant of Fengheld, to train him in
-the tradition of Diana.
-Even with great enthusiasm for the Merinita mysteries,
-each awakened a great curiosity about
-his lost heritage from Diedne.
-What could his true ancestors do?  This became his life goal.
-To recover the ancient mysteries of Diedne, and restore her House.
+Deidre is a mature maga two generations descended from a young Diedne
+survivor in the Schism.  Raised in Merinita, she has tried to consolidate
+the heritage of Diedne with the Cult of Merinita.
+All the inner mysteries of Diedne were lost in the Schism, and Deidre
+and her parens have tried to discover new mysteries within the nature
+traditions of House Merinita.
+Faerie magic became but a cover, and their heart was always in the
+nature mysteries.
+When Agnes introduced the True Merinitæ in 1158, Deidre embraced
+her teaching and joined her line.
 
-At the moment he is drawn to adventure more than to politics.
-Maybe in two or three years' time.
+Deidre took Sylvain to the covenant to train him in her tradition.
+He embraced the teaching with great enthusiasm, as the mysteries
+seem to bring him closer to the forest which is his home.
+He is particularly curious about lost heritage of Diedne.  
+It may be a delusion, but he believes that his ancestors could do
+great things, when they lived in peace with the forest, before the
+encrouching of the dominion and the so-called civilisation of the
+Order.
+It would be great to recover these secrets.
+
+At the moment he is drawn to adventure more than to politics, but
+he realises that much of the battle for the forest will be in debates
+at tribunal and negotiation with mundane powers.  It is not where he
+want to be, but he might have to.
+
+He is pagan, devout to the nature cult promoted by Deidre.  
+It may or may not be true to ancient traditions of the druids 
+or of Diedne, but Sylvain like his mater is convinced.
+The Gift and other mystery powers are earned through the deep 
+devotion to the forest and compassion for everything living.
 
 # Concept and Notes
 
