@@ -21,7 +21,7 @@
 
 * Hermetic Magus (0)
 * the Gift (0)
-* Heartbeast (0)
+* Puissant Magic Theory (0)
 * Mythic Blood (+3)
 * Diedne Magic (+1)
 * Deft Mentem (+1)
