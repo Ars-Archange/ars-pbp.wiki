@@ -2,7 +2,7 @@ Base setting :
 After the schism war, 1 Diedne succeded to travel to Cantus Arborum through some portal.
 The mages there accepted to hep her and hide her.
 
-SHe teached her house secrets to some of her Sodales and, eventually got herself one or two apprentices that were officially announced as taught by other masters (or maybe even a double master thing).
+She teached her house secrets to some of her Sodales and, eventually got herself one or two apprentices that were officially announced as taught by other masters (or maybe even a double master thing).
 
 200 hundred years later, that covenant hold these old secrets and it became difficult to know who is a direct Diedne and who just converted to the cult...
 
