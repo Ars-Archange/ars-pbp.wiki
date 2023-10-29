@@ -1,4 +1,4 @@
-Ars MAgica Campaign PbP
+Ars Magica Campaign PbP
 
 The campaign [[homebrew]] rules
 
