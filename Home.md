@@ -1,7 +1,6 @@
-Ars MAgica
+Ars MAgica Campaign PbP
 
 [[Setting]]
-
 
 Game is set in the [[Provençal tribunal|tribunal]].
 
