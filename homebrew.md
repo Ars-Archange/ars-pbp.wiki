@@ -1,6 +1,6 @@
 Home rules for this campaign :
 
-**Character **
+**Character**
 * The mage created has to be from 0 to 15 years after apprenticeship.
 * when you up the level of a skill, you can change its specialty
 
