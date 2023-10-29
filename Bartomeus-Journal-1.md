@@ -1,6 +1,6 @@
 ### The Chronicles of Bartomeus du Bois ex Bonisagus, Collected by Hildegard of Châteaurenard
 
-Marginal note written vertically along the left hand margin of the page. The variation in color of the ink indicates it was likely added after the page was written:
+_Marginal note written vertically along the left hand margin of the page. The variation in color of the ink indicates it was likely added after the page was written:_
 
 _"A history unrecorded is a history unremembered." _
 
