@@ -6,23 +6,23 @@
 
 _Bartomeus in 1200_
 
-Note: Under Construction
-
 Current Year: Spring 1200
 
- Characteristics : Int +3, Per +2, Com 0, Pre 0, Sta +1, Str -2, Dex 0, Qik 0
+[[The Chronicles Bartomeus Journal 1
 
- Personality Traits : +6 Curious +3 Reckless +3 Glutton 
+Characteristics : Int +3, Per +2, Com 0, Pre 0, Sta +1, Str -2, Dex 0, Qik 0
 
- Age : 30
+Personality Traits : +6 Curious +3 Reckless +3 Glutton 
 
- Born : 1170
+Age : 30
 
- Last Updated : Winter 1199
+Born : 1170
 
- Confidence : 1 (3)
+Last Updated : Winter 1199
 
- Familiar : [[Gwydion|Gwydion Sheet]]
+Confidence : 1 (3)
+
+Familiar : [[Gwydion TBD|Gwydion Sheet]]
 
 ###  Virtues and Flaws
 
