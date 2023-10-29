@@ -57,4 +57,7 @@
 
 ### Background
 
+Being born Gifted is not much than a curse if you parents hate your guts for no fault of yours whatsoever. At the paltry age of six, he lied, legs broken, in a ditch, struggling for breath as rainwater rose quickly, threatening to drown. Woman came, words fell from her lips, engulfing him and lifting him up.
+Whether she was genuinely a nice person or a greedy one, mage of House Jerbiton saved a boy, determined his Gift and sold him to Lacerta Bjornaer of Cantus Arborum.
+
 ###  Advancement log
