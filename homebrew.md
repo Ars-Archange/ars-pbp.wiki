@@ -35,7 +35,7 @@ Finding a Familiar requires :
 * A mage with adequate spells can replace a specialist provided his/her Finesse score with all modifiers from societas p61-62 is above 6
 
 
-**Mysteries **
+**Mysteries**
 
 You need to have the cult lore skill at 1 to learn the first level of the mystery and 5 to learn the last one (other levels depend on the number of virtues you get in that path) (no dice roll needed) 
 The preparation and actions for the mystery always cost 1 season minimum (or more, depending on the initiation script description)
