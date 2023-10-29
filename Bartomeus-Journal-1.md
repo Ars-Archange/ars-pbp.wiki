@@ -47,4 +47,4 @@ The past decade has been a pure delight under the masterful tutelage of such an 
 
 Archivist's Note:
 
-At his gauntlet, the young Betram de Bois took the name Bartomeus ex Bonisagus as his official name within the Order.  He did not immediately depart away from Gerbert's covenant but continued his studies there for nearly a decade, holed up in the covenant library or in an itinerant's lab he was allowed to use from time to time.  Only now as a new century dawns has Bartomeus returned to the covenant of his birth: Cantus Arborum.
+At the successful conclusion of his gauntlet, the young Betram de Bois took the name Bartomeus ex Bonisagus as his official name within the Order.  He did not immediately depart away from Gerbert's covenant but continued his studies there for nearly a decade, holed up in the covenant library or in an itinerant's lab he was allowed to use from time to time.  Only now as a new century dawns has Bartomeus returned to the covenant of his birth: Cantus Arborum.
