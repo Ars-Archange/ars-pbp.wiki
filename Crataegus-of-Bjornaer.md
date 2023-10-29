@@ -1,6 +1,6 @@
 ### Felix of Bjornaer
 
- Characteristics : Int +2, Per +2, Com +3, Pre +3, Sta 0, Str 0, Dex -3, Qik -3
+ Characteristics : Int +2, Per +2, Com +2, Pre +2, Sta +2, Str +2, Dex -3, Qik -3
 
  Personality Traits : Petty -2, Controlling +2, Stubborn +2
 
@@ -34,6 +34,9 @@
 * Necessary Condition [Heartbeast] (-3)
 * Crippled (-3)
 * Busybody (-1)
+* Clumsy (-1)
+* Weak Parens (-1)
+* Slow Caster (-1)
 
 
 ###  Abilities
