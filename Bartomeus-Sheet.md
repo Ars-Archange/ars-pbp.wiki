@@ -8,7 +8,11 @@ _Bartomeus in 1200_
 
 Current Year: Spring 1200
 
-[[The Chronicles Bartomeus Journal 1
+**From The Chronicles of Bartomeus du Bois ex Bonisagus, Collected by Hildegard of Châteaurenard**
+
+[[The Early Years|Bartomeus Journal 1]]
+
+
 
 Characteristics : Int +3, Per +2, Com 0, Pre 0, Sta +1, Str -2, Dex 0, Qik 0
 
