@@ -1,8 +1,8 @@
 Ars MAgica Campaign PbP
 
-[[Setting]]
+The campaign [[homebrew]] rules
 
-Game is set in the [[Provençal tribunal|tribunal]].
+The Game is set in the [[Provençal tribunal|tribunal]].
 
 The [[covenant]] name is Cantus Arborum. It is set next to the city of [[Montpellier|montpellier]]
 
