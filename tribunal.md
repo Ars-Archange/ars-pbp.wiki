@@ -8,7 +8,7 @@ As a result, the chief Quaesitor has a Herculean task at hand during Tribunal se
 
 The Main Covenants of the tribunal are :
 * [[The Ark|ark]], a covenant set on an enchanted ship that travels around the méditerranean sea and is administratively attached to the tribunal.
-* [[Aedes Mercurii|aedes-mercurii]], one of the oldest and biggest covenant of the tribunal that claims to be the heir of Flambeau's Will ans is the Center of the Neo Mercurian Cult.
+* [[Aedes Mercurii|aedes-mercurii]], one of the oldest and biggest covenant of the tribunal that claims to be the heir of Flambeau's Will and is the Center of the Neo Mercurian Cult.
 * [[Bellaquin|bellaquin]], A summer covenant run by Jerbiton mages with great connections to the nobility auround Toulouse and Carcassone.
 * [[Castra Solis|castra-solis]], Domus Magnus of House Flambeau claiming, like Aedes Mercurii, to be the true heir of Flambeau's Will. They are the center of the cult of Mithra and spend more time helping the Iberian Tribunal during their Reconquista than in internal politics...
 * [[Portus Coda|portus-coda]], a port set in a small creek next to Marseille serve as Mercere Depot for the Tribunal. 
