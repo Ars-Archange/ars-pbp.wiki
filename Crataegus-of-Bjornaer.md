@@ -55,4 +55,6 @@
 
 ### Equipment
 
+### Background
+
 ###  Advancement log
