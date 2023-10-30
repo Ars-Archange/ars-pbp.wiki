@@ -1,4 +1,5 @@
 "### Melursi ex Mescillenea
+
 Age: 42  (born year 1158)
 Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, QIK: +0, [size=120][b]Arts:[/b][/size][list]
 [*] [b]Techniques:[/b] [list][*] Creo: 4[*] Intellego: 4[*] Muto: 8[*] Perdo: 0[*] Rego: 20[/list]
