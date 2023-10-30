@@ -17,7 +17,6 @@
 <li>Performance Magic (+1)</li>
 <li>Well Travelled (+1)</li>
 <li>Gossip (+1)</li>
-<li>Diedne Magic (+1)</li>
 <li>Dark Secret (free major flaw)</li>
 <li>Lost Love (-1)</li>
 <li>Weak Magic Resistance (when melancholic) (-3)</li>
