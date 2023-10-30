@@ -90,7 +90,7 @@
 | Clothe the Naked Form | Creo Herbam | 10 | Magi of Hermes p 58 |
 
 ### Equipment
-Woolen and fur robes, a nice set of fur robe, survival supplies
+Woolen and fur robes, a nice set of fur robe, survival supplies, various animal hides for shapechanging
 
 ### Background
 The child who would be Rapax grew up with a small village of woodsmen and hunters, his mother died in childbirth.  Never appreciated or liked (_another useless mouth to feed_) he spent his time on the edges of their homes, playing with their dogs or their fowl. He often went out into the hilly Massif to scavenge berries and sometimes try and catch rabbits or ground squirrels or other small game.  
