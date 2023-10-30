@@ -1,17 +1,31 @@
 <html><body>
-<!--StartFragment--><h3 id="user-content-john-doe"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#john-doe">John Doe<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><p>Characteristics : Int +2, Per +1, Com +1, Pre +1, Sta +3, Str -1, Dex -1, Qik -2</p>
-<p>Personality Traits : Compassionate +6, Pious +3, Adventurous +2</p>
-<p>Age : 23</p>
-<p>Born : 1177</p>
+<!--StartFragment--><h3 id="user-content-john-doe"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#john-doe">Lucas Vagofabulus ex Jerbiton<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><p>Characteristics : Int +2, Per +1, Com +1, Pre +1, Sta +3, Str -1, Dex -1, Qik -2</p>
+<p>Personality Traits : Focused +2, Temperate +2, Relaxed +1</p>
+<p>Age : 33</p>
+<p>Born : 1167</p>
 <p>Last Updated : Spring 1200</p>
 <p>Confidence : 1 (3)</p>
 <h3 id="user-content-virtues-and-flaws"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#virtues-and-flaws">Virtues and Flaws<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><ul>
 <li>Hermetic Magus (0)</li>
 <li>the Gift (0)</li>
-<li>Faerie Magic (0)</li>
-<li>Pagan (-3)</li>
+<li>Enchanting Music (0)</li>
+<li>Gentle Gift (3)</li>
+<li>Diedne Magic (+1)</li>
+<li>Free Expression (+1)</li>
+<li>Puissant Enchanting Music (+1)</li>
+<li>Affinity (Profession Troubadour) (+1)</li>
+<li>Performance Magic (+1)</li>
+<li>Well Travelled (+1)</li>
+<li>Gossip (+1)</li>
 <li>Diedne Magic (+1)</li>
 <li>Dark Secret (free major flaw)</li>
+<li>Lost Love (-1)</li>
+<li>Weak Magic Resistance (when melancholic) (-3)</li>
+<li>Driven (Major Personality: Spread heroic stories) (-3)</li>
+<li>Hedge Wizard (-1)</li>
+<li>Busybody (personality) (-1)</li>
+<li>Gossip (-1)</li>
+<li>Visions (story (-1)</li>
 </ul>
 <h3 id="user-content-abilities"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#abilities">Abilities<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
 
