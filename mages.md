@@ -8,4 +8,5 @@ List of the covenant's mages :
 + [[Melursi ex Miscellanea|Melursi sheet]] a Bee King Necromancer
 + [[Iaculatrix ex Criamon|Iaculatrix sheet]] a half-mad Criamon, twisted by the magic of two houses
 + [[Crataegus of Bjornaer]] a mage that wishes to be in both mundane and wooden realms simultaneously
++ [[Lucas ex Jerbiton]] description to be updated
 
