@@ -30,8 +30,32 @@
 
 Ability | Speciality | Start XP | Game XP | Score | XP | Comment
 -- | -- | -- | -- | -- | -- | --
-Occitan | Provençal | native |   | 5 | - | -
+Occitan | Songs | native |   | 5 | - | -
+Area Lore (Montpellier) | Patrons | 15 | -- | 2 | -- | --
+Area Lore (Provencal Tribunal)| Nobles | 15 | -- | 2 | -- | --
+Athletics | Running | 5 | -- | 1 | -- | --
+Awareness | Alertness | 5 | -- | 1 | -- | --
+Bargain | Patrons | 15 | -- | 2 | -- | --
+Carouse | Merriment | 5 | -- | 1 | -- | --
+Charm | First Impressions | 15 | -- | 2 | -- | --
+Etiquette | Court | 15 | -- | 2 | -- | --
+Folk Ken | Court | 15 | -- | 2 | -- | --
+Guile | Excuses | 5 | -- | 1 | -- | --
+Music | Lyre | 50 | -- | 4 | -- | --
+Stealth | Sneak | 15 | -- | 2 | -- | --
+Swim | Rivers | 5 | -- | 1 | -- | --
+Concentration | Spells | 15 | -- | 2 | -- | --
+Survival | Forests | 5 | -- | 1 | -- | --
+Profession (Troubadour) | Heroic Tales | 75 | -- | 5 | -- | --
+Enchanting Music | Inspiration | 30 | -- | 3 | -- | --
+Artes Liberales| Music | 5 | -- | 1 | -- | --
 Latin | Hermetic | 50 | - | 4 | - | -
+Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
+Faerie Lore | Monpellier | 5 | -- | 1 | -- | --
+Finesse | Imagonem | 30 | -- | 3 | -- | --
+Magic Theory | Spells | 50 | -- | 4 | -- | --
+Parma Magica | Mentem | 15 | -- | 2 | -- | --
+Penetration | Mentem | 5 | -- | 1 | -- | --
 
 
 <h3 id="user-content-spells"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#spells">Spells<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3 id="user-content-equipment"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#equipment">Equipment<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3 id="user-content-advancement-log"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#advancement-log">Advancement log<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><!--EndFragment-->
