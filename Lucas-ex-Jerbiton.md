@@ -23,7 +23,6 @@
 <li>Driven (Major Personality: Spread heroic stories) (-3)</li>
 <li>Hedge Wizard (-1)</li>
 <li>Busybody (personality) (-1)</li>
-<li>Gossip (-1)</li>
 <li>Visions (story (-1)</li>
 </ul>
 <h3 id="user-content-abilities"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#abilities">Abilities<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
