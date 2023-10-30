@@ -1,0 +1,1 @@
+Then do characteristics and abilities roughly - work through in order.
