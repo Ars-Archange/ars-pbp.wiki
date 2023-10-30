@@ -7,5 +7,5 @@ List of the covenant's mages :
 + [Sylvain](Sylvain) of Merinita (Forest Lore)
 + [[Melursi ex Miscellanea|Melursi sheet]] a Bee King Necromancer
 + [[Iaculatrix ex Criamon|Iaculatrix sheet]] a half-mad Criamon, twisted by the magic of two houses
-+ [[Felix of Bjornaer]] a mage that wishes to be in both mundane and wooden realms simultaneously
++ [[Crataegus of Bjornaer]] a mage that wishes to be in both mundane and wooden realms simultaneously
 
