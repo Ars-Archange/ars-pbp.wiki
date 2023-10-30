@@ -1,4 +1,4 @@
-### Felix of Bjornaer
+### Crataegus of Bjornaer
 
  Characteristics : Int +2, Per +2, Com +2, Pre +2, Sta +2, Str +2, Dex -3, Qik -3
 
