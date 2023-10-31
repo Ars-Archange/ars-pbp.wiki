@@ -255,3 +255,7 @@ Turns your familiar into a human
 ReCo28 Con, Ind, Tou
 
 Ignore Wounds and Fatigue Penalties
+
+# Background
+
+Melursi is a member of a tradition that his parens and grand parens had to reassemble from the ruins left after the fall of House Diedne, which they chose to name Coimeádaí Beacha. They posited that the tradition of bee keeping was originally an independent druidic sect that was absorbed by the followers of Diedne when the house was forming. Their studies revolved around the role of bees as messengers from the pagan celtic gods to the mortal world.
