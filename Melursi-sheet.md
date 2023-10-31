@@ -1,6 +1,8 @@
 # Melursi ex Mescillenea
 Age: 42  (born year 1158)
-Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, QIK: +0, 
+
+Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, QIK: +0
+
 ### Virtues
 * Diedne Magic  (Major,Hermetic)
 * Chthonic Magic  (Major,Hermetic, Supernatural)
