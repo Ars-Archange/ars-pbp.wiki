@@ -4,7 +4,7 @@ Age: 42  (born year 1158)
 Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, QIK: +0
 
 ### Virtues
-* Diedne Magic  (Major,Hermetic)
+* Diedne Magic  (Minor,Hermetic)
 * Chthonic Magic  (Major,Hermetic, Supernatural)
 * Bee King  (Major,Supernatural)
 * Personal Vis Source  (Minor,Hermetic)
