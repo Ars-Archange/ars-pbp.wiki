@@ -228,7 +228,7 @@ Amber Ring allows the user to fly
 Item
 
 
-## Familiar Enchantments
+## [[Familiar|Queen Bea]]
 
 * **Bind Wounds**
 
@@ -243,21 +243,15 @@ Familiar
 CrMe14 Mom, Ind, Tou
 
 
-
-Familiar
-
 * **Humaniform manifestation of the Familiar**
 
 MuAn25 Con, Ind, Tou
 
 Turns your familiar into a human
 
-Familiar
 
 * **Tireless Flight**
 
 ReCo28 Con, Ind, Tou
 
 Ignore Wounds and Fatigue Penalties
-
-Familiar
