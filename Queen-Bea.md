@@ -1,4 +1,4 @@
-"# Queen Bea
+# Queen Bea
 
 Characteristics : INT +2, PER +0, STR +0, STA +1, PRE +2, COM +0, DEX +0, QIK +0
 
@@ -39,4 +39,4 @@ Characteristics : INT +2, PER +0, STR +0, STA +1, PRE +2, COM +0, DEX +0, QIK +0
 |Animal Ken ||1
 |---|---|---|
 |Reduced Might||-5
-|Restricted Power|Bees only ritual|-1"
+|Restricted Power|Bees only ritual|-1
