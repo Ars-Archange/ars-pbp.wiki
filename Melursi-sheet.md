@@ -206,7 +206,8 @@ The target of this spell gets a +3 to all sight-based Perception rolls involving
 
 Known
 </details>
-## Gear
+
+## Equipment
 
 * **Ring of Aura Detection**
 
