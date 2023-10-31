@@ -12,3 +12,4 @@ The most important members of the covenant are :
 * [[The Companions|companions]]
 * [[The Grogs|grogs]]
 
+They follow the secret [[cult of Diedne]]
