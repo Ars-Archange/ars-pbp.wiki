@@ -1,4 +1,4 @@
-# Queen Bea
+"# Queen Bea
 
 Characteristics : INT +2, PER +0, STR +0, STA +1, PRE +2, COM +0, DEX +0, QIK +0
 
@@ -20,3 +20,29 @@ Characteristics : INT +2, PER +0, STR +0, STA +1, PRE +2, COM +0, DEX +0, QIK +0
 |Survival|Meadows|30|3
 |Animal Ken|Bees|75|5
 |Animal Handling |Bees|105|6
+
+## Abilities
+
+|Ability|Speciality|XP|Score|
+|---|---|---|---|
+|Magic Theory|Assisting|110|6
+|Teaching|Single Student|20|2
+|Artes Liberalles|Rhetoric|20|2
+|Finesse|Terram|60|4
+
+## Qualities and Inferiorities
+
+|Name|Description|#|
+|---|---|---|
+
+|Ritual Power|Grant Transformed Being|9
+
+|Lesser Power|Generate bees by rotting meat|1
+
+|Animal Ken ||1
+
+|---|---|---|
+
+|Reduced Might||-5
+
+|Restricted Power|Bees only ritual|-1"
