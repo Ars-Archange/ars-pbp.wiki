@@ -205,7 +205,9 @@ The target of this spell gets a +3 to all sight-based Perception rolls involving
 
 Known
 
-* **Aura Detection**
+## Gear
+
+* **Ring of Aura Detection**
 
 ReCo14 Mom, Ind, Per
 
@@ -220,6 +222,9 @@ ReCo18 Con, Ind, Tou
 Amber Ring allows the user to fly
 
 Item
+
+
+## Familiar Enchantments
 
 * **Bind Wounds**
 
@@ -252,43 +257,3 @@ ReCo28 Con, Ind, Tou
 Ignore Wounds and Fatigue Penalties
 
 Familiar
-
-* **Summon the Knights of the Hive**
-
-CrAn65 Mom, Gro, Tou
-
-Conjour 10 million magical honey bees with Magic Might 0
-
-WIP
-
-* **Tracing the Trail of Death’s Stench**
-
-InCo20 Con, Ind, Arc
-
-Determines the location of a specific Dead Body. To cast the spell you need a map and an Arcane Connection. After casting the spell, you can move your finger over the map at the rate of one hour per square foot of map. When your finger passes over the person’s location as represented on the map, you sense the person’s presence. (If the person is not in the area covered by the map, no sensations result.) You can locate the person to within a thumb’s width on the map. A similar spell allows you to search for a dead body (Tracing the Trail of Death’s Stench).
-
-WIP
-
-* **The Whole from the Part**
-
-InCo20 Con, Ind, Tou
-
-This spell needs to be cast on a current Arcane Connection to a human (or human like creature). This spell gives the caster a mental image of the subject’s essential nature. Thus the caster sees the subject without clothes, tattoos, scars or other mutilations. The spell does not target the actual subject; it only probes the Arcane Connection itself. Thus the spell does not need to penetrate the real subject’s Magic Resistance.
-
-WIP
-
-* **Thoughts Within Babbel**
-
-InMe25 Con, Hea, Per
-
-You can understand the speech of those within the target area. Perception or Communication stress rolls are needed for difficult exchanges. You also understand people who misuse a language that you do speak; you know what they meant to say, as well as hearing what they actually said.
-
-WIP
-
-* **Summon my Companion**
-
-ReCo40 Mom, Ind, Tou
-
-
-
-WIP
