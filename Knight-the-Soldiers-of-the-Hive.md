@@ -10,7 +10,7 @@ Imposes the Transformed Animal Virtue upon a target. This is a permanent ritual-
 + The target gains the Magic Animal, Special Virtue
 + Initially the target has a Might Score of 0
 + The target gains the Monstrous Appearance Major Inferiority, this is normally in the form of a more fearsome appearance (Red eyes, a longer stinger, spike-like hairs) but as an inferiority these features persist through any transformation.
-+ The target gains the ===== Magical Quality
++ The target gains the No Fatigue Magical Quality, they are perfect knights of the hive and have no time for rest.
 + The target gains an Essential Trait at +3 Dexterity (Defender of the Hive)
 
 Queen Bea my restore her Might used in this power at a rate of 1 point per season of rest or two points per season of rest spent entirely in her hive.
