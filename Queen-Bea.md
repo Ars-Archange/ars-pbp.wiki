@@ -1,4 +1,4 @@
-# Queen Bea
+"# Queen Bea
 
 Characteristics : INT +2, PER +0, STR +0, STA +1, PRE +2, COM +0, DEX +0, QIK +0
 
@@ -26,9 +26,9 @@ Characteristics : INT +2, PER +0, STR +0, STA +1, PRE +2, COM +0, DEX +0, QIK +0
 |Ability|Speciality|XP|Score|
 |---|---|---|---|
 |Magic Theory|Assisting|110|6
-|Teaching|Single Student|20|2
-|Artes Liberalles|Rhetoric|20|2
-|Finesse|Terram|60|4
+|Teaching|Single Student|45|3
+|Artes Liberalles|Rhetoric|5|1
+|Finesse|Terram|85|5
 
 ## Qualities and Inferiorities
 
@@ -39,4 +39,4 @@ Characteristics : INT +2, PER +0, STR +0, STA +1, PRE +2, COM +0, DEX +0, QIK +0
 |Animal Ken ||1
 |---|---|---|
 |Reduced Might||-5
-|Restricted Power|Bees only ritual|-1
+|Restricted Power|Bees only ritual|-1"
