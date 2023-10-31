@@ -1,4 +1,4 @@
-# Melursi ex Mescillenea
+# Melursi ex Miscellanea
 Age: 42  (born year 1158)
 
 Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, QIK: +0
@@ -258,4 +258,8 @@ Ignore Wounds and Fatigue Penalties
 
 # Background
 
-Melursi is a member of a tradition that his parens and grand parens had to reassemble from the ruins left after the fall of House Diedne, which they chose to name Coimeádaí Beacha. They posited that the tradition of bee keeping was originally an independent druidic sect that was absorbed by the followers of Diedne when the house was forming. Their studies revolved around the role of bees as messengers from the pagan celtic gods to the mortal world.
+Malursi was taken from his father and mother just as he was beginning his apprenticeship to become a whitesmith. His Parens, Beacha ex Miscellanea, lured him into the woods using a cloud of bees and hypnotic buzzing sound. Becha was a distant master and treated his apprentice like a prisoner and a servant, often passing down orders through his bee minions and rarely allowing him to leave their quarters. Malursi ran away several times in his first few years as an apprentice but every time he was dragged back to Cantus Arborum by grogs.
+
+After a few years of being magically ordered around by bees Malursi learned to actually talk to and command them. It was at that point that his master finally allowed him more contact with the rest of the covenant and allowed him to assist in the lab more and instructed him on the history of their small sib-tradition, Coimeádaí Beacha.
+
+The Coimeádaí Beacha were a druidic sub-cult that had been quickly been swallowed up by the followers of Diedne and then subsequently followed thim into oblivion during the Schism. Their studies revolved around the role of bees as messengers from the pagan celtic gods to the mortal world. But the exact details of their priesthood are lost to history.
