@@ -223,7 +223,7 @@ Item
 
 ReCo18 Con, Ind, Tou
 
-Amber Ring allows the user to fly
+This Amber Ring causes the wearer to fall lowly if he clenches his butt cheeks tightly. This action happens naturally when falling normally but due to the harmless nature of the effect going of on accident it was thought that it's better safe than sorry when it comes to activating your anti-falling ring.
 
 Item
 
