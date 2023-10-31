@@ -1,0 +1,16 @@
+## Knight the Soldiers of the Hive
+
+9 points, Init equal to (Qik – 20), Vim
+
+R: Touch, D: Mom, T: Group, Ritual
+
+Imposes the Transformed Animal Virtue upon a target. This is a permanent ritual-like power and costs points from the creature’s Might score as well as Might pool. This power may only be used on bees and they gain Transformed Animal Virtue, granting the following effects:
+
+(these are options per RAW but are the same for every casting of the spell)
++ The target gains the Magic Animal, Special Virtue
++ Initially the target has a Might Score of 0
++ The target gains the Monstrous Appearance Major Inferiority, this is normally in the form of a more fearsome appearance (Red eyes, a longer stinger, spike-like hairs) but as an inferiority these features persist through any transformation.
++ The target gains the ===== Magical Quality
++ The target gains an Essential Trait at +3 Dexterity (Defender of the Hive)
+
+No Hermetic equivalent: Ritual Power x 3
