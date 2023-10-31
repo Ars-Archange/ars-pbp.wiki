@@ -13,4 +13,6 @@ Imposes the Transformed Animal Virtue upon a target. This is a permanent ritual-
 + The target gains the ===== Magical Quality
 + The target gains an Essential Trait at +3 Dexterity (Defender of the Hive)
 
+Queen Bea my restore her Might used in this power at a rate of 1 point per season of rest or two points per season of rest spent entirely in her hive.
+
 No Hermetic equivalent: Ritual Power x 3
