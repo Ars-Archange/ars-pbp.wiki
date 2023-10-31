@@ -24,8 +24,7 @@
 * Heartbeast (Hawthorn) (0)
 * Ways of the Forest (+3)
 * Diedne Magic (+1)
-* Quiet Magic (+1)
-* Quiet Magic (+1)
+* Unbound Tongue (+1)
 * Still Magic (+1)
 * Careful Sorcerer (+1)
 * Premonitions (+1)
@@ -58,9 +57,12 @@
 ### Background
 
 
-**B**eing born Gifted is not much than a curse if you parents hate your guts for no fault of yours whatsoever. At the paltry age of six, he lied, legs broken, in a ditch, struggling for breath as rainwater rose quickly, threatening to drown. Woman came, words fell from her lips, engulfing him and lifting him up.
-**W**hether she was genuinely a nice person or a greedy one, mage of House Jerbiton saved a boy, determined his Gift and sold him to Lacerta Bjornaer of Cantus Arborum. There, he was given some time to study Latin and Artes Liberales before his Arts were Opened and his tricks were turned into communion with trees and underbush. He, however, didn't seem to understand any magics of the Order - even simplest cantations didn't work when he tried them. His Heartbeast was obsure enough too, so that Lacerta had to search far and wide for House wisdom to bring it forth. Only after it was uncovered and awakened to be a Hawthorn, his magic powers were able to flourish.
-**S**till, he only had ten years to study and still his limitations were there. Between all of that and need to balance ancient secrets and House loyalty, Lacerta mostly used her time to indoctrinate him into secrecy and silence - so Crataegus' self-esteem and magical prowess both plummeted as his Gauntlet drowe near. Only having a precious few spells to his name, he was desperate to prove himself and so pursued dedication to his Clan doggedly, doing everything he could to serve his House.
-**W**hich, for him, meant spying on mundane militant and religious leaders passing through the Tribunal so as to timely notice their - willful or unwitting - advances on sacred places. For a time, he even had to do so personally, eavesdropping and begging for alms - a Gifted cripple, he was mistreated grossly, but did not abandon his task. 
+Being born Gifted is not much than a curse if you parents hate your guts for no fault of yours whatsoever. At the paltry age of six, he lied, legs broken, in a ditch, struggling for breath as rainwater rose quickly, threatening to drown. Woman came, words fell from her lips, engulfing him and lifting him up.
+
+Whether she was genuinely a nice person or a greedy one, mage of House Jerbiton saved a boy, determined his Gift and sold him to Lacerta Bjornaer of Cantus Arborum. There, he was given some time to study Latin and Artes Liberales before his Arts were Opened and his tricks were turned into communion with trees and underbush. He, however, didn't seem to understand any magics of the Order - even simplest cantations didn't work when he tried them. His Heartbeast was obsure enough too, so that Lacerta had to search far and wide for House wisdom to bring it forth. Only after it was uncovered and awakened to be a Hawthorn, his magic powers were able to flourish.
+
+Still, he only had ten years to study and still his limitations were there. Between all of that and need to balance ancient secrets and House loyalty, Lacerta mostly used her time to indoctrinate him into secrecy and silence - so Crataegus' self-esteem and magical prowess both plummeted as his Gauntlet drowe near. Only having a precious few spells to his name, he was desperate to prove himself and so pursued dedication to his Clan doggedly, doing everything he could to serve his House.
+
+Which, for him, meant spying on mundane militant and religious leaders passing through the Tribunal so as to timely notice their - willful or unwitting - advances on sacred places. At first, he was merely riding eyes and ears of lowly servants so as to discover mundane ways.
 
 ###  Advancement log
