@@ -1,6 +1,7 @@
 ### Melursi ex Mescillenea
 Age: 42  (born year 1158)
-Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, QIK: +0, ### Virtues
+Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, QIK: +0, 
+### Virtues
 * Diedne Magic  (Major,Hermetic)
 * Chthonic Magic  (Major,Hermetic, Supernatural)
 * Bee King  (Major,Supernatural)
@@ -18,6 +19,7 @@ Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, 
 * Pagan  (Major,Story)
 * Witch Marks  (Minor,General, Tainted)
 * Fragile Constitution  (Minor,General)
+
 ## Arts
 | Art | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
@@ -36,6 +38,7 @@ Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, 
 |Mentem|78|135|20|213|
 |Terram|0|0|0|0|
 |Vim|10|0|4|10|
+
 ### Abilities
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
