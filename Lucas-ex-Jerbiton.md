@@ -46,7 +46,8 @@ Swim | Rivers | 5 | -- | 1 | -- | --
 Concentration | Spells | 15 | -- | 2 | -- | --
 Survival | Forests | 5 | -- | 1 | -- | --
 Profession (Troubadour) | Heroic Tales | 75 | -- | 5 | -- | --
-Enchanting Music | Inspiration | 30 | -- | 3 | -- | --
+Enchanting Music | Inspiration | 30 | -- | 3 | -- | Puissant +2
+Diedne Lore | -- | 5 | -- | 1 | -- | --
 Artes Liberales| Music | 5 | -- | 1 | -- | --
 Latin | Hermetic | 50 | - | 4 | - | -
 Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
