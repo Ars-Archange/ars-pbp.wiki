@@ -32,9 +32,11 @@ Characteristics : INT +2, PER +0, STR +0, STA +1, PRE +2, COM +0, DEX +0, QIK +0
 
 ## Qualities and Inferiorities
 
+[[Create Page|Knight the Soldiers of the Hive]]
+
 |Name|Description|#|
 |---|---|---|
-|[Ritual Power]Knight the Soldiers of the Hive|Grant Transformed Being|9
+|[Ritual Power]|Grant Transformed Being|9
 |Lesser Power|Generate bees by rotting meat|1
 |Animal Ken ||1
 |---|---|---|
