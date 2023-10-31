@@ -61,6 +61,7 @@ Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, 
 
 ## Spells
 
+<details> <Summary>Spell List</Summary>
 * **Memory Palace of the Sage**
 
 CrMe25 Mom, Ind, Per
@@ -204,7 +205,7 @@ ReMe20 Sun, Ind, Eye
 The target of this spell gets a +3 to all sight-based Perception rolls involving a specific object or quality defined at the time of casting. Examples might include the color red, a particular person, or a unusually shaped shell. Magi often employ this spell to help their servants locate a particular type of vis, as long as they have a sample to show the servant. It does not give the target any extra senses, just more sensitivity to a particular visual characteristic.
 
 Known
-
+</details>
 ## Gear
 
 * **Ring of Aura Detection**
