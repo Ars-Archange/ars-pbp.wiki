@@ -11,10 +11,10 @@ Other members:
 + [[Bartomeus ex Bonisagus|bartomeus sheet]] a Bonisagus Archaeologist Seeker
 + [[Sylvain of Merinita|Sylvain]] (Forest Lore)
 + [[Crataegus of Bjornaer]] a mage that wishes to be in both mundane and wooden realms simultaneously
++ [[Melursi ex Miscellanea|Melursi sheet]] a Bee King Necromancer
 
 
 Unfinished
-+ [[Melursi ex Miscellanea|Melursi sheet]] a Bee King Necromancer
 + [[Iaculatrix ex Criamon|Iaculatrix sheet]] a half-mad Criamon, twisted by the magic of two houses
 + [[Lucas ex Jerbiton]] a visionary Troubadour with Performance Magic
 + [[Hypatia of Tytalus|Hypatia-of-Tytalus]] description to do
