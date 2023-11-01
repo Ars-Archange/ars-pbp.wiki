@@ -7,7 +7,7 @@ Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, 
 * Diedne Magic  (Minor,Hermetic)
 * Chthonic Magic  (Major,Hermetic, Supernatural)
 * Bee King  (Major,Supernatural)
-* Personal Vis Source  (Minor,Hermetic)
+* Imbued with the Spirit of Mentem  (Minor,Hermetic)
 * Leadworker  (Minor,Hermetic)
 * Minor Magical Focus (Insects)
 * Inventive Genius  (Minor,Hermetic)
