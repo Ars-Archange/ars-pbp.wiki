@@ -8,7 +8,7 @@ _Bartomeus in 1200_
 
 Current Year: Spring 1200
 
-### **From The Chronicles of Bartomeus du Bois ex Bonisagus, Collected by Hildegard of Châteaurenard**
+### **From The Chronicles of Bartomeus DelBosc ex Bonisagus, Collected by Hildegard of Châteaurenard**
 
 [[The Early Years|Bartomeus Journal 1]]
 
