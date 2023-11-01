@@ -1,5 +1,11 @@
-List of the covenant's mages :
+Inner members of the covenant:
 
++ [[Lacerta of Bjornaer|NPC-lacerta]] Princeps of the covenant
++ [[Deirdre of Merenita|NPC-deirdre]] Procurator of the covenant
++ [[Falca Ex Miscellanea|NPC-falca]] Rector
+
+
+Other members:
 
 + [[Templatus of Diedne|template]] This mage set an example of what you all want to look like.
 + [[Rapax ex Miscellanea|rapax_sheet]] a shape-shifting wild magus
