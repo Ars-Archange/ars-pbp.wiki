@@ -24,7 +24,7 @@
 * Heartbeast (Hawthorn) (0)
 * Ways of the Forest (+3)
 * Diedne Magic (+1)
-* Parma Magica (+1)
+* Puissant Parma Magica (+1)
 * Unbound Tongue (+1)
 * Still Magic (+1)
 * Careful Sorcerer (+1)
