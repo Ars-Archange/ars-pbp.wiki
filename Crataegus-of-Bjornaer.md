@@ -38,6 +38,11 @@
 * Weak Parens (-1)
 * Slow Caster (-1)
 
+###  Mysteries
+
+* The Trial of Self Control: Deleterious Circumstances (Hungry) and Strong Willed
+* The Deed of the Woodland Warden: Awakening
+* The Oath of the Helpful Stranger: Magical Focus (Wards)
 
 ###  Abilities
 
@@ -64,6 +69,10 @@ Whether she was genuinely a nice person or a greedy one, mage of House Jerbiton 
 
 Still, he only had ten years to study and still his limitations were there. Between all of that and need to balance ancient secrets and House loyalty, Lacerta mostly used her time to indoctrinate him into secrecy and silence - so Crataegus' self-esteem and magical prowess both plummeted as his Gauntlet drowe near. Only having a precious few spells to his name, he was desperate to prove himself and so pursued dedication to his Clan doggedly, doing everything he could to serve his House.
 
-Which, for him, meant spying on mundane militant and religious leaders passing through the Tribunal so as to timely notice their - willful or unwitting - advances on sacred places. At first, he was merely riding eyes and ears of lowly servants so as to discover mundane ways. He was able to learn some about their plans, but it rarely was much. Then, he grew brazen enough to take over the mind of one servant to eavesdrop intensely. It bore fruit, but maintaining another life undisturbed was bothersome for such a small gain. 
+Which, for him, meant spying on mundane militant and religious leaders passing through the Tribunal so as to timely notice their - willful or unwitting - advances on sacred places. At first, he was merely riding eyes and ears of lowly servants so as to discover mundane ways. He was able to learn some about their plans, but it rarely was much. Then, he grew brazen enough to take over the mind of one servant to eavesdrop intensely. It bore fruit, but maintaining another life undisturbed was bothersome for such a small gain. So, he took over a courtier and maneuvered him high enough to hear more. Such was his duty to his Clan and House.
+
+For himself, Crataegus felt satisfied with growing apart from the covenant and sitting in the woods alone. When he needed a laboratory, he returned to Cantus Arborum, but, for the most part, forest was his home. In long conversations with trees he found wisdom unrivalled and beasts gave him a perspective that was fleeting even by human standards.
+
+As he proceeded with his Initiations, however, he found that a Talisman was much in order to improve his mastery in wards. An oak was fitting for such a goal, but, being a tree, was not all that intent on moving. So, Crataegus set his own laboratory just around it, outfitting it with two mundanes of no family or name - he needed things to be moved around, after all. Such, entwined with his Talisman, he remains, watching over mundanes nearby for any sign of transgression.
 
 ###  Advancement log
