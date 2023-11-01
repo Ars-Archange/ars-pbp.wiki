@@ -5,3 +5,4 @@ During that period, Cantus Arborum's members were still experimenting with the p
 Falca is a wanderer, frequently traveling in search of new magical creatures to hunt. However, the members of the covenant are aware of her true objective: discovering ancient Diedne sites and uncovering their secrets.
 
 She is Rapax's Parens
+![](https://www.worldanvil.com/uploads/images/ef81c0d890ef339e85f67a1c73e6aee2.jpg)
