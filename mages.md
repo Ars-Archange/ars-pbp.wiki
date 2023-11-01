@@ -14,6 +14,7 @@ Other members:
 + [[Iaculatrix ex Criamon|Iaculatrix sheet]] a half-mad Criamon, twisted by the magic of two houses
 + [[Crataegus of Bjornaer]] a mage that wishes to be in both mundane and wooden realms simultaneously
 + [[Lucas ex Jerbiton]] a visionary Troubadour with Performance Magic
++ [[Hypatia-of-Tytalus]] description to do
 
 
 [[Template|template]] for mages. Usable for Companions and Grogs too...
