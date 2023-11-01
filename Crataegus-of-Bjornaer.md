@@ -24,6 +24,7 @@
 * Heartbeast (Hawthorn) (0)
 * Ways of the Forest (+3)
 * Diedne Magic (+1)
+* Parma Magica (+1)
 * Unbound Tongue (+1)
 * Still Magic (+1)
 * Careful Sorcerer (+1)
@@ -63,6 +64,6 @@ Whether she was genuinely a nice person or a greedy one, mage of House Jerbiton 
 
 Still, he only had ten years to study and still his limitations were there. Between all of that and need to balance ancient secrets and House loyalty, Lacerta mostly used her time to indoctrinate him into secrecy and silence - so Crataegus' self-esteem and magical prowess both plummeted as his Gauntlet drowe near. Only having a precious few spells to his name, he was desperate to prove himself and so pursued dedication to his Clan doggedly, doing everything he could to serve his House.
 
-Which, for him, meant spying on mundane militant and religious leaders passing through the Tribunal so as to timely notice their - willful or unwitting - advances on sacred places. At first, he was merely riding eyes and ears of lowly servants so as to discover mundane ways.
+Which, for him, meant spying on mundane militant and religious leaders passing through the Tribunal so as to timely notice their - willful or unwitting - advances on sacred places. At first, he was merely riding eyes and ears of lowly servants so as to discover mundane ways. He was able to learn some about their plans, but it rarely was much. Then, he grew brazen enough to take over the mind of one servant to eavesdrop intensely. It bore fruit, but maintaining another life undisturbed was bothersome for such a small gain. 
 
 ###  Advancement log
