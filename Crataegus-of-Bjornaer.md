@@ -52,13 +52,14 @@
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 | Magic Theory | Inventing Spells | 50 | 0 | 4 | 50 |---|
 | Gothic | Initiations | 5 | 0 | 1 | 5 |---|
-| House Bjornaer Lore | Initiating Self | 5 | 0 | 1 | 5 |---|
+| House Bjornaer Lore | Initiating Self | 30 | 0 | 1 | 5 |---|
 | House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|
-| House Diedne Lore | Turning into heartbeast | 5 | 0 | 1 | 5 |---|
+| Heartbeast| Turning into heartbeast | 15 | 0 | 2 | 15 |---|
+| Nature Lore | Awakening | 0 | 0 | 0 | 0 | of the Forest |
 | Artes Liberales | Reading | 5 | 0 | 1 | 5 |---|
 | Awareness | Alertness | 30 | 0 | 3 | 30 |---|
 | Charm | Pleas | 30 | 0 | 3 | 30 |---|
-| Intrigue | Rumours | 15 | 0 | 2 | 15 |---|
+| Intrigue | Rumours | 30 | 0 | 3 | 30 |---|
 | Folk Ken | Violence | 30 | 0 | 3 | 30 |---|
 | Occitan | Provençal | native |  | 5 | - |---|
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|
@@ -69,9 +70,9 @@
 | Art | Start XP | Game XP | Score | XP | Comment |
 | **Creo** | 0 |---|---|---|---|
 | **Muto** | 0 |---|---|---|---|
-| **Intellego** | 1 |---|---|---|---|
+| **Intellego** | 1 |---|---| 1 |---|
 | **Perdo** | 0 |---|---|---|---|
-| **Rego** | 15 |---|---|---|---|
+| **Rego** | 45 |---|---| 9 |---|
 | _Animal_ | 0 |---|---|---|---|
 | _Aquam_ | 0 |---|---|---|---|
 | _Auram_ | 0 |---|---|---|---|
@@ -79,7 +80,7 @@
 | _Herbam_ | 0 |---|---|---|---|
 | _Ignem_ | 0 |---|---|---|---|
 | _Imaginem_ | 0 |---|---|---|---|
-| _Mentem_ | 66 |---|---|---| Affinity |
+| _Mentem_ | 105 |---|---| 14 | Affinity |
 | _Terram_ | 0 |---|---|---|---|
 | _Vim_ | 0 |---|---|---|---|
 
@@ -139,3 +140,9 @@ Apprenticeship:
 * Intellego 1
 * Rego 15
 * Mentem 44*1.5
+Magushood:
+* 1187: Rego 15, Intrigue 15
+* 1188: House Bjornaer Lore 25, Rego 5
+* 1189: Mentem 15*1.5, Heartveast 10, Rego 5
+* 1190: House Bjornaer Lore 20, Mentem 10*1.5
+* 1191: Initiations into the first Clan Mystery
