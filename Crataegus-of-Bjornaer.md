@@ -93,6 +93,7 @@
 * Master's Message: (HP, p.80), allows spells up to 20-th level - ReVi 15
 * Borrow the Eyes of Another: as Borrow the Eyes of Another (A&A, p.33), but Touch and Sun - InMe 20
 * Borrow the Ears of Another: as Borrow the Eyes of Another (A&A, p.33), but Touch and Sun, and targeting hearing - InMe 20
+* Wide Causeway: Minute of Reckoning, but Touch and allows spells up to 45-th level - ReVi 30
 * Lunar Possession: as Enslave the Mortal Mind (ArM, p.152), but Moon - ReMe 45
 
 ### Spells Casted Easily
@@ -102,11 +103,12 @@
 ### Heartbeast
 * Oak: Int +2, Per -2, Com -3, Pre -3, Str +8, Sta +5, Dex -1, Qik -5
 * Size +5
-* Qualities: No Fatigue
+* Qualities: Tireless, Hardy
 * Branch Attack: Init +5, Attack +5, Defense +1, Damage +10
 * Soak +15
 * Wound Penalties: –1 (1–10), –3 (11–20), –5 (21–30), Incapacitated (31-40), Dead (41+)
-* Abilities: Brawl 3 (branch)
+* Fatigue Penalties: Winded, Winded, Winded, Weary,Weary, Tired, Dazed 
+* Abilities: Brawl 3 (branch), Survival 5 (forest)
 * Branch Weapon: Init +10, Atk 
 +4, Dfn +2, Dam +2
 
@@ -160,7 +162,7 @@ Magushood:
 * 1193: Learning Nature Lore, Mentem 5*1.5, Nature Lore 15
 * 1194: Mentem 30*1.5
 * 1195: Creo 1, Muto 1, Intellego 1, Perdo 1, Terram 1, Mentem 25*1.5
-* 1196: Inventing Lunar Possession 30
-* 1197: The Deed of the Woodland Warden, Inventing Lunar Possession 15, Penetration 5
-* 1198: Sourcing Longevity Ritual of 50, Establishing personal laboratory in the forest
-* 1199: Opening Tree-Talisman, attuning Tree-Talisman
+* 1196: Inventing Wide Causeway (30)
+* 1197: Inventing Lunar Possession 30
+* 1198: The Deed of the Woodland Warden, Inventing Lunar Possession 15, Penetration 5
+* 1199: Sourcing Longevity Ritual of 50, Opening Tree-Talisman, Attuning Tree-Talisman
