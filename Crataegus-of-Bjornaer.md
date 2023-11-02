@@ -57,7 +57,7 @@
 | House Bjornaer Lore | Initiating Self | 30 | 0 | 1 | 5 |---|---|
 | House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|---|
 | Heartbeast| Turning into heartbeast | 15 | 0 | 2 | 15 |---|---|
-| Nature Lore | Awakening | 0 | 0 | 0 | 0 | of the Forest |
+| Nature Lore | Awakening | 15 | 0 | 2 | 15 | of the Forest |
 | Artes Liberales | Reading | 5 | 0 | 1 | 5 |---|---|
 | Awareness | Alertness | 30 | 0 | 3 | 30 |---|---|
 | Charm | Pleas | 30 | 0 | 3 | 30 |---|---|
@@ -83,7 +83,7 @@
 | _Herbam_ | 0 |---|---|---|---|
 | _Ignem_ | 0 |---|---|---|---|
 | _Imaginem_ | 0 |---|---|---|
-| _Mentem_ | 105 |---| 14+3 | 105 | Affinity |
+| _Mentem_ | 131 |---| 14+3 | 131 | Affinity |
 | _Terram_ | 0 |---|---|---|---|
 | _Vim_ | 0 |---|---|---|---|
 
@@ -94,6 +94,8 @@
 * Master's Message: (HP, p.80), allows spells up to 20-th level - ReVi 15
 * Borrow the Eyes of Another: as Borrow the Eyes of Another (A&A, p.33), but Touch and Sun - InMe 20
 * Borrow the Ears of Another: as Borrow the Eyes of Another (A&A, p.33), but Touch and Sun, and targeting hearing - InMe 20
+* Chamber of Connections: as Minute of Reckoning, but Touch and Room and allows spells up to 15-th level - ReVi 10
+* Handshake of Bonding: as Minute of Reckoning, but Touch and Group and allows spells up to 15-th level - ReVi 10
 
 ### Heartbeast
 * Oak: Int +2, Per -2, Com -3, Pre -3, Str +8, Sta +5, Dex -1, Qik -5
@@ -151,4 +153,5 @@ Magushood:
 * 1188: House Bjornaer Lore 25, Rego 5
 * 1189: Mentem 15*1.5, Heartveast 10, Rego 5
 * 1190: House Bjornaer Lore 20, Mentem 10*1.5
-* 1191: Initiations into the first Clan Mystery
+* 1191: Inventing Chamber of Connections, Inventing Handshake of Bonding, The Trial of Self Control, Learning Nature Lore
+* 1192: Mentem 15*1.5, Nature Lore 15
