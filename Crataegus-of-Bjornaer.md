@@ -164,4 +164,4 @@ Magushood:
 * 1196: Inventing Lunar Possession 30
 * 1197: The Deed of the Woodland Warden, Inventing Lunar Possession 15, Penetration 5
 * 1198: Sourcing Longevity Ritual of 50, Establishing personal laboratory in the forest
-* 1199: The Oath of the Helpful Stranger, Opening Tree-Talisman, attuning Tree-Talisman
+* 1199: Opening Tree-Talisman, attuning Tree-Talisman
