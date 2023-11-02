@@ -62,6 +62,7 @@ Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, 
 |Survival||5|0|1|5||
 
 ## Spells
+[[Grimoire Link|Melursi-Grimoire]]
 
 <details> <Summary>Spell List</Summary>
 * **Memory Palace of the Sage**
@@ -229,6 +230,7 @@ Item
 
 
 ## [[Familiar|Queen Bea]]
+[[This is also a link|Queen Bea]]
 
 * **Bind Wounds**
 
@@ -258,7 +260,7 @@ Ignore Wounds and Fatigue Penalties
 
 # Background
 
-Malursi was taken from his father and mother just as he was beginning his apprenticeship to become a whitesmith. His Parens, Beacha ex Miscellanea, lured him into the woods using a cloud of bees and hypnotic buzzing sound. Becha was a distant master and treated his apprentice like a prisoner and a servant, often passing down orders through his bee minions and rarely allowing him to leave their quarters. Malursi ran away several times in his first few years as an apprentice but every time he was dragged back to Cantus Arborum by grogs.
+Melursi was taken from his father and mother just as he was beginning his apprenticeship to become a whitesmith. His Parens, Beacha ex Miscellanea, lured him into the woods using a cloud of bees and hypnotic buzzing sound. Becha was a distant master and treated his apprentice like a prisoner and a servant, often passing down orders through his bee minions and rarely allowing him to leave their quarters. Melursi ran away several times in his first few years as an apprentice but every time he was dragged back to Cantus Arborum by grogs.
 
 After a few years of being magically ordered around by bees Malursi learned to actually talk to and command them. It was at that point that his master finally allowed him more contact with the rest of the covenant and allowed him to assist in the lab more and instructed him on the history of their small sib-tradition, Coimeádaí Beacha.
 
