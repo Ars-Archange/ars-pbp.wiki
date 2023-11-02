@@ -49,43 +49,42 @@
 
 ###  Abilities
 
-|---|---|---|---|---|---|
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
-|---|---|---|---|---|---|
-| Magic Theory | Inventing Spells | 50 | 0 | 4 | 50 |---|
-| Gothic | Initiations | 5 | 0 | 1 | 5 |---|
-| House Bjornaer Lore | Initiating Self | 30 | 0 | 1 | 5 |---|
-| House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|
-| Heartbeast| Turning into heartbeast | 15 | 0 | 2 | 15 |---|
+|---|---|---|---|---|---|---|
+| Magic Theory | Inventing Spells | 50 | 0 | 4 | 50 |---|---|
+| Gothic | Initiations | 5 | 0 | 1 | 5 |---|---|
+| House Bjornaer Lore | Initiating Self | 30 | 0 | 1 | 5 |---|---|
+| House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|---|
+| Heartbeast| Turning into heartbeast | 15 | 0 | 2 | 15 |---|---|
 | Nature Lore | Awakening | 0 | 0 | 0 | 0 | of the Forest |
-| Artes Liberales | Reading | 5 | 0 | 1 | 5 |---|
-| Awareness | Alertness | 30 | 0 | 3 | 30 |---|
-| Charm | Pleas | 30 | 0 | 3 | 30 |---|
-| Intrigue | Rumours | 30 | 0 | 3 | 30 |---|
-| Folk Ken | Violence | 30 | 0 | 3 | 30 |---|
-| Occitan | Provençal | native |  | 5 | - |---|
-| Latin | Hermetic | 50 | 0 | 4 | 50 |---|
+| Artes Liberales | Reading | 5 | 0 | 1 | 5 |---|---|
+| Awareness | Alertness | 30 | 0 | 3 | 30 |---|---|
+| Charm | Pleas | 30 | 0 | 3 | 30 |---|---|
+| Intrigue | Rumours | 30 | 0 | 3 | 30 |---|---|
+| Folk Ken | Violence | 30 | 0 | 3 | 30 |---|---|
+| Occitan | Provençal | native |  | 5 | - |---|---|
+| Latin | Hermetic | 50 | 0 | 4 | 50 |---|---|
 
 
 ###  Arts
 
 | Art | Start XP | Game XP | Score | XP | Comment |
-|---|---|---|---|---|---|
-| **Creo** | 0 |---|---|---|---|
-| **Muto** | 0 |---|---|---|---|
-| **Intellego** | 1 |---|---| 1 |---|
-| **Perdo** | 0 |---|---|---|---|
-| **Rego** | 45 |---|---| 9 |---|
-| _Animal_ | 0 |---|---|---|---|
-| _Aquam_ | 0 |---|---|---|---|
-| _Auram_ | 0 |---|---|---|---|
-| _Corpus_ | 0 |---|---|---|---|
-| _Herbam_ | 0 |---|---|---|---|
-| _Ignem_ | 0 |---|---|---|---|
+|---|---|---|---|---|---|---|
+| **Creo** | 0 |---|---|---|---|---|
+| **Muto** | 0 |---|---|---|---|---|
+| **Intellego** | 1 |---|---| 1 |---|---|
+| **Perdo** | 0 |---|---|---|---|---|
+| **Rego** | 45 |---|---| 9 |---|---|
+| _Animal_ | 0 |---|---|---|---|---|
+| _Aquam_ | 0 |---|---|---|---|---|
+| _Auram_ | 0 |---|---|---|---|---|
+| _Corpus_ | 0 |---|---|---|---|---|
+| _Herbam_ | 0 |---|---|---|---|---|
+| _Ignem_ | 0 |---|---|---|---|---|
 | _Imaginem_ | 0 |---|---|---|---|
-| _Mentem_ | 105 |---|---| 14 | Affinity |
-| _Terram_ | 0 |---|---|---|---|
-| _Vim_ | 0 |---|---|---|---|
+| _Mentem_ | 105 |---|---| 14 | Affinity |---|
+| _Terram_ | 0 |---|---|---|---|---|
+| _Vim_ | 0 |---|---|---|---|---|
 
 ###  Spells
 * Lord of Itself: Lord of the Trees (ArM, p.139), but Personal and Diameter - ReHe 15
