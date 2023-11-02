@@ -132,7 +132,7 @@ Opening the Intangible Tunnel | ReVi | 5
 Maintaining the demanding spell | ReVi | 25
 Converse with Plant and Tree | InHe | 25
 Lift the Dangling Puppet | ReCo | 15
-Doublet of Impenetrable Silk   (MuAn 15) | MuAn | 15
+Doublet of Impenetrable Silk | MuAn | 15
 500 Pace Step | ReCo | 20
 Call to Slumber | ReMe | 10
 Crystal Dart | ReTe | 10
