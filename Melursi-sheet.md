@@ -4,9 +4,9 @@ Age: 42  (born year 1158)
 Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, QIK: +0
 
 ### Virtues
-* Diedne Magic  (Minor,Hermetic)
+* Diedne Magic  (Minor,Hermetic)*
 * Chthonic Magic  (Major,Hermetic, Supernatural)
-* Bee King  (Major,Supernatural)
+* Bee King  (Major,Supernatural)*
 * Imbued with the Spirit of Mentem  (Minor,Hermetic)
 * Leadworker  (Minor,Hermetic)
 * Minor Magical Focus (Insects)
@@ -17,7 +17,7 @@ Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, 
 ### Flaws
 * Driven  (Major,Personality)
 * Higher Purpose  (Minor,Personality)
-* Necessary Condition : His chosen tree lives  (Major,Hermetic)
+* Necessary Condition : His chosen tree lives  (Major,Hermetic)*
 * Pagan  (Major,Story)
 * Witch Marks  (Minor,General, Tainted)
 * Fragile Constitution  (Minor,General)
