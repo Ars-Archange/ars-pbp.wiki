@@ -32,6 +32,7 @@
 
 * Cyclic Magic Negative, night (-1)
 * Dark Secret (0)
+* Deficient Form Imaginem
 * Tormenting Master (-3)
 * Overconfident (-3)
 * Self Confident (0)
