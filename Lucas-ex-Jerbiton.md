@@ -40,13 +40,13 @@ Charm | First Impressions | 15 | -- | 2 | -- | --
 Etiquette | Court | 15 | -- | 2 | -- | --
 Folk Ken | Court | 15 | -- | 2 | -- | --
 Guile | Excuses | 5 | -- | 1 | -- | --
-Music | Lyre | 50 | -- | 4 | -- | --
+Music | Lyre | 30 | -- | 3 | -- | --
 Stealth | Sneak | 15 | -- | 2 | -- | --
 Swim | Rivers | 5 | -- | 1 | -- | --
 Concentration | Spells | 15 | -- | 2 | -- | --
 Survival | Forests | 5 | -- | 1 | -- | --
 Profession (Troubadour) | Heroic Tales | 75 | -- | 5 | -- | --
-Enchanting Music | Inspiration | 30 | -- | 3 | -- | Puissant +2
+Enchanting Music | Inspiration | 50 | -- | 4 | -- | Puissant +2
 Diedne Lore | -- | 5 | -- | 1 | -- | --
 Artes Liberales| Music | 5 | -- | 1 | -- | --
 Latin | Hermetic | 50 | - | 4 | - | -
