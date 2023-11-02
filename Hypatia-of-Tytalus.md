@@ -32,7 +32,7 @@
 
 * Cyclic Magic Negative, night (-1)
 * Dark Secret (0)
-* Mentor (-1)
+* Tormenting Master (-3)
 * Overconfident (-3)
 * Self Confident (0)
 * Small Frame (-1)
