@@ -20,6 +20,7 @@
 * Hermetic Magus (0)
 * the Gift (0)
 * Affinity With Rego (+1)
+* Arcane Lore (+1)
 * Book Learner (+1)
 * Cautious with Guile (+1)
 * Clear Thinker (+1)
