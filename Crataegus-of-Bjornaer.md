@@ -33,7 +33,7 @@
 * Affinity with Mentem (+1)
 * Careful Sorcerer (+1)
 * Nyktophylax (+1)
-* Dark Secret (free major flaw)
+* Dark Secret (0)
 * Necessary Condition [Heartbeast] (-3)
 * Crippled (-3)
 * Busybody (-1)
@@ -109,8 +109,7 @@
 * Wound Penalties: –1 (1–10), –3 (11–20), –5 (21–30), Incapacitated (31-40), Dead (41+)
 * Fatigue Penalties: Winded, Winded, Winded, Weary,Weary, Tired, Dazed 
 * Abilities: Brawl 3 (branch), Survival 5 (forest)
-* Branch Weapon: Init +10, Atk 
-+4, Dfn +2, Dam +2
+* Branch Weapon: Init +10, Atk +4, Dfn +2, Dam +2
 
 ### Equipment
 
