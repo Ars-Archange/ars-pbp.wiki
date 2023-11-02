@@ -1,0 +1,141 @@
+### Crataegus of Bjornaer
+
+* Characteristics : Int +2, Per +2, Com +3, Pre +3, Sta +0, Str +0, Dex -3, Qik -3
+* Heartbeast: Int +2, Per +0, Com +0, Pre +0, Str +8, Sta +5, Dex -3, Qik -5
+
+* Personality Traits : Petty -2, Controlling +2, Stubborn +2
+
+* Sigil : Robustness
+
+* Age : 23
+
+* Born : 1162
+
+* Apprenticed : 1171
+
+* Gauntleted : 1186
+
+* Last Updated : Spring 1200
+
+* Confidence : 1 (3)
+
+
+###  Virtues and Flaws
+
+* Hermetic Magus (0)
+* the Gift (0)
+* Heartbeast (Hawthorn) (0)
+* Ways of the Forest (+3)
+* Diedne Magic (+1)
+* Puissant Parma Magica (+1)
+* Unbound Tongue (+1)
+* Affinity with Mentem (+1)
+* Careful Sorcerer (+1)
+* Premonitions (+1)
+* Nyktophylax (+1)
+* Dark Secret (free major flaw)
+* Necessary Condition [Heartbeast] (-3)
+* Crippled (-3)
+* Busybody (-1)
+* Clumsy (-1)
+* Weak Parens (-1)
+* Slow Caster (-1)
+
+###  Mysteries
+
+* The Trial of Self Control: Deleterious Circumstances (Hungry) and Strong Willed
+* The Deed of the Woodland Warden: Awakening
+* The Oath of the Helpful Stranger: Magical Focus (Wards)
+
+###  Abilities
+
+|Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
+| Magic Theory | Inventing Spells | 50 | 0 | 4 | 50 |---|
+| Gothic | Initiations | 5 | 0 | 1 | 5 |---|
+| House Bjornaer Lore | Initiating Self | 5 | 0 | 1 | 5 |---|
+| House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|
+| House Diedne Lore | Turning into heartbeast | 5 | 0 | 1 | 5 |---|
+| Artes Liberales | Reading | 5 | 0 | 1 | 5 |---|
+| Awareness | Alertness | 30 | 0 | 3 | 30 |---|
+| Charm | Pleas | 30 | 0 | 3 | 30 |---|
+| Intrigue | Rumours | 15 | 0 | 2 | 15 |---|
+| Folk Ken | Violence | 30 | 0 | 3 | 30 |---|
+| Occitan | Provençal | native |  | 5 | - |---|
+| Latin | Hermetic | 50 | 0 | 4 | 50 |---|
+
+
+###  Arts
+
+| Art | Start XP | Game XP | Score | XP | Comment |
+| **Creo** | 0 |---|---|---|---|
+| **Muto** | 0 |---|---|---|---|
+| **Intellego** | 1 |---|---|---|---|
+| **Perdo** | 0 |---|---|---|---|
+| **Rego** | 15 |---|---|---|---|
+| _Animal_ | 0 |---|---|---|---|
+| _Aquam_ | 0 |---|---|---|---|
+| _Auram_ | 0 |---|---|---|---|
+| _Corpus_ | 0 |---|---|---|---|
+| _Herbam_ | 0 |---|---|---|---|
+| _Ignem_ | 0 |---|---|---|---|
+| _Imaginem_ | 0 |---|---|---|---|
+| _Mentem_ | 66 |---|---|---| Affinity |
+| _Terram_ | 0 |---|---|---|---|
+| _Vim_ | 0 |---|---|---|---|
+
+###  Spells
+* Lord of Itself: Lord of the Trees (ArM, p.139), but Personal and Diameter - ReHe 15
+* Minute of Reckoning: (HP, p.80), allows spells up to 15-th level - ReVi 15
+* Unraveling the Fabric of Vim: (ArM, p.161), alllws spells up to 15+stress-th level - PeVi 5
+* Master's Message: (HP, p.80), allows spells up to 20-th level - ReVi 15
+* Borrow the Eyes of Another: as Borrow the Eyes of Another (A&A, p.33), but Touch and Sun - InMe 20
+* Borrow the Ears of Another: as Borrow the Eyes of Another (A&A, p.33), but Touch and Sun, and targeting hearing - InMe 20
+
+### Heartbeast
+* Oak: Int +2, Per -2, Com -3, Pre -3, Str +8, Sta +5, Dex -1, Qik -5
+* Size +5
+* Qualities: No Fatigue
+* Branch Attack: Init +5, Attack +5, Defense +1, Damage +10
+* Soak +15
+* Wound Penalties: –1 (1–10), –3 (11–20), –5 (21–30), Incapacitated (31-40), Dead (41+)
+* Abilities: Brawl 3 (branch)
+* Branch Weapon: Init +10, Atk 
++4, Dfn +2, Dam +2
+
+### Equipment
+
+### Background
+
+Being born Gifted is not much than a curse if you parents hate your guts for no fault of yours whatsoever. At the paltry age of six, he lied, legs broken, in a ditch, struggling for breath as rainwater rose quickly, threatening to drown. Woman came, words fell from her lips, engulfing him and lifting him up.
+
+Whether she was genuinely a nice person or a greedy one, mage of House Jerbiton saved a boy, determined his Gift and sold him to Lacerta Bjornaer of Cantus Arborum. There, he was given some time to study Latin and Artes Liberales before his Arts were Opened. He, however, didn't seem to understand any magics of the Order - even simplest cantations didn't work when he tried them. His Heartbeast was obsure enough too, so that Lacerta had to search far and wide for House wisdom to bring it forth. Only after it was uncovered and awakened to be an Oak, his magic powers were able to flourish.
+
+Still, he only had ten years to study and still his limitations were there. Between all of that and need to balance ancient secrets and House loyalty, Lacerta mostly used her time to indoctrinate him into secrecy and silence - so Crataegus' self-esteem and magical prowess both plummeted as his Gauntlet drowe near. Only having a precious few spells to his name, he was desperate to prove himself and so pursued dedication to his Clan doggedly, doing everything he could to serve his House.
+
+Which, for him, meant spying on mundane militant and religious leaders passing through the Tribunal so as to timely notice their - willful or unwitting - advances on sacred places. At first, he was merely riding eyes and ears of lowly servants so as to discover mundane ways. He was able to learn some about their plans, but it rarely was much. Then, he grew brazen enough to take over the mind of one servant to eavesdrop intensely. It bore fruit, but maintaining another life undisturbed was bothersome for such a small gain. So, he took over a courtier and maneuvered him high enough to hear more. Such was his duty to his Clan and House.
+
+For himself, Crataegus felt satisfied with growing apart from the covenant and sitting in the woods alone. When he needed a laboratory, he returned to Cantus Arborum, but, for the most part, forest was his home. In long conversations with trees he found wisdom unrivalled and beasts gave him a perspective that was fleeting even by human standards.
+
+As he proceeded with his Initiations, however, he found that a Talisman was much in order to improve his mastery in wards. An oak was fitting for such a goal, but, being a tree, was not all that intent on moving. So, Crataegus set his own laboratory just around it, outfitting it with two mundanes of no family or name - he needed things to be moved around, after all. Such, entwined with his Talisman, he remains, watching over mundanes nearby for any sign of transgression.
+
+###  Advancement log
+Childhood:
+* Provencal 75
+* Folk Ken 15
+* Charm 15
+* Awareness 15
+Later Life:
+* Folk Ken 15
+* Charm 15
+* Awareness 15
+* Intrigue 15
+Apprenticeship:
+* Latin 50
+* Magic Theory 50
+* House Bjornaer Lore 5
+* House Diedne Lore 5
+* Artes Liberales 5
+* Heartbeast 5
+* Intellego 1
+* Rego 15
+* Mentem 44*1.5
