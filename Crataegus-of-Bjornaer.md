@@ -50,6 +50,7 @@
 ###  Abilities
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
+|---|---|---|---|---|---|
 | Magic Theory | Inventing Spells | 50 | 0 | 4 | 50 |---|
 | Gothic | Initiations | 5 | 0 | 1 | 5 |---|
 | House Bjornaer Lore | Initiating Self | 30 | 0 | 1 | 5 |---|
@@ -68,6 +69,7 @@
 ###  Arts
 
 | Art | Start XP | Game XP | Score | XP | Comment |
+|---|---|---|---|---|---|
 | **Creo** | 0 |---|---|---|---|
 | **Muto** | 0 |---|---|---|---|
 | **Intellego** | 1 |---|---| 1 |---|
