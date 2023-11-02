@@ -7,7 +7,7 @@
 
 * Sigil : Robustness
 
-* Age : 23
+* Age : 38
 
 * Born : 1162
 
@@ -45,7 +45,6 @@
 
 * The Trial of Self Control: Deleterious Circumstances (Hungry) and Strong Willed
 * The Deed of the Woodland Warden: Awakening
-* The Oath of the Helpful Stranger: Magical Focus (Wards)
 
 ###  Abilities
 
