@@ -27,10 +27,10 @@
 * Heartbeast (Hawthorn) (0)
 * Ways of the Forest (+3)
 * Diedne Magic (+1)
-* Puissant Parma Magica (+1)
 * Unbound Tongue (+1)
-* Affinity with Mentem (+1)
+* Puissant Rego (+1)
 * Puissant Mentem (+1)
+* Affinity with Mentem (+1)
 * Careful Sorcerer (+1)
 * Nyktophylax (+1)
 * Dark Secret (free major flaw)
@@ -52,7 +52,7 @@
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
 | Magic Theory | Inventing Spells | 50 | 0 | 4 | 50 |---|---|
-| Parma Magica | Herbam | 5 | 0 | 1+2 | 5 |---| Puissant |
+| Parma Magica | Herbam | 5 | 0 | 1 | 5 |---|---|
 | Gothic | Initiations | 5 | 0 | 1 | 5 |---|---|
 | House Bjornaer Lore | Initiating Self | 50 | 0 | 4 | 50 |---|---|
 | House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|---|
@@ -71,29 +71,32 @@
 
 | Art | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
-| **Creo** | 0 |---|---|---|---|
-| **Muto** | 0 |---|---|---|---|
+| **Creo** | 1 |---| 1 | 1 |---|
+| **Muto** | 1 |---| 1 | 1 |---|
 | **Intellego** | 1 |---| 1 | 1 |---|
-| **Perdo** | 0 |---|---|---|---|
-| **Rego** | 45 |---| 9 | 45 |---|
+| **Perdo** | 1 |---| 1 | 1 |---|
+| **Rego** | 45 |---| 9+3 | 45 | Puissant |
 | _Animal_ | 0 |---|---|---|---|
 | _Aquam_ | 0 |---|---|---|---|
 | _Auram_ | 0 |---|---|---|---|
 | _Corpus_ | 0 |---|---|---|---|
 | _Herbam_ | 0 |---|---|---|---|
-| _Ignem_ | 0 |---|---|---|---|
+| _Ignem_ | 1 |---| 1 | 1 |---|
 | _Imaginem_ | 0 |---|---|---|
-| _Mentem_ | 137 |---| 14+3 | 137 | Affinity |
+| _Mentem_ | 214 |---| 20+3 | 214 | Affinity, Puissant |
 | _Terram_ | 0 |---|---|---|---|
-| _Vim_ | 0 |---|---|---|---|
+| _Vim_ | 21 |---|---|1|1|
 
-###  Spells
+###  Spells Invented
 * Lord of Itself: Lord of the Trees (ArM, p.139), but Personal and Diameter - ReHe 15
 * Minute of Reckoning: (HP, p.80), allows spells up to 15-th level - ReVi 15
 * Unraveling the Fabric of Vim: (ArM, p.161), alllws spells up to 15+stress-th level - PeVi 5
 * Master's Message: (HP, p.80), allows spells up to 20-th level - ReVi 15
 * Borrow the Eyes of Another: as Borrow the Eyes of Another (A&A, p.33), but Touch and Sun - InMe 20
 * Borrow the Ears of Another: as Borrow the Eyes of Another (A&A, p.33), but Touch and Sun, and targeting hearing - InMe 20
+* Lunar Possession: as Enslave the Mortal Mind (ArM, p.152), but Moon - ReMe 45
+
+### Spells Casted Easily
 * Chamber of Connections: as Minute of Reckoning, but Touch and Room and allows spells up to 15-th level - ReVi 10
 * Handshake of Bonding: as Minute of Reckoning, but Touch and Group and allows spells up to 15-th level - ReVi 10
 
@@ -144,15 +147,19 @@ Apprenticeship:
 * House Diedne Lore 5
 * Artes Liberales 5
 * Parma Magica 5
-* Intellego 1
 * Rego 15
 * Mentem 44*1.5
+* Vim 1
 
 Magushood:
 * 1187: Rego 15, Intrigue 15
 * 1188: House Bjornaer Lore 25, Rego 5
 * 1189: Mentem 15*1.5, Heartveast 10, Rego 5
 * 1190: House Bjornaer Lore 20, Mentem 10*1.5
-* 1191: Inventing Chamber of Connections, Inventing Handshake of Bonding, The Trial of Self Control, Learning Nature Lore
-* 1192: Mentem 15*1.5, Nature Lore 15
+* 1191: The Trial of Self Control, Vim 20
+* 1192: Learning Nature Lore, Mentem 5*1.5, Nature Lore 15
 * 1193: Learning Nature Lore, Mentem 5*1.5, Nature Lore 15
+* 1194: Mentem 30*1.5
+* 1195: Creo 1, Muto 1, Intellego 1, Perdo 1, Terram 1, Mentem 25*1.5
+* 1196: Inventing Lunar Possession 30
+* 1197: The Deed of the Woodland Warden, Inventing Lunar Possession 15, 
