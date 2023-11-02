@@ -162,4 +162,6 @@ Magushood:
 * 1194: Mentem 30*1.5
 * 1195: Creo 1, Muto 1, Intellego 1, Perdo 1, Terram 1, Mentem 25*1.5
 * 1196: Inventing Lunar Possession 30
-* 1197: The Deed of the Woodland Warden, Inventing Lunar Possession 15, 
+* 1197: The Deed of the Woodland Warden, Inventing Lunar Possession 15, Penetration 5
+* 1198: Sourcing Longevity Ritual of 50, Establishing personal laboratory in the forest
+* 1199: The Oath of the Helpful Stranger, Opening Tree-Talisman, attuning Tree-Talisman
