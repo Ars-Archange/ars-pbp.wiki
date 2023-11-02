@@ -54,10 +54,10 @@
 | Magic Theory | Inventing Spells | 50 | 0 | 4 | 50 |---|---|
 | Parma Magica | Herbam | 5 | 0 | 1+2 | 5 |---| Puissant |
 | Gothic | Initiations | 5 | 0 | 1 | 5 |---|---|
-| House Bjornaer Lore | Initiating Self | 30 | 0 | 1 | 5 |---|---|
+| House Bjornaer Lore | Initiating Self | 50 | 0 | 4 | 50 |---|---|
 | House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|---|
-| Heartbeast| Turning into heartbeast | 15 | 0 | 2 | 15 |---|---|
-| Nature Lore | Awakening | 15 | 0 | 2 | 15 | of the Forest |
+| Heartbeast| Turning into heartbeast | 15 | 0 | 2 | 15 |---| Oak |
+| Nature Lore | Awakening | 30 | 0 | 2 | 30 | of the Forest |
 | Artes Liberales | Reading | 5 | 0 | 1 | 5 |---|---|
 | Awareness | Alertness | 30 | 0 | 3 | 30 |---|---|
 | Charm | Pleas | 30 | 0 | 3 | 30 |---|---|
@@ -83,7 +83,7 @@
 | _Herbam_ | 0 |---|---|---|---|
 | _Ignem_ | 0 |---|---|---|---|
 | _Imaginem_ | 0 |---|---|---|
-| _Mentem_ | 131 |---| 14+3 | 131 | Affinity |
+| _Mentem_ | 137 |---| 14+3 | 137 | Affinity |
 | _Terram_ | 0 |---|---|---|---|
 | _Vim_ | 0 |---|---|---|---|
 
@@ -155,3 +155,4 @@ Magushood:
 * 1190: House Bjornaer Lore 20, Mentem 10*1.5
 * 1191: Inventing Chamber of Connections, Inventing Handshake of Bonding, The Trial of Self Control, Learning Nature Lore
 * 1192: Mentem 15*1.5, Nature Lore 15
+* 1193: Learning Nature Lore, Mentem 5*1.5, Nature Lore 15
