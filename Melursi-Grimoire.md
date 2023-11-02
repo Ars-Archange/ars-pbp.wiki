@@ -1,4 +1,4 @@
-##Gauntlet Spells
+## Gauntlet Spells
 
 * **Memory Palace of the Sage**
 
