@@ -24,7 +24,7 @@
 
 * Hermetic Magus (0)
 * the Gift (0)
-* Heartbeast (Hawthorn) (0)
+* Heartbeast (Oak) (0)
 * Ways of the Forest (+3)
 * Diedne Magic (+1)
 * Unbound Tongue (+1)
