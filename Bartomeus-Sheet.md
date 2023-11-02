@@ -124,18 +124,18 @@ Vim | 9 | 50 | 50 |   |   |   | 17 aff xp at G
 
 ###  Spells
 
-Thoughts within   Babble | InMe | 25
--- | -- | --
-Spasms of the Uncontrolled Hand | ReCo | 5
-Curse of the Unruly Tongue | ReCo | 5
-Opening the Intangible Tunnel | ReVi | 5
-Maintaining the demanding spell | ReVi | 25
-Converse with Plant and Tree | InHe | 25
-Lift the Dangling Puppet | ReCo | 15
-Doublet of Impenetrable Silk | MuAn | 15
-500 Pace Step | ReCo | 20
-Call to Slumber | ReMe | 10
-Crystal Dart | ReTe | 10
+Known   Spells | Level | Arts | Casting Total | Notes
+-- | -- | -- | -- | --
+Thoughts within Babble | 25 | InMe |   |  
+Maintaining the Demanding   Spell | 25 | ReVi |   |  
+Converse with Plant and Tree | 25 | InHe |   |  
+500 Pace Step (Name TBD) | 20 | ReCo |   |  
+Lift the Dangling Puppet | 15 | ReCo |   |  
+Doublet of Impenetrable Silk | 15 | MuAn |   |  
+Call to Slumber | 10 | ReMe |   |  
+Crystal Dart | 10 | ReTe |   |  
+Curse of the Unruly Tongue | 5 | ReCo |   |  
+Opening the Intangible Tunnel | 5 | ReVi |   |  
 
 
 ### Equipment
