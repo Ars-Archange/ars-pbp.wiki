@@ -147,56 +147,46 @@ Source: Art & Academe, 34
 
 ReCo14 Mom, Ind, Per
 
-Ring Vibrates when the Aura Changes (Human Bone and Amber Ring)
-
-Item
+This human bone ring with an amber set into it vibrates when it passes in or out of a new supernatural Aura.
+(Base 1 (Manipulate an object made of human products), 10 for Unlimited Uses per day, 3 Environmental Trigger (The aura modifier to magical activities changes))
 
 * **Ring of Feather Fall**
 
 ReCo18 Con, Ind, Tou
 
-This Amber Ring causes the wearer to fall lowly if he clenches his butt cheeks tightly. This action happens naturally when falling normally but due to the harmless nature of the effect going of on accident it was thought that it's better safe than sorry when it comes to activating your anti-falling ring.
+This amber ring causes the wearer to fall slowly if he clenches his butt cheeks tightly. This action happens naturally when falling normally but due to the harmless nature of the effect going of on accident it was thought that it's better safe than sorry when it comes to activating your anti-falling ring.
+(Base 4, +1 Conc, +1 Touch, 5 Item maintains Concentration, 3 for 6 uses per day)
 
-Item
 
+## Familiar Enchantments
 
-## [[Familiar|Queen Bea]]
-[[This is also a link|Queen Bea]]
+[[Familiar|Queen Bea]]
 
 * **Bind Wounds**
 
 CrCo13 Con, Ind, Tou
 
-Prevent wounds from worstening
-
-Familiar
+Prevent all of the target's wounds from worsening. Bea can use this effect on Melursi and while she is in human form Melursi may use it on Bea.
+(Base 3, +1 Concentration, +1 Touch, 5 Item maintains Concentration, 3 for 6 uses per day)
 
 * **Familiar Communication**
 
 CrMe14 Mom, Ind, Tou
 
+Melursi and Bea can form words in one another's minds
+(Base 3, +1 Touch, 10 for infinite uses)
 
 * **Humaniform manifestation of the Familiar**
 
 MuAn25 Con, Ind, Tou
 
-Turns your familiar into a human
-
+Turns Bea into a petite young woman. Because of her small stature flaw she is short even in human form.
+(Base 15, +1 Concentration, +1 Touch, 5 Item maintains Concentration, 1 Use per day)
 
 * **Tireless Flight**
 
 ReCo28 Con, Ind, Touch
 
-The target feels no fatigue for the duration of the spell, allowing
-her to endure a long journey without rest or sleep. She may also
-ignore hunger and thirst, and if she is injured she does not feel the
-pain. Practically speaking, she may ignore all Fatigue and wound
-penalties. However, this effect only masks the feeling, it doesn’t
-actually replenish her energy, so she still must actually eat and drink
-to avoid starving to death, and if she pushes herself too hard she
-may cause herself serious injury (Fatigue levels past Unconscious
-become Light wounds).
+The target feels no fatigue for the duration of the spell, allowing her to endure a long journey without rest or sleep. She may also ignore hunger and thirst, and if she is injured she does not feel the pain. Practically speaking, she may ignore all Fatigue and wound penalties. However, this effect only masks the feeling, it doesn’t actually replenish her energy, so she still must actually eat and drink to avoid starving to death, and if she pushes herself too hard she may cause herself serious injury (Fatigue levels past Unconscious become Light wounds).
 (Base 10, +1 Touch, +1 Concentration, 5 Item maintains Concentration, 3 for 6 uses per day)
 Source: Houses of Hermes – True Lineages, 102
-
-# Background
