@@ -2,7 +2,7 @@
 
 **UNDER CONSTRUCTION**
 
- Characteristics : Int +3, Per 0, Com +2, Pre +1, Sta +1, Str -2, Dex +1, Qik +1
+ Characteristics : Int +3, Per 0, Com +2, Pre 0, Sta +1, Str -2, Dex 0, Qik 0
 
  Personality Traits : Secretive +1, Curious +3, Extravagant +1
 
@@ -23,19 +23,19 @@
 * Book Learner (+1)
 * Cautious with Guile (+1)
 * Clear Thinker (+1)
+* Fast Caster (+1)
+* Persona (+1)
+* Sharp Ears (+1)
+* Venus' Blessing (+1)
 * Cyclic Magic Negative, night (-1)
 * Diedne Magic (-1)
 * Dark Secret (0)
-* Fast Caster (+1)
-* Improved Characteristics (+1)
 * Mentor (-1)
 * Overconfident (-3)
-* Persona (+1)
 * Self Confident (0)
-* Sharp Ears (+1)
 * Small Frame (-1)
 * Study Requirement (-1)
-* Venus' Blessing (+1)
+
 
 
 ###  Abilities
