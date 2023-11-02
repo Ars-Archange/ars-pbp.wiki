@@ -2,11 +2,12 @@
 
 * _True Rest of the Injured Brute, CrAn 20 (Arm5 p117)_
 * Form of the Great Hunter, MuAn 10
+* Voice of the Bestial Magus
 * The Beast's Stony Hide, MuAn 20
 * Assume the Perfection of the Great Beast MuAn 30
 * Gift of Leo, MuCo[An] 20
 * _Cloak of Black Feathers MuCo[An] 30 (ArM5 p131)_
-* To Run With the Pack, MuCo[An] 35
+* Hekate's Dark Gift, MuCo[An] 20
 * Clothe the Naked Form, CrHe 10 (MoH p58)
 
 ***
@@ -35,13 +36,6 @@
 > R: Pers, D: Diam, T: Part  
 > The caster's hands turn into the massive mauling limbs of a lion. This gives their unarmed brawl the statistics of Large Claws (Init +o, Attack +5, Defense +3, Damage +4)  
 > (Base 10, +1 Part, +1 Diameter)
-
-### Vile Curse of Set
-> Muto Corpus [Animal] 20  
-> R: Per, D: Diam, T: Part
-> The caster transforms a group of humans into a pack of wolves. Normally, the caster would drape a wolf-hide over ther shoulders as part of the transformation, and remove it to end the spell on the pack with him. The caster may drape the wolfskin over a different target and designate them as the pack's 'leader' for the transformation, instead.  
-> (Base 10, +1 Part, +1 Diameter)  
-
 
 ### Hekates Dark Gift
 > Muto Corpus [Animal] 25  
