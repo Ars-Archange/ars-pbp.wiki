@@ -127,11 +127,13 @@ Childhood:
 * Folk Ken 15
 * Charm 15
 * Awareness 15
+
 Later Life:
 * Folk Ken 15
 * Charm 15
 * Awareness 15
 * Intrigue 15
+
 Apprenticeship:
 * Latin 50
 * Magic Theory 50
@@ -142,6 +144,7 @@ Apprenticeship:
 * Intellego 1
 * Rego 15
 * Mentem 44*1.5
+
 Magushood:
 * 1187: Rego 15, Intrigue 15
 * 1188: House Bjornaer Lore 25, Rego 5
