@@ -2,7 +2,7 @@
 
 **UNDER CONSTRUCTION**
 
- Characteristics : Int +2, Per +1, Com +1, Pre +1, Sta +3, Str -1, Dex -1, Qik -2
+ Characteristics : Int +3, Per 0, Com +2, Pre +1, Sta +1, Str -2, Dex +1, Qik +1
 
  Personality Traits : Secretive +1, Curious +3, Extravagant +1
 
