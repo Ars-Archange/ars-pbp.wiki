@@ -30,8 +30,8 @@
 * Puissant Parma Magica (+1)
 * Unbound Tongue (+1)
 * Affinity with Mentem (+1)
+* Puissant Mentem (+1)
 * Careful Sorcerer (+1)
-* Premonitions (+1)
 * Nyktophylax (+1)
 * Dark Secret (free major flaw)
 * Necessary Condition [Heartbeast] (-3)
@@ -52,6 +52,7 @@
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
 | Magic Theory | Inventing Spells | 50 | 0 | 4 | 50 |---|---|
+| Parma Magica | Herbam | 5 | 0 | 1+2 | 5 |---| Puissant |
 | Gothic | Initiations | 5 | 0 | 1 | 5 |---|---|
 | House Bjornaer Lore | Initiating Self | 30 | 0 | 1 | 5 |---|---|
 | House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|---|
@@ -82,7 +83,7 @@
 | _Herbam_ | 0 |---|---|---|---|
 | _Ignem_ | 0 |---|---|---|---|
 | _Imaginem_ | 0 |---|---|---|
-| _Mentem_ | 105 |---| 14 | 105 | Affinity |
+| _Mentem_ | 105 |---| 14+3 | 105 | Affinity |
 | _Terram_ | 0 |---|---|---|---|
 | _Vim_ | 0 |---|---|---|---|
 
@@ -140,7 +141,7 @@ Apprenticeship:
 * House Bjornaer Lore 5
 * House Diedne Lore 5
 * Artes Liberales 5
-* Heartbeast 5
+* Parma Magica 5
 * Intellego 1
 * Rego 15
 * Mentem 44*1.5
