@@ -49,6 +49,7 @@
 
 ###  Abilities
 
+|---|---|---|---|---|---|
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|
 | Magic Theory | Inventing Spells | 50 | 0 | 4 | 50 |---|
