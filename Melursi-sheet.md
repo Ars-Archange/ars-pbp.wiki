@@ -1,6 +1,9 @@
 # Melursi ex Miscellanea
 Age: 42  (born year 1158)
 
+<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/afe910f1-f416-479a-92dc-14a0fef926ca" width="500" />
+
+
 Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, QIK: +0
 
 ### Virtues
