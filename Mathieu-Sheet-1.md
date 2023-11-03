@@ -1,4 +1,4 @@
-### Renaud de Chesney  
+### Mathieu de Chesney  
 
 (Player: Bartomeus / Fat Viking 66) 
 
