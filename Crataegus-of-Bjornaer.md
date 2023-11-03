@@ -13,11 +13,11 @@
 
 * Age : 38
 
-* Born : 1162
+* Born : 1161
 
-* Apprenticed : 1171
+* Apprenticed : 1170
 
-* Gauntleted : 1186
+* Gauntleted : 1185
 
 * Last Updated : Spring 1200
 
@@ -28,7 +28,7 @@
 
 * Hermetic Magus (0)
 * the Gift (0)
-* Heartbeast (Oak) (0)
+* Heartbeast (0)
 * Ways of the Forest (+3)
 * Diedne Magic (+1)
 * Unbound Tongue (+1)
@@ -55,7 +55,7 @@
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
 | Magic Theory | Inventing Spells | 50 | 0 | 4 | 50 |---|---|
-| Parma Magica | Herbam | 5 | 0 | 1 | 5 |---|---|
+| Parma Magica | Herbam | 30 | 0 | 3 | 30 |---|---|
 | Gothic | Initiations | 5 | 0 | 1 | 5 |---|---|
 | House Bjornaer Lore | Initiating Self | 50 | 0 | 4 | 50 |---|---|
 | House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|---|
@@ -68,7 +68,6 @@
 | Folk Ken | Violence | 30 | 0 | 3 | 30 |---|---|
 | Occitan | Provençal | native |  | 5 | - |---|---|
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|---|
-
 
 ###  Arts
 
@@ -83,8 +82,8 @@
 | _Aquam_ | 0 |---|---|---|---|
 | _Auram_ | 0 |---|---|---|---|
 | _Corpus_ | 0 |---|---|---|---|
-| _Herbam_ | 0 |---|---|---|---|
-| _Ignem_ | 1 |---| 1 | 1 |---|
+| _Herbam_ | 1 |---| 1 | 1 |---|
+| _Ignem_ | 0 |---|---|---|---|
 | _Imaginem_ | 0 |---|---|---|
 | _Mentem_ | 214 |---| 20+3 | 214 | Affinity, Puissant |
 | _Terram_ | 0 |---|---|---|---|
@@ -99,10 +98,11 @@
 * Borrow the Ears of Another: as Borrow the Eyes of Another (A&A, p.33), but Touch and Sun, and targeting hearing - InMe 20
 * Wide Causeway: Minute of Reckoning, but Touch and allows spells up to 45-th level - ReVi 30
 * Lunar Possession: as Enslave the Mortal Mind (ArM, p.152), but Moon - ReMe 45
+* Handshake of Bonding: as Minute of Reckoning, but Touch and Group and allows spells up to 15-th level - ReVi 10
+* Death to Oak, Ash, and Thorn: as Base 5 "Destroy a Plant" (ArM, p.138), but with Touch; mastered for Magic Resistance
 
 ### Spells Casted Easily
 * Chamber of Connections: as Minute of Reckoning, but Touch and Room and allows spells up to 15-th level - ReVi 10
-* Handshake of Bonding: as Minute of Reckoning, but Touch and Group and allows spells up to 15-th level - ReVi 10
 
 ### Heartbeast
 * Oak: Int +2, Per -2, Com -3, Pre -3, Str +8, Sta +5, Dex -1, Qik -5
@@ -114,8 +114,6 @@
 * Fatigue Penalties: Winded, Winded, Winded, Weary,Weary, Tired, Dazed 
 * Abilities: Brawl 3 (branch), Survival 5 (forest)
 * Branch Weapon: Init +10, Atk +4, Dfn +2, Dam +2
-
-### Equipment
 
 ### Background
 
@@ -129,7 +127,7 @@ Which, for him, meant spying on mundane militant and religious leaders passing t
 
 For himself, Crataegus felt satisfied with growing apart from the covenant and sitting in the woods alone. When he needed a laboratory, he returned to Cantus Arborum, but, for the most part, forest was his home. In long conversations with trees he found wisdom unrivalled and beasts gave him a perspective that was fleeting even by human standards.
 
-As he proceeded with his Initiations, however, he found that a Talisman was much in order to improve his mastery in wards. An oak was fitting for such a goal, but, being a tree, was not all that intent on moving. So, Crataegus set his own laboratory just around it, outfitting it with two mundanes of no family or name - he needed things to be moved around, after all. Such, entwined with his Talisman, he remains, watching over mundanes nearby for any sign of transgression.
+His ambition now is to grow further from the covenant, branch wider amongst mundanes, perfect Parma and, in preparation of the taking of the famed Oath, attune a Talisman of a living Hawthorn that would be of great use to making wards and becoming a fortified powerhouse for the storms ahead.
 
 ###  Advancement log
 Childhood:
@@ -156,16 +154,17 @@ Apprenticeship:
 * Vim 1
 
 Magushood:
-* 1187: Rego 15, Intrigue 15
-* 1188: House Bjornaer Lore 25, Rego 5
-* 1189: Mentem 15*1.5, Heartveast 10, Rego 5
-* 1190: House Bjornaer Lore 20, Mentem 10*1.5
-* 1191: The Trial of Self Control, Vim 20
-* 1192: Learning Nature Lore, Mentem 5*1.5, Nature Lore 15
+* 1186: Rego 15, Intrigue 15
+* 1187: House Bjornaer Lore 25, Rego 5
+* 1188: Mentem 15*1.5, Heartveast 10, Rego 5
+* 1189: House Bjornaer Lore 20, Mentem 10*1.5
+* 1190: The Trial of Self Control, Vim 20
+* 1191: Learning Nature Lore, Mentem 5*1.5, Nature Lore 15
 * 1193: Learning Nature Lore, Mentem 5*1.5, Nature Lore 15
-* 1194: Mentem 30*1.5
-* 1195: Creo 1, Muto 1, Intellego 1, Perdo 1, Terram 1, Mentem 25*1.5
-* 1196: Inventing Wide Causeway (30)
-* 1197: Inventing Lunar Possession (30)
-* 1198: The Deed of the Woodland Warden, Inventing Lunar Possession (15), Penetration 5, Aging 1 point in Qik
-* 1199: Sourcing Longevity Ritual of 50, Opening Tree-Talisman, Attuning Tree-Talisman
+* 1193: Mentem 30*1.5
+* 1194: Creo 1, Muto 1, Intellego 1, Perdo 1, Terram 1, Mentem 25*1.5
+* 1195: Inventing Wide Causeway (30)
+* 1196: Inventing Lunar Possession (30)
+* 1197: Inventing Lunar Possession (15), Penetration 5, Parma Magica 10, Aging points in Qik 1
+* 1198: The Deed of the Woodland Warden, Sourcing Longevity Ritual of 50, Inventing Handshake of Bonding in one season
+* 1199: Inventing Death to Oak, Ash, and Thorn (10), Mastering Death to Oak, Ash, and Thorn for Magic Resistance, Parma Magica 15
