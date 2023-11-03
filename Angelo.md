@@ -43,3 +43,7 @@ Characteristics: INT: +0, PER: +2, STR: +1, STA: +1, PRE: +0, COM: +0, DEX: +1, 
 |Stealth||50|0|4|50||
 |Survival||50|0|4|50||
 |Swim||30|0|3|30||
+
+## Equipment
+
+500 levels or enchanted equipment.
