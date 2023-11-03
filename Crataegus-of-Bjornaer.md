@@ -94,12 +94,12 @@
 ###  Spells Invented
 * Lord of Itself: Lord of the Trees (ArM, p.139), but Personal and Diameter - ReHe 15
 * Minute of Reckoning: (HP, p.80), allows spells up to 15-th level - ReVi 15
-* Unraveling the Fabric of Vim: (ArM, p.161), alllws spells up to 15+stress-th level - PeVi 5
+* Unraveling the Fabric of Vim: (ArM, p.161), allows spells up to 15+stress-th level - PeVi 5
 * Master's Message: (HP, p.80), allows spells up to 20-th level - ReVi 15
-* Borrow the Eyes of Another: as Borrow the Eyes of Another (A&A, p.33), but Touch and Sun - InMe 20
-* Borrow the Ears of Another: as Borrow the Eyes of Another (A&A, p.33), but Touch and Sun, and targeting hearing - InMe 20
+* Borrow the Eyes of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Sun - InMe 20
+* Borrow the Ears of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Sun, and targeting hearing - InMe 20
 * Wide Causeway: Minute of Reckoning, but Touch and allows spells up to 45-th level - ReVi 30
-* Lunar Possession: as Enslave the Mortal Mind (ArM, p.152), but Moon - ReMe 45
+* Lunar Possession: Enslave the Mortal Mind (ArM, p.152), but Moon - ReMe 45
 * Handshake of Bonding: as Minute of Reckoning, but Touch and Group and allows spells up to 15-th level - ReVi 10
 * Death to Oak, Ash, and Thorn: as Base 5 "Destroy a Plant" (ArM, p.138), but with Touch; mastered for Magic Resistance
 
