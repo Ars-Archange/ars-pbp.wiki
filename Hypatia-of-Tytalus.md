@@ -31,7 +31,6 @@
 * Persona (+1)
 * Sharp Ears (+1)
 * Venus' Blessing (+1)
-
 * Cyclic Magic Negative, night (-1)
 * Dark Secret (0)
 * Deficient Form Imaginem
@@ -62,6 +61,6 @@
 
 ### Background
 
-Being born to a wealthy family Hypatia didn't have much trouble with her gift. Her family's servants would often avoid her, not to the point of dismissal but she rarely had friends to play with. Her parents were not especially loving nor did they hate her, she was just around, another thing to take care of. However she did grow to enjoy plants, the only type of life which didn't avoid her. She grew up mostly alone but did have an imaginary friend, which turned out to be another persona deep inside her. 
+Being born to a wealthy family of a local lord, Hypatia didn't have much trouble with her gift. Her family's servants would often avoid her, not to the point of dismissal but she rarely had friends to play with. Her parents were not especially loving nor did they hate her, she was just around, another thing to take care of. However she did grow to enjoy plants, the only type of life which didn't avoid her. She grew up mostly alone but did have an imaginary friend, which turned out to be another persona deep inside her. 
 
 ###  Advancement log
