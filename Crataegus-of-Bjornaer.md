@@ -54,7 +54,7 @@
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
-| Magic Theory | Inventing Spells | 50 | 0 | 4+2 | 50 |---| Puissant |
+| Magic Theory | Inventing Spells | 50 | 0 | 4+2 | 50 | Puissant |
 | Parma Magica | Herbam | 30 | 0 | 3 | 30 |---|
 | Penetration | Vim | 5 | 0 | 1 | 5 |---|
 | Gothic | Initiations | 5 | 0 | 1 | 5 |---|
