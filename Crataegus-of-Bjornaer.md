@@ -32,7 +32,7 @@
 * Ways of the Forest (+3)
 * Diedne Magic (+1)
 * Unbound Tongue (+1)
-* Puissant Rego (+1)
+* Puissant Magic Theory (+1)
 * Puissant Mentem (+1)
 * Affinity with Mentem (+1)
 * Careful Sorcerer (+1)
@@ -54,13 +54,14 @@
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
-| Magic Theory | Inventing Spells | 50 | 0 | 4 | 50 |---|---|
+| Magic Theory | Inventing Spells | 50 | 0 | 4+2 | 50 |---| Puissant |
 | Parma Magica | Herbam | 30 | 0 | 3 | 30 |---|---|
+| Penetration | Vim | 5 | 0 | 1 | 5 |---|---|
 | Gothic | Initiations | 5 | 0 | 1 | 5 |---|---|
 | House Bjornaer Lore | Initiating Self | 50 | 0 | 4 | 50 |---|---|
 | House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|---|
 | Heartbeast| Turning into heartbeast | 15 | 0 | 2 | 15 |---| Oak |
-| Nature Lore | Awakening | 30 | 0 | 2 | 30 | of the Forest |
+| Nature Lore | Awakening | 15 | 0 | 2 | 15 | of the Forest |
 | Artes Liberales | Reading | 5 | 0 | 1 | 5 |---|---|
 | Awareness | Alertness | 30 | 0 | 3 | 30 |---|---|
 | Charm | Pleas | 30 | 0 | 3 | 30 |---|---|
@@ -77,16 +78,16 @@
 | **Muto** | 1 |---| 1 | 1 |---|
 | **Intellego** | 1 |---| 1 | 1 |---|
 | **Perdo** | 1 |---| 1 | 1 |---|
-| **Rego** | 45 |---| 9+3 | 45 | Puissant |
+| **Rego** | 36 |---| 8 | 36 | Puissant |
 | _Animal_ | 0 |---|---|---|---|
 | _Aquam_ | 0 |---|---|---|---|
 | _Auram_ | 0 |---|---|---|---|
-| _Corpus_ | 0 |---|---|---|---|
-| _Herbam_ | 1 |---| 1 | 1 |---|
-| _Ignem_ | 0 |---|---|---|---|
-| _Imaginem_ | 0 |---|---|---|
+| _Corpus_ | 1 |---|---| 1 | 1 |
+| _Herbam_ | 15 |---| 5 | 15 |---|
+| _Ignem_ | 1 |---|---| 1 | 1 |
+| _Imaginem_ | 1 |---|---| 1 | 1 |
 | _Mentem_ | 214 |---| 20+3 | 214 | Affinity, Puissant |
-| _Terram_ | 0 |---|---|---|---|
+| _Terram_ | 1 |---|---| 1 | 1 |
 | _Vim_ | 21 |---| 6 | 21 |---|
 
 ###  Spells Invented
@@ -156,11 +157,11 @@ Apprenticeship:
 Magushood:
 * 1186: Rego 15, Intrigue 15
 * 1187: House Bjornaer Lore 25, Rego 5
-* 1188: Mentem 15*1.5, Heartveast 10, Rego 5
+* 1188: Mentem 15*1.5, Heartbeast 10, Rego 5
 * 1189: House Bjornaer Lore 20, Mentem 10*1.5
 * 1190: The Trial of Self Control, Vim 20
-* 1191: Learning Nature Lore, Mentem 5*1.5, Nature Lore 15
-* 1193: Learning Nature Lore, Mentem 5*1.5, Nature Lore 15
+* 1191: Learning Nature Lore, Mentem 5*1.5, Nature Lore 5, Herbam 10
+* 1193: Learning Nature Lore, Mentem 5*1.5, Nature Lore 10, Rego 1, Corpus 1, Ignem 1, Imaginem 1, Terram 1
 * 1193: Mentem 30*1.5
 * 1194: Creo 1, Muto 1, Intellego 1, Perdo 1, Terram 1, Mentem 25*1.5
 * 1195: Inventing Wide Causeway (30)
