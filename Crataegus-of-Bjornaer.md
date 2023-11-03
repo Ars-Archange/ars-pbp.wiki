@@ -57,6 +57,7 @@
 | Magic Theory | Inventing Spells | 50 | 0 | 4+2 | 50 | Puissant |
 | Parma Magica | Herbam | 30 | 0 | 3 | 30 |---|
 | Penetration | Vim | 5 | 0 | 1 | 5 |---|
+| Concentration | Trees | 5 | 0 | 1 | 5 |---|
 | Gothic | Initiations | 5 | 0 | 1 | 5 |---|
 | House Bjornaer Lore | Initiating Self | 50 | 0 | 4 | 50 |---|
 | House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|
@@ -69,7 +70,6 @@
 | Folk Ken | Violence | 30 | 0 | 3 | 30 |---|
 | Occitan | Provençal | native |---| 5 |---|---|
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|
-| Death to Oak, Ash, and Thorn |---| 5 | 0 | 1 | 5 | Magic Resistance |
 
 ###  Arts
 
@@ -83,12 +83,12 @@
 | _Animal_ | 0 |---|---|---|---|
 | _Aquam_ | 0 |---|---|---|---|
 | _Auram_ | 0 |---|---|---|---|
-| _Corpus_ | 1 |---|---| 1 | 1 |
-| _Herbam_ | 15 |---| 5 | 15 |---|
-| _Ignem_ | 1 |---|---| 1 | 1 |
-| _Imaginem_ | 1 |---|---| 1 | 1 |
+| _Corpus_ | 0 |---|---|---|---|
+| _Herbam_ | 0 |---|---|---|---|
+| _Ignem_ | 0 |---|---|---|---|
+| _Imaginem_ | 0 |---|---|---|---|
 | _Mentem_ | 214 |---| 20+3 | 214 | Affinity, Puissant |
-| _Terram_ | 1 |---|---| 1 | 1 |
+| _Terram_ | 0 |---|---|---|---|
 | _Vim_ | 21 |---| 6 | 21 |---|
 
 ###  Spells Invented
@@ -101,10 +101,11 @@
 * Wide Causeway: Minute of Reckoning, but Touch and allows spells up to 45-th level - ReVi 30
 * Lunar Possession: Enslave the Mortal Mind (ArM, p.152), but Moon - ReMe 45
 * Handshake of Bonding: as Minute of Reckoning, but Touch and Group and allows spells up to 15-th level - ReVi 10
-* Death to Oak, Ash, and Thorn: as Base 5 "Destroy a Plant" (ArM, p.138), but with Touch; mastered for Magic Resistance
+* Lunar Sustenance: as Maintaining the Demanding Spell (ArM, p.162), but Moon - ReVi 25
 
 ### Spells Casted Easily
 * Chamber of Connections: as Minute of Reckoning, but Touch and Room and allows spells up to 15-th level - ReVi 10
+* Cursory Understanding: Thoughts Within Babble (ArM, p.149), but Touch, Individual, Concentration so that it allows Crataegus to understand what target of the spell is hearing - InMe 15
 
 ### Heartbeast
 * Oak: Int +2, Per -2, Com -3, Pre -3, Str +8, Sta +5, Dex -1, Qik -5
@@ -161,12 +162,12 @@ Magushood:
 * 1188: Mentem 15*1.5, Heartbeast 10, Rego 5
 * 1189: House Bjornaer Lore 20, Mentem 10*1.5
 * 1190: The Trial of Self Control, Vim 20
-* 1191: Learning Nature Lore, Mentem 5*1.5, Nature Lore 5, Herbam 10
-* 1193: Learning Nature Lore, Mentem 5*1.5, Nature Lore 10, Rego 1, Corpus 1, Ignem 1, Imaginem 1, Terram 1
+* 1191: Learning Nature Lore, Mentem 5*1.5, Nature Lore 5, Parma Magica 10
+* 1193: Learning Nature Lore, Mentem 5*1.5, Nature Lore 10, Penetration 5
 * 1193: Mentem 30*1.5
-* 1194: Creo 1, Muto 1, Intellego 1, Perdo 1, Terram 1, Mentem 25*1.5
+* 1194: Creo 1, Muto 1, Intellego 1, Perdo 1, Rego 1, Mentem 25*1.5
 * 1195: Inventing Wide Causeway (30)
 * 1196: Inventing Lunar Possession (30)
-* 1197: Inventing Lunar Possession (15), Penetration 5, Parma Magica 10, Aging points in Qik 1
+* 1197: Inventing Lunar Possession (15), Parma Magica 15, Aging points in Qik 1
 * 1198: The Deed of the Woodland Warden, Sourcing Longevity Ritual of 50, Inventing Handshake of Bonding in one season
-* 1199: Inventing Death to Oak, Ash, and Thorn (10), Mastering Death to Oak, Ash, and Thorn for Magic Resistance 5, Parma Magica 15
+* 1199: Inventing Lunar Sustenance (25), Concentration 5
