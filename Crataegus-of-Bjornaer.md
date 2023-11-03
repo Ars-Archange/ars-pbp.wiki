@@ -69,6 +69,7 @@
 | Folk Ken | Violence | 30 | 0 | 3 | 30 |---|---|
 | Occitan | Provençal | native |  | 5 | - |---|---|
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|---|
+| Death to Oak, Ash, and Thorn |--| 5 | 0 | 1 | 5 |---| Magic Resistance |
 
 ###  Arts
 
@@ -120,7 +121,7 @@
 
 Being born Gifted is not much than a curse if you parents hate your guts for no fault of yours whatsoever. At the paltry age of six, he lied, legs broken, in a ditch, struggling for breath as rainwater rose quickly, threatening to drown. Woman came, words fell from her lips, engulfing him and lifting him up.
 
-Whether she was genuinely a nice person or a greedy one, mage of House Jerbiton saved a boy, determined his Gift and sold him to Lacerta Bjornaer of Cantus Arborum. There, he was given some time to study Latin and Artes Liberales before his Arts were Opened. He, however, didn't seem to understand any magics of the Order - even simplest cantations didn't work when he tried them. His Heartbeast was obsure enough too, so that Lacerta had to search far and wide for House wisdom to bring it forth. Only after it was uncovered and awakened to be an Oak, his magic powers were able to flourish.
+Whether she was genuinely a nice person or a greedy one, maga of House Jerbiton saved a boy, determined his Gift and sold him to Lacerta Bjornaer of Cantus Arborum. There, he was given some time to study Latin and Artes Liberales before his Arts were Opened. He, however, didn't seem to understand any magics of the Order - even simplest cantations didn't work when he tried them. His Heartbeast was obsure enough too, so that Lacerta had to search far and wide for House wisdom to bring it forth. Only after it was uncovered and awakened to be an Oak, his magic powers were able to flourish.
 
 Still, he only had ten years to study and still his limitations were there. Between all of that and need to balance ancient secrets and House loyalty, Lacerta mostly used her time to indoctrinate him into secrecy and silence - so Crataegus' self-esteem and magical prowess both plummeted as his Gauntlet drowe near. Only having a precious few spells to his name, he was desperate to prove himself and so pursued dedication to his Clan doggedly, doing everything he could to serve his House.
 
@@ -168,4 +169,4 @@ Magushood:
 * 1196: Inventing Lunar Possession (30)
 * 1197: Inventing Lunar Possession (15), Penetration 5, Parma Magica 10, Aging points in Qik 1
 * 1198: The Deed of the Woodland Warden, Sourcing Longevity Ritual of 50, Inventing Handshake of Bonding in one season
-* 1199: Inventing Death to Oak, Ash, and Thorn (10), Mastering Death to Oak, Ash, and Thorn for Magic Resistance, Parma Magica 15
+* 1199: Inventing Death to Oak, Ash, and Thorn (10), Mastering Death to Oak, Ash, and Thorn for Magic Resistance 5, Parma Magica 15
