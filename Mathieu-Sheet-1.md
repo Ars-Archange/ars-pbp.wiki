@@ -2,7 +2,9 @@
 
 (Player: Bartomeus / Fat Viking 66) 
 
-_Renaud in 1200_
+<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/c75c66e9-63b4-4cce-a749-b3643dc203e1" width="500" />
+
+_Mathieu in 1200_
 
 Current Year: Spring 1200
 
