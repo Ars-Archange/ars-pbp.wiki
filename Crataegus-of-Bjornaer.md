@@ -67,7 +67,7 @@
 | Charm | Pleas | 30 | 0 | 3 | 30 |---|
 | Intrigue | Rumours | 30 | 0 | 3 | 30 |---|
 | Folk Ken | Violence | 30 | 0 | 3 | 30 |---|
-| Occitan | Provençal | native |  | 5 | - |---|
+| Occitan | Provençal | native |---| 5 |---|---|
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|
 | Death to Oak, Ash, and Thorn |---| 5 | 0 | 1 | 5 | Magic Resistance |
 
