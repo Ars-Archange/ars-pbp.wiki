@@ -5,13 +5,11 @@ Age: 120  (born year 1080)
 Characteristics: INT: +0, PER: +2, STR: +1, STA: +1, PRE: +0, COM: +0, DEX: +1, QIK: +1
 
 ### Virtues
-* Well-Traveled  (Minor,General)*
+* Well-Traveled  (Minor,General)
 * Redcap  (Major,Social Status)
 * Relic  (Minor,General)
-* Unaging  (Minor,Supernatural)
+* Blood of the Nephilim  (Major,Supernatural)
 * Cautious With Finesse  (Minor,General)
-* Magic Items  (Minor,General)
-* Magic Items  (Minor,General)
 * Magic Items  (Minor,General)
 * Magic Items  (Minor,General)
 ### Flaws
