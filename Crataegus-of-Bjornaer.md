@@ -3,6 +3,10 @@
 * Characteristics : Int +2, Per +2, Com +3, Pre +3, Sta +0, Str +0, Dex -3, Qik -3
 * Heartbeast: Int +2, Per +0, Com +0, Pre +0, Str +8, Sta +5, Dex -3, Qik -5
 
+* Aging points: 1 Qik
+
+* Decrepitude: 0(1)
+
 * Personality Traits : Petty -2, Controlling +2, Stubborn +2
 
 * Sigil : Robustness
@@ -162,6 +166,6 @@ Magushood:
 * 1194: Mentem 30*1.5
 * 1195: Creo 1, Muto 1, Intellego 1, Perdo 1, Terram 1, Mentem 25*1.5
 * 1196: Inventing Wide Causeway (30)
-* 1197: Inventing Lunar Possession 30
-* 1198: The Deed of the Woodland Warden, Inventing Lunar Possession 15, Penetration 5
+* 1197: Inventing Lunar Possession (30)
+* 1198: The Deed of the Woodland Warden, Inventing Lunar Possession (15), Penetration 5, Aging 1 point in Qik
 * 1199: Sourcing Longevity Ritual of 50, Opening Tree-Talisman, Attuning Tree-Talisman
