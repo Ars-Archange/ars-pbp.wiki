@@ -55,21 +55,21 @@
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
 | Magic Theory | Inventing Spells | 50 | 0 | 4+2 | 50 |---| Puissant |
-| Parma Magica | Herbam | 30 | 0 | 3 | 30 |---|---|
-| Penetration | Vim | 5 | 0 | 1 | 5 |---|---|
-| Gothic | Initiations | 5 | 0 | 1 | 5 |---|---|
-| House Bjornaer Lore | Initiating Self | 50 | 0 | 4 | 50 |---|---|
-| House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|---|
-| Heartbeast| Turning into heartbeast | 15 | 0 | 2 | 15 |---| Oak |
+| Parma Magica | Herbam | 30 | 0 | 3 | 30 |---|
+| Penetration | Vim | 5 | 0 | 1 | 5 |---|
+| Gothic | Initiations | 5 | 0 | 1 | 5 |---|
+| House Bjornaer Lore | Initiating Self | 50 | 0 | 4 | 50 |---|
+| House Diedne Lore | Initiating Self | 5 | 0 | 1 | 5 |---|
+| Heartbeast| Turning into heartbeast | 15 | 0 | 2 | 15 | Oak |
 | Nature Lore | Awakening | 15 | 0 | 2 | 15 | of the Forest |
-| Artes Liberales | Reading | 5 | 0 | 1 | 5 |---|---|
-| Awareness | Alertness | 30 | 0 | 3 | 30 |---|---|
-| Charm | Pleas | 30 | 0 | 3 | 30 |---|---|
-| Intrigue | Rumours | 30 | 0 | 3 | 30 |---|---|
-| Folk Ken | Violence | 30 | 0 | 3 | 30 |---|---|
-| Occitan | Provençal | native |  | 5 | - |---|---|
-| Latin | Hermetic | 50 | 0 | 4 | 50 |---|---|
-| Death to Oak, Ash, and Thorn |--| 5 | 0 | 1 | 5 |---| Magic Resistance |
+| Artes Liberales | Reading | 5 | 0 | 1 | 5 |---|
+| Awareness | Alertness | 30 | 0 | 3 | 30 |---|
+| Charm | Pleas | 30 | 0 | 3 | 30 |---|
+| Intrigue | Rumours | 30 | 0 | 3 | 30 |---|
+| Folk Ken | Violence | 30 | 0 | 3 | 30 |---|
+| Occitan | Provençal | native |  | 5 | - |---|
+| Latin | Hermetic | 50 | 0 | 4 | 50 |---|
+| Death to Oak, Ash, and Thorn |---| 5 | 0 | 1 | 5 | Magic Resistance |
 
 ###  Arts
 
