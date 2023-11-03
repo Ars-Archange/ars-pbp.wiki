@@ -37,7 +37,7 @@ Characteristics: INT: +0, PER: +2, STR: +1, STA: +1, PRE: +0, COM: +0, DEX: +1, 
 |Intrigue||50|0|4|50||
 |Latin||75|0|5|75||
 |Leadership||50|0|4|50||
-|Magic Theory|Enchanting Items|5|0|1|5||
+|Magic Theory||5|0|1|5||
 |Occitan||75|0|5|75||
 |Profession: Sailor||75|0|5|75||
 |Ride||15|0|2|15||
