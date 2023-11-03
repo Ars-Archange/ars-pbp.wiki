@@ -17,10 +17,11 @@ Characteristics: INT: +2, PER: +1, STR: +0, STA: +2, PRE: +0, COM: +0, DEX: +0, 
 ### Flaws
 * Driven : Make the most of his (relatively) short life  (Major,Personality)
 * Higher Purpose : Restore Druidic magic to good standing with the Order of Hermes (Minor,Personality)
-* Restriction : His chosen tree lives  (Major,Hermetic)*
+* Restriction : Where Bees fail to roam [even at my command]  (Major,Hermetic)*
 * Pagan  (Major,Story)
 * Witch Marks : Triskelion birthmarks on his back  (Minor,General, Tainted)
 * Fragile Constitution  (Minor,General)
+* Warped Magic: Meat begins to decay [at high magnitudes decaying enough to spawn vermin] (Minor,Hermetic)
 
 ## Arts
 | Art | Start XP | Game XP | Score | XP | Comment |
