@@ -106,6 +106,7 @@
 ### Spells Casted Easily
 * Chamber of Connections: as Minute of Reckoning, but Touch and Room and allows spells up to 15-th level - ReVi 10
 * Cursory Understanding: Thoughts Within Babble (ArM, p.149), but Touch, Individual, Concentration so that it allows Crataegus to understand what target of the spell is hearing - InMe 15
+* Borrow the Sense of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Concentration; and for the desired sense - InMe 15
 
 ### Heartbeast
 * Oak: Int +2, Per -2, Com -3, Pre -3, Str +8, Sta +5, Dex -1, Qik -5
