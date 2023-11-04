@@ -1,6 +1,6 @@
 ### Dante Caesar of Merenita
 
-<img src=https://upload.wikimedia.org/wikipedia/commons/b/b9/Cowl_%28PSF%29.png/>
+<img src=https://upload.wikimedia.org/wikipedia/commons/b/b9/Cowl_%28PSF%29.png />
 
  Characteristics : Int +2 Per +2 Pre +1 Com +1 Str -2 Sta +3 Dex Qik -2
 
