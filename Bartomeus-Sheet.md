@@ -132,7 +132,7 @@ Converse with Plant and Tree | 25 | InHe |   |  
 500 Pace Step (Name TBD) | 20 | ReCo |   |  
 Lift the Dangling Puppet | 15 | ReCo |   |  
 Doublet of Impenetrable Silk | 15 | MuAn |   |  
-Call to Slumber | 10 | ReMe |   |  
+Faerie's Eternal Oblivion | 5 | PeVi |   |  
 Crystal Dart | 10 | ReTe |   |  
 Curse of the Unruly Tongue | 5 | ReCo |   |  
 Opening the Intangible Tunnel | 5 | ReVi |   |  
