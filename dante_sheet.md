@@ -1,16 +1,16 @@
 ### Dante Caesar of Merenita
 
-https://upload.wikimedia.org/wikipedia/commons/b/b9/Cowl_%28PSF%29.png
+<img src=https://upload.wikimedia.org/wikipedia/commons/b/b9/Cowl_%28PSF%29.png/>
 
  Characteristics : Int +2 Per +2 Pre +1 Com +1 Str -2 Sta +3 Dex Qik -2
 
  Personality Traits : Practical +2,  Reliable +2, Temperate +3
 
- Age : 41
+ Age : 45
 
  Born : 1155
 
- Last Updated : Spring 1196
+ Last Updated : Spring 1200
 
  Confidence : 1 (3)
 
@@ -61,8 +61,7 @@ https://upload.wikimedia.org/wikipedia/commons/b/b9/Cowl_%28PSF%29.png
 | Finesse | Rego Craft Magic | (141) | - | 7+2 | - | - |
 | Folk Ken | Preasants | 5 | - | 1 | - | - |
 | Guile | Body Language | 5 | - | 1 | - | - |
-| House of Merineta Lore | Path of Arcadia | 30 | - | 1
-| - | - |
+| House of Merineta Lore | Path of Arcadia | 30 | - | 1 | - | - |
 | Leadership | Covefolk | 15 | - | 2 | - | - |
 | Music | Singing | 5 | - | 1 | - | - |
 | Magic Theory | Rego | 75 | - | 5 | - | - |
