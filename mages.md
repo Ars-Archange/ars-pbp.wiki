@@ -12,7 +12,6 @@ Other members:
 + [[Bartomeus ex Bonisagus|bartomeus sheet]] a Bonisagus Archaeologist Seeker
 + [[Sylvain of Merinita|Sylvain]] (Forest Lore)
 + [[Crataegus of Bjornaer]] a mage that wishes to be in both mundane and wooden realms simultaneously
-+ [[Melursi ex Miscellanea|Melursi sheet]] a Bee King Necromancer
 + [[Dante Caesar of Merineta|dante_sheet]] a Rego & Finesse specialist
 
 Unfinished
