@@ -39,7 +39,7 @@
 
 ### Hekates Dark Gift
 > Muto Corpus [Animal] 25  
-> R: Per, D: Sun, T: Group  
+> R: Per, D: Sun, T: Part  
 > Draping a wolf-skull mask over the target's head as part of the casting, they gain the beastial head of a wolf.  For the duration, they can bite as a wolf(Teeth: Init 0, Atk +3, Def +1, Dam +1), and gain the wolf's Keen Sense of Smell and Sharp Ears.  Speech is usually impossible without additional spells.  
 > Base 10, +2 Sun, +1 Part  
 
