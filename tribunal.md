@@ -13,7 +13,7 @@ The Main Covenants of the tribunal are :
 * [[Castra Solis|castra-solis]], Domus Magnus of House Flambeau claiming, like Aedes Mercurii, to be the true heir of Flambeau's Will. They are the center of the cult of Mithra and spend more time helping the Iberian Tribunal during their Reconquista than in internal politics...
 * [[Portus Coda|portus-coda]], a port set in a small creek next to Marseille serve as Mercere Depot for the Tribunal. 
 * [[Portus Termini|portus-termini]], set in a canyon in the montains, it is dedicated to the study of Hermetic Theory and its limits.
-* [[Salies|salies]], Small covenant set in a swamp with a very high aura and some rare magic properties. It si almost only inhabited by Bjornaer mages.
+* [[Salies|salies]], Small covenant set in a swamp with a very high aura and some rare magic properties. It is almost only inhabited by Bjornaer mages.
 * [[Val Negra|val-negra]], this covenant, initially created by Flambeau Himself, was his House's Domus Magnus until most mages left for Castra Solis. It was lost and forgotten for almost a century and was later rediscovered by some mages a few years ago.
 
 
