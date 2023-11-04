@@ -92,10 +92,10 @@ Magic Theory | Inventing Spells | 4+2 | 50 |   |   | 15 | 35 |   |  
 Parma Magica | Mentem | 3 | 30 |   |   | 15 | 15 |   |  
 Penetration | Perdo | 2 | 15 |   |   | 5 | 10 |   |  
   |   |   |   |   |   |   |   |   |  
-Supernatural Abilities |   |   |   |   |   |   |   |   |  
-Diedne Lore | Sites | 2 | 15 |   |   |   | 15 |   |  
-Faerie Lore | Brownies | 1 | 5 |   | 5 |   |   |   |  
-Comprehend Magic | Magical Beasts | 4 | 50 |   |   | 15 | 35 |   |  
+Other Abilities |   |   |   |   |   |   |   |   |  
+Diedne Lore (General) | Sites | 2 | 15 |   |   |   | 15 |   |  
+Faerie Lore (Arcane) | Brownies | 1 | 5 |   | 5 |   |   |   |  
+Comprehend Magic (Supernatural) | Magical Beasts | 4 | 50 |   |   | 15 | 35 |   |  
 
 
 
