@@ -58,7 +58,7 @@
 | Etiquette | Hermetic | 5 | - | 1 | - | - |
 | Faerie Lore | Occitania | 30 | - | 3 | - | - |
 | Faerie Magic | Fearie Vis | 15 | - | 2 | - | - |
-| Finesse | Rego Craft Magic | (141) | - | 7+2 | - | - |
+| Finesse | Rego Craft Magic | 94 (141) | - | 7+2 | - | - |
 | Folk Ken | Preasants | 5 | - | 1 | - | - |
 | Guile | Body Language | 5 | - | 1 | - | - |
 | House of Merineta Lore | Path of Arcadia | 30 | - | 1 | - | - |
