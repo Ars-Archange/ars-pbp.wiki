@@ -17,7 +17,7 @@ Current Year: Spring 1200
 
 Characteristics : Int +3, Per +2, Com 0, Pre 0, Sta +1, Str -2, Dex 0, Qik 0
 
-Personality Traits : +6 Curious +3 Reckless +3 Glutton 
+Personality Traits : +3 Curious +1 Reckless +3 Glutton 
 
 Age : 30
 
