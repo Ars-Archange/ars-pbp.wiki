@@ -79,11 +79,11 @@ Laboratory
 | Magic Lore         | Creatures         |  -  | |   |   |  |
 | Infernal Lore      | Rituals           |  -  | |   |   |  |
 | Faerie Magic       | Spells            |  5  | | 1 |   |  5/240 App |
-| Forest Lore        |                   | 33x1½=50  | | 4+2 | | 20/45 LL 13/240 App |
+| Forest Lore        |                   | 30x1½=45+5  | | 4+2 | | 20/45 LL 13/240 App |
 
 + EC 45/45
 + LL 45/45
-+ App 138/300
++ App 135/300
 
 # Arts
 
@@ -96,17 +96,17 @@ Laboratory
 | Perdo     | 15 |    |  5 | |  |
 | Rego      | 21 |    |  6 | |  |
 | Animàl    |  - |    |  - | |  |
-| Aquam     | 3+(4+23) |    |  7 | |  |
-| Auram     | 45+(6) |    |  9 | |  |
+| Aquam     | (4+26) |    |  7 | |  |
+| Auram     | 51+(4) |    |  10 | |  |
 | Corpus    |    |    |    | |  |
 | Herbam    |  - |    |  - | |  |
-| Ignem     | 3+(4+23) |    |  7 | |  | 
+| Ignem     | 3+(2+26) |    |  7 | |  | 
 | Imaginem  |  - |    |  - | |  |
 | Mentem    |    |    |    | |  |
-| Terram    | 3+(4+23) |    |  7 | |  | 
+| Terram    | 3+(2+26) |    |  7 | |  | 
 | Vim       | 15 |    |  5 | |  |
 
-**Sum** 162xp
+**Sum** 165xp
 
 
 # Spells
