@@ -1,4 +1,4 @@
-# Rapax ex Misellanea
+# Rapax ex Miscellanea
 
  Characteristics : Int +2, Per +1, Com -1, Pre 0, Sta +2, Str 0, Dex 0, Qik +1
 
