@@ -72,7 +72,7 @@ Etiquette | Nobility |   | 0 |   |   |   |   |   |  
 Folk Ken | Townsfolk | 1 | 5 | 5 |   |   |   |   |  
 Guile | Fast Talk | 1 | 5 | 5 |   |   |   |   |  
 Intrigue | Gossip | 1 | 5 |   | 5 |   |   |   |  
-Native Language: Occitan | TBD | 5 | 0 |   |   |   |   |   |  
+Native Language: Occitan (Gascon) | TBD | 5 | 0 |   |   |   |   |   |  
 Stealth | Hiding | 1 | 5 | 5 |   |   |   |   |  
 Swim | Diving |   | 5 |   |   |   | 5 |   |  
 Survival | Forests | 1 | 5 | 5 |   |   |   |   |  
