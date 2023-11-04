@@ -38,7 +38,7 @@
 |Ability|Speciality|Score|XP|Comment|
 |---|---|---|---|---|
 | Area Lore: Massif Central | animals | 1 | 5 | - |
-| Area Lore: Montpellier | hiding places | 1 | -
+| Area Lore: Montpellier | hiding places | 1 | 5 | - |
 | Artes Liberales | ceremonial magic | 1 | 5 | - |
 | Animal Ken | canines | 3 | 30 | - |
 | Athletics | running | 2 | 15 | - |
@@ -49,8 +49,8 @@
 | Language: Occitan | Provençal |  5 | 75 | Native |
 | Language: Latin | Hermetic | 4 | 50 | - |
 | Magic Lore | Beasts of Virtue | 1 | 5 | -|
-| Magic Theory | inventing spells | 4 | 30 | - |
-| Parma Magica | Mentem | 3 | 5 | - |
+| Magic Theory | inventing spells | 4 | 50 | - |
+| Parma Magica | Mentem | 3 | 30 | - |
 | Shapeshifter | while wounded | 3 | 30 | - |
 | Stealth | natural areas | 2 | 15 | - |
 | Survival | highlands | 2 | 15 | - |
