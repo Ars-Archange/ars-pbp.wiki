@@ -20,7 +20,6 @@
 * Free Social Hermetic Magus (0)
 * Free Hermetic the Gift (0)
 * Free Hermetic Faerie Magic (0)
-* Minor Hermetic Diedne Magic (+1)
 * Minor Cautious with Finesse
 * Minor Affinity with Finesse
 * Minor Puissant with Finesse
