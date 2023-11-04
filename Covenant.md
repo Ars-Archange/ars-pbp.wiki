@@ -1,6 +1,6 @@
 In the heart of the Arboras Valley, a remote village lay nestled, a good twelve hours' journey on foot from Montpellier.
 
-[[Covenant's Map|covenant-map]]
+[[Covenant's Map|covenant-map]] & [[around|around-arboras]]
 
 [[Covenant's Charter|covenant-charter]]
 
