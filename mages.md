@@ -3,6 +3,7 @@ Inner members of the covenant:
 + [[Lacerta of Bjornaer|NPC-lacerta]] Princeps of the covenant
 + [[Deirdre of Merenita|NPC-deirdre]] Procurator of the covenant
 + [[Falca Ex Miscellanea|NPC-falca]] Rector
++ [[Irenicus of Tytalus|NPC-irenicus]] Rector
 
 
 Other members:
