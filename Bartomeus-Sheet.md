@@ -88,7 +88,7 @@ Code of Hermes | Mundane Relations | 2 | 15 |   |   | 10 | 5 |   |  
 Finesse | Precision | 2 | 15 |   |   | 5 | 10 |   |  
   |   |   | 0 |   |   |   |   |   |  
 Magic Lore | Regiones | 2 | 15 |   |   |   | 15 |   |  
-Magic Theory | Inventing Spells | 6 | 50 |   |   | 15 | 35 |   |  
+Magic Theory | Inventing Spells | 4+2 | 50 |   |   | 15 | 35 |   |  
 Parma Magica | Mentem | 3 | 30 |   |   | 15 | 15 |   |  
 Penetration | Perdo | 2 | 15 |   |   | 5 | 10 |   |  
   |   |   |   |   |   |   |   |   |  
