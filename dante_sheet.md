@@ -88,17 +88,27 @@
 ###  Spells
 
 ReTe 10 Invisible Sling of Vilano HoH:S 38
-ReHe 25 Carved Assassin ToME 55 (Base 10, +1 Touch, Diam)
+
+ReHe 25 Carved Assassin ToME 55
+ 
 ReHe 25 The Mystical Carpenter Cov 51
+
 ReHe(An) 20 Everlasting Music MoH 124
+
 ReHe 20 Mend Thy Broken Strings MoH 139
+
 ReCo 15 Wizard's Leap HoH:S 36
+
 ReVi 20 Aegis of Heart Ritual
+
 ReVi 15 Circle against Faerie
 
 ReVi 15 Circular Ward against Demon
+
 ReIg 15 Ward against Flame
+
 ReVi 20 Maintain the demanding spell
+
 ReMe 20 Aura of Rightful Authority
 
 ### Equipment
