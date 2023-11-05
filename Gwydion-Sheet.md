@@ -18,7 +18,7 @@ Magic Might
   and adjusted by Size)
 
 Characteristics
-: Int 0 (Intelligence is a free choice for magical animals) 
+: Int +1, Per +2; Com -1, Pre 0; Str -1, Sta +1; Dex +2, Qik +1
 
 Confidence Score
 : 1(3) 
