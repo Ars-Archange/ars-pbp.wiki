@@ -5,6 +5,7 @@
 <p>Born : 1167</p>
 <p>Last Updated : Spring 1200</p>
 <p>Confidence : 1 (3)</p>
+
 <h3 id="user-content-virtues-and-flaws"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#virtues-and-flaws">Virtues and Flaws<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><ul>
 <li>Hermetic Magus (0)</li>
 <li>the Gift (0)</li>
@@ -25,6 +26,7 @@
 <li>Busybody (personality) (-1)</li>
 <li>Visions (story (-1)</li>
 </ul>
+
 <h3 id="user-content-abilities"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#abilities">Abilities<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
 
 Ability | Speciality | Start XP | Game XP | Score | XP | Comment
@@ -57,7 +59,16 @@ Magic Theory | Spells | 50 | -- | 4 | -- | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
 Penetration | Mentem | 5 | -- | 1 | -- | --
 
+###  Arts
 
-<h3 id="user-content-spells"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#spells">Spells<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3 id="user-content-equipment"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#equipment">Equipment<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3 id="user-content-advancement-log"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#advancement-log">Advancement log<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><!--EndFragment-->
+| Ability | Start XP | Game XP | Score | XP | Comment |
+|---|---|---|---|---|---|
+| Creo |  15 |  | 5 | - | - |
+
+###  Spells
+
+<h3 id="user-content-spells"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#spells">Spells<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
+
+<h3 id="user-content-equipment"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#equipment">Equipment<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3 id="user-content-advancement-log"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#advancement-log">Advancement log<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><!--EndFragment-->
 </body>
 </html>
