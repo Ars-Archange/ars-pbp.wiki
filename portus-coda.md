@@ -6,3 +6,4 @@ Built on a hidden creek next to Marseille, the place is easy to miss for a munda
 ### Members
 
 [[Bella of Mercere|NPC-bella]] The covenant's main Red cap
+[[Ambroise of Guernicus[NPC-ambroise]] MAin Quaesitor of the tribunal
