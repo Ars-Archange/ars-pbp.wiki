@@ -79,7 +79,7 @@ Laboratory
 | Magic Lore         | Creatures         |  -  | |   |   |  |
 | Infernal Lore      | Rituals           |  -  | |   |   |  |
 | Faerie Magic       | Spells            |  5  | | 1 |   |  5/240 App |
-| Forest Lore        |                   | 30x1½=45+5  | | 4+2 | | 20/45 LL 13/240 App |
+| Forest Lore        |                   | 30x1½=45+5  | | 4+2 | | 20/45 LL 10/240 App |
 
 + EC 45/45
 + LL 45/45
