@@ -60,9 +60,13 @@ Vis
 (net 15 points to spend)
 
 + Greater Power (+3)
+    + Aura of Rightful Authority (20 levels)
     + Whispers Through the Black Gate (15 levels)
-    + Viper’s Gaze
+    + Viper’s Gaze (15 levels)
 + Lesser Power (+1)
+    + Prying Eyes (5 levels)
+    + Pass the Unyielding Portal (5 levels)
+    + Feline Lullaby (10 points)
 + 2x Personal Power (+2) 
     + Cat Like a Shadow (15 levels)
     + Puffed Up and Hissing (10 levels)
