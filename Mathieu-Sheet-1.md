@@ -14,7 +14,7 @@ Current Year: Spring 1200
 
 Characteristics : Int 0, Per +1, Com +1, Pre +1, Sta +1, Str +1, Dex +1, Qik +1
 
-Personality Traits : +6 Generous +3 Honorable +3 Skeptical
+Personality Traits : +3 Generous +3 Honorable +3 Skeptical
 
 Age : 35
 
@@ -52,21 +52,21 @@ General Abilities |   |   |   |   |   |   |   |  
 Animal Handling | Horses | 2 | 15 |   | 15 |   |   |  
 Area Lore: Montpelier | Towns | 3 | 30 |   | 15 | 15 |   |  
 Area Lore: Occitain | Towns | 3 | 30 | 5 | 25 |   |   |  
-Athletics | Running | 2 | 15 | 5 | 10 |   |   |  
-Awareness | Alertness | 3 | 30 | 5 | 25 |   |   |  
+Athletics | Running | 3 | 30 | 10 | 20 |   |   |  
+Awareness | Alertness | 3 | 30 | 10 | 20 |   |   |  
 Bargain | Hard Sell | 2 | 15 |   | 10 | 5 |   |  
-Brawl | Dodging | 3 | 30 |   | 30 |   |   |  
+Brawl | Dodging | 3 | 30 | 5 | 25 |   |   |  
 Carouse | Gambling | 2 | 15 |   | 10 | 5 |   |  
 Charm | Guards | 3 | 30 | 5 | 25 |   |   |  
 Etiquette | Leaders | 3 | 30 |   | 25 | 5 |   |  
 Folk Ken | Customers | 2 | 15 |   |   | 15 |   |  
-Guile | Courtly | 4 | 50 |   | 45 | 5 |   |  
-Intrigue | Political | 4 | 50 |   | 50 |   |   |  
+Guile | Courtly | 3 | 30 |   | 25 | 5 |   |  
+Intrigue | Political | 3 | 30 |   | 30 |   |   |  
 Leadership | Organizing Attack | 4 | 50 |   | 50 |   |   |  
-Living Language: Arabic | Commerce | 2 | 25 | 15 | 10 |   |   |  
+Living Language: Arabic | Commerce | 3 | 30 |   | 30 |   |   |  
 Native Language: French | Commerce | 5 | 0 | 0 |   |   |   |  
 Ride | Horse | 4 | 50 |   | 50 |   |   |  
-Single Weapon | Long sword | 6 | 110 |   | 50 |   | 35 | 75
+Single Weapon | Long sword | 7 | 140 |   | 70 |   | 35 | 105
 Stealth | Towns | 1 | 5 | 5 |   |   |   |  
 Survival | Food | 1 | 5 | 5 |   |   |   |  
 Swim | Freestyle | 1 | 5 |   | 5 |   |   |  
@@ -76,6 +76,7 @@ Academic Abilities |   |   |   |   |   |   |   |  
 Latin |   | 3 | 30 |   | 30 |   |   |  
 Artes   Liberales |   | 2 | 15 |   | 15 |   |   |  
 Theology:   Islam |   | 1 | 5 |   | 5 |   |   |  
+
 
 
 ###  Entourage
