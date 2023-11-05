@@ -18,7 +18,7 @@ Size
 : -1 (base -3)
 
 Characteristics
-: Int +1, Per +1; Com 0, Pre +1; Str -1, Sta +1; Dex +2, Qik +1
+: Int +1, Per +2; Com 0, Pre +3; Str -1, Sta +1; Dex 0, Qik 0
 
 Confidence Score
 : 1(3) 
@@ -41,9 +41,9 @@ Vis
 + Sharp Ears (+1) [mundane cat]
 + Nocturnal (Minor Personality) [mundane cat]
 + Proud (Major Personality) 
-+ Small Frame (-1). Gigantic (+3)
++ Improved Charateristics (+1)
 
-**Total +7/-6**
+**Total +5/-5**
 
 ## Mundane Qualities
 
@@ -59,7 +59,35 @@ Vis
 
 (net 15 points to spend)
 
++ Greater Power (+3)
+    + Whispers Through the Black Gate (15 levels)
+    + Viper’s Gaze
++ Lesser Power (+1)
++ 2x Personal Power (+2) 
+    + Cat Like a Shadow (15 levels)
+    + Puffed Up and Hissing (10 levels)
+    + Unmarked Passage (20 levels)
++ Small Frame (-1). Gigantic (+3)
++ Premonitions (+1)
++ Second Sight (+1)
+
+**Total** +11/-1
+
 
 # Abilities
-(The basic cat has 195 experience.  A creature of Summer season begins
-with 360 experience)
+
+| Ability            | Spec.           | Start | XP | Score | xp | Remark |
+|--------------------|-----------------| :-    |----|----|----|----|
+| Athletics  | jumping      | 30 | 3 | - | - |
+| Awareness  | at night     | 50 | 2+2 | - | Puissant |
+| Brawl      | claws        | 15 | 2   |   |  | 
+| Hunt       | mice         | 50 | 4   |   |  |
+| Stealth    | stalking     | 50 | 4   |   |  |
+| Leadership | Intimidation | 15 | 2   |
+| Penetration| Mentem       | 15 | 2   |
+| Area Lore  | Local Forest | 15 | 2   |
+| Premonitions| woodlands   | 10 | 2   |
+| Second Sight| ghosts      | 10 | 2   |
+
+**Total** 260/360
+
