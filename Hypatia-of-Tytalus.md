@@ -52,7 +52,6 @@
 ###  Arts
 
 | Ability | Start XP | Game XP | Score | XP | Comment |
-
 | Creo |  15 |  | 5 | - | - |
 
 ###  Spells
