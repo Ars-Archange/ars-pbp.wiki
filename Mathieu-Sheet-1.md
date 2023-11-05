@@ -66,7 +66,7 @@ Leadership | Organizing Attack | 4 | 50 |   | 50 |   |   |  
 Living Language: Arabic | Commerce | 3 | 30 |   | 30 |   |   |  
 Native Language: French | Commerce | 5 | 0 | 0 |   |   |   |  
 Ride | Horse | 4 | 50 |   | 50 |   |   |  
-Single Weapon | Long sword | 7 | 140 |   | 70 |   | 35 | 105
+Single Weapon | Long sword | 5+2 | 140 |   | 70 |   | 35 | 105
 Stealth | Towns | 1 | 5 | 5 |   |   |   |  
 Survival | Food | 1 | 5 | 5 |   |   |   |  
 Swim | Freestyle | 1 | 5 |   | 5 |   |   |  
