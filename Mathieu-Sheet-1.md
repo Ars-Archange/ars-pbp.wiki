@@ -8,6 +8,7 @@ _Mathieu in 1200_
 
 Current Year: Spring 1200
 
+[[Quesitorial Brief on Viscount Mathieu de Chesney|Mathieu Chronicle 1]]
 
 **The Character Sheet**
 
