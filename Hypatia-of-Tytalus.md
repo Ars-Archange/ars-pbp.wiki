@@ -46,13 +46,13 @@
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
-| Occitan | Provençal | native |  | 5 | - | - |
+| Occitan | large vocabulary | native |  | 5 | - | - |
 | Latin | Hermetic | 50 | - | 4 | - | - |
 
 ###  Arts
 
 | Ability | Start XP | Game XP | Score | XP | Comment |
-|---|---|---|---|---|---|
+
 | Creo |  15 |  | 5 | - | - |
 
 ###  Spells
@@ -70,3 +70,15 @@ A man robed head to toe quickly snatched up Hypatia. At first, she struggled but
 Hypatia's apprenticeship was quite tough because of the after-mentioned reason of having a tytalus paren. Hypatia's apprenticeship was close to torture and on multiple occasions, she was punished for perfectly normal behavior. Towards the end of her apprenticeship, Hypatia decided that her paren Irenicus should not continue on this mortal coil. Hypatia tried to murder Irenicus while he was asleep. Irenicus caught Hypatia in one of his spells and instead of a beating or lowly punishment he finally admitted Hypatia might be ready for her Gauntlet. During the eristic moot Hypatia and Irenicus battled in the areas of argumentation and spellcraft. Irenicus beat Hypatia easily in both arenas deeming that she was not ready. This happened a second time when Hypatia was completely humiliated. The third gauntlet ended with Hypatia "expressing" her hate for her master which did not land her into the order. A fellow Tytalus magi however talked with Hypatia, which led Hypatia to find a Quaesitor to accept her into the order. Hypatia was accepted, which Irenicus to this day doesn't accept. 
 
 ###  Advancement log
+
+Childhood: 
+* Charm 15pts (Score: 2)
+* Guile 15pts (Score: 2)
+* Brawl 5pts (Score: 1)
+* Awareness 5pts (Score: 1)
+* Stealth 5pts (Score: 1)
+
+Later Life: (Till age 8. 15x3=45pts
+* Persona 5pts (Score: 1) 
+* Stealth 10pts (Score: 2) 
+* Guile +15pts=30pts (Score 3)
