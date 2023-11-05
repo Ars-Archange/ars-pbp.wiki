@@ -80,14 +80,23 @@ Vis
 |--------------------|-----------------| :-    |----|----|----|----|
 | Athletics  | jumping      | 30 | 3 | - | - |
 | Awareness  | at night     | 50 | 2+2 | - | Puissant |
-| Brawl      | claws        | 15 | 2   |   |  | 
+| Brawl      | claws        | 30 | 3   |   |  | 
 | Hunt       | mice         | 50 | 4   |   |  |
 | Stealth    | stalking     | 50 | 4   |   |  |
 | Leadership | Intimidation | 15 | 2   |
 | Penetration| Mentem       | 15 | 2   |
 | Area Lore  | Local Forest | 15 | 2   |
+| Area Lore  | Montpellier  | 15 | 2   |
 | Premonitions| woodlands   | 10 | 2   |
 | Second Sight| ghosts      | 10 | 2   |
 
-**Total** 260/360
+**Total** 290/360
 
+# Backstory
+
+Gwydion was born to the familiar of an ancient magus of the 
+covenant and a female mundane cat in Montpellier.  He adopted different
+human families in the city, but finding city life rather boring,
+he kept walking out on them, and started roaming the country side
+and the forest.  It took a few years before he finally found the 
+covenant and adopted Bartomeus.
