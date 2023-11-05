@@ -78,7 +78,28 @@ Childhood:
 * Awareness 5pts (Score: 1)
 * Stealth 5pts (Score: 1)
 
-Later Life: (Till age 8. 15x3=45pts
+Later Life: (Till age 8. 15x3=45pts)
 * Persona 5pts (Score: 1) 
 * Stealth 10pts (Score: 2) 
-* Guile +15pts=30pts (Score 3)
+* Guile +15pts=30pts (Score: 3) 
+* Etiquette (nobility) 15pts (Score: 3)
+
+Apprenticeship: (Till age 23) (120 or slightly more)  
+
+145 points of abilities
+* Artes Liberales 15pts (Score: 2)
+* Parma Magica (Mentem) 5pts (Score: 1)
+* Latin 50pts (Score: 4)
+* Magic Theory (inventing spells) 50pts (Score: 4)
+* Code of Hermes (Hedge Magi) 5pts (Score: 1)
+* House Tytalus lore (Eristic Moot) 5pts (Score: 1)
+* Finesse 5pts (Score: 1)
+* Penetration (Rego) 5pts (Score: 1)
+
+95 points worth of arts
+* Creo 21pts (Score: 6) 
+* Rego 44pts x 1.5=66pts (Score: 11) 
+* Herbam 15pts (Score: 5) 
+* Ignem 15pts (Score: 5) 
+
+120 levels of spells 
