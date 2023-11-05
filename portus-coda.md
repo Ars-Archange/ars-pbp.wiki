@@ -5,4 +5,4 @@ Built on a hidden creek next to Marseille, the place is easy to miss for a munda
 
 ### Members
 
-[[Bella Of Merninita|NPC-bella]] The covenant's main Red cap
+[[Bella of Mercere|NPC-bella]] The covenant's main Red cap
