@@ -41,7 +41,7 @@ Familiar : [[Gwydion TBD|Gwydion Sheet]]
 * Affinity (Intellego) (+1)
 * Affinity (Vim) (+1)
 * Faerie Blood (+1)
-* Faerie Sight (+1)
+* Second Sight (+1)
 * Skilled Parens (+1)
 
 **Flaws**
