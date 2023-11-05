@@ -102,3 +102,4 @@ Apprenticeship: (Till age 23) (120 or slightly more)
 * Ignem 15pts (Score: 5) 
 
 120 levels of spells 
+Conjure The Sturdy Vine (CrHe 5), Bridge of Wood (CrHe 20), Pass the Unyielding Portal (MuHe 5), Coils of the Entangling Plants (ReHe 20), Tangle of Wood and Thorns (ReHe 15), Ward Against Faeries of the Wood (ReHe 10), Strike of the Angered Branch (ReHe 15)
