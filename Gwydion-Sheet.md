@@ -1,5 +1,7 @@
 # Gwydion, Familiar to Bartomeus ex Bonisagus  
 
+<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/1ce96a51-310e-4ab5-b56c-f3e79877a8c9" width="500" />
+
 Name
 : Gwydion
 
@@ -8,10 +10,6 @@ Profession
 
 Player
 : George
-
-<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/1ce96a51-310e-4ab5-b56c-f3e79877a8c9" width="500" />
-
-Note: Under Construction
 
 Magic Might
 : 13 (Animal) (assuming a companion role in medium-power saga
@@ -24,7 +22,8 @@ Confidence Score
 : 1(3) 
 
 Personality Traits
-: Curious +4, Cat +3, Swagger +2 
+: Proud +6, Curious +2, Cat +3, Swagger +4
+
 
 # Mundane Characteristics
 
@@ -32,7 +31,7 @@ Mundane Virtues
 : Perfect Balance (+1), Puissant Awareness (+1), Sharp Ears (+1),
 
 Mundane Flaw
-: Nocturnal (requires 2 Flaws to balance Virtues).
+: Nocturnal (Minor Personality), Proud (Major Personality) 
 
 Mundane Qualities
 : Ambush Predator, Crafty, Good Jumper, Skilled Climber, Thick Fur.
