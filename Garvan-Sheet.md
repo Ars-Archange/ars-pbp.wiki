@@ -1,9 +1,9 @@
-# Gaérfeld, Familiar to Bartomeus ex Bonisagus  
+# Garvan, Familiar to Bartomeus ex Bonisagus  
 
 <img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/1ce96a51-310e-4ab5-b56c-f3e79877a8c9" width="500" />
 
 Name
-: Gaérfeld
+: Garvan
 
 Profession
 : Cat Familiar to [Bartomeus ex Bonisagus](Bartomeus-Sheet)
