@@ -31,7 +31,7 @@ House Acclaim: 0 (4 xp)
 
 Warping: 2 (18)
 
-Familiar : [[Gaérfeld|Gaérfeld Sheet]]
+Familiar : [[Gaérfeld|Gaérfeld Sheet]], Tortoiseshell Cat
 
 ###  Virtues and Flaws
 
