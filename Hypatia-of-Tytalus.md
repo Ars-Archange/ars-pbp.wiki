@@ -118,6 +118,9 @@ Apprenticeship: (Till age 23) (120 or slightly more)
 Bridge of Wood (CrHe 20), Coils of the Entangling Plants (ReHe 20), Tangle of Wood and Thorns (ReHe 15), Strike of the Angered Branch (ReHe 15), Lord of the Trees (ReHe 25), Tales of the Ashes (InIg 5), Leap of the Fire (ReIg 10), Gloom of Evening (PeIg 10)
 
 After Apprenticeship: from age 23 to 26, 30pts x 3=90pts
+* Area Lore (Occitan) 5pts (Score: 1)   
+* Finesse +25pts=30 (Score: 3)
+* Concentration 15pts (Score: 2) 
+* Persona +10pts=15pts (Score: 2) 
 * Mentem 15pts (Score: 5) 
-* Finesse +15=20 (Score: ?
-* Concentration 15pts (Score: 5) 
+* Aura of Rightful Authority (ReMe 20) (20 pts)
