@@ -18,7 +18,7 @@ Size
 : -1 (base -3)
 
 Characteristics
-: Int +1, Per +2; Com 0, Pre +3; Str -1, Sta +1; Dex 0, Qik 0
+: Int +1, Per +3; Com 0, Pre +3; Str -1, Sta +1; Dex 0, Qik 0
 
 Confidence Score
 : 1(3) 
@@ -27,7 +27,7 @@ Personality Traits
 : Proud +6, Curious +2, Cat +3, Swagger +4
 
 Vis
-: 3 pawns, Animal, in eyes. 
+: 4 pawns, Animal, in eyes. 
 
 # Virtues/Qualities and Flaws/Inferiorities
 
@@ -74,9 +74,10 @@ Vis
 + Small Frame (-1). Gigantic (+3)
 + Premonitions (+1)
 + Second Sight (+1)
++ Improved Characteristics (+1)
++ Shapeshifter (+3)
 
-**Total** +11/-1
-
+**Total** +15/-1
 
 # Abilities
 
@@ -87,14 +88,16 @@ Vis
 | Brawl      | claws        | 30 | 3   |   |  | 
 | Hunt       | mice         | 50 | 4   |   |  |
 | Stealth    | stalking     | 50 | 4   |   |  |
-| Leadership | Intimidation | 15 | 2   |
+| Leadership | Intimidation | 30 | 3   |
+| Guile      | Bragging     | 15 | 2   |
 | Penetration| Mentem       | 15 | 2   |
 | Area Lore  | Local Forest | 15 | 2   |
 | Area Lore  | Montpellier  | 15 | 2   |
 | Premonitions| woodlands   | 10 | 2   |
-| Second Sight| ghosts      | 10 | 2   |
+| Second Sight| ghosts      | 25 | 3   |
+| Shapeshifter|             |  - | 1   |
 
-**Total** 290/360
+**Total** 335/360
 
 # Backstory
 
