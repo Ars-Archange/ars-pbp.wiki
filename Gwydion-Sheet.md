@@ -18,16 +18,19 @@ Magic Might
 : 18 (Animal) (base 15 + 3 for negative base size)
 
 Size
-: -1 (base -3)
+: -1 (base -3 + small frame + gigantic)
 
 Characteristics
 : Int +1, Per +3; Com 0, Pre +3; Str -1, Sta +1; Dex 0, Qik 0
+
+Comment - Characteristics
+: The Str and Qik modifiers from -3 base size and gigantic cancel each other out
 
 Confidence Score
 : 1(3) 
 
 Personality Traits
-: Proud +6, Curious +2, Cat +3, Swagger +4
+: Proud +6, Curious +2, Cat +3, Swagger +4, Greedy +2
 
 Vis
 : 4 pawns, Animal, in eyes. 
@@ -63,35 +66,36 @@ Vis
 
 (net 15 points to spend)
 
-+ Greater Power (+3)
++ 2x Greater Power (+6)
     + Aura of Rightful Authority (20 levels)
     + Whispers Through the Black Gate (15 levels)
     + Viper’s Gaze (15 levels)
-+ Lesser Power (+1)
     + Prying Eyes (5 levels)
     + Pass the Unyielding Portal (5 levels)
     + Feline Lullaby (10 points)
+    + Moving Objects with the Mind (30 levels) 2pt 
+      (spent one mastery point left over from personal powers)
 + 2x Personal Power (+2) 
-    + Cat Like a Shadow (15 levels)
-    + Puffed Up and Hissing (10 levels)
-    + Unmarked Passage (20 levels)
+    + Cat Like a Shadow (15 levels) 2pt
+    + Puffed Up and Hissing (10 levels) 1pt
+    + Unmarked Passage (20 levels) 2pt
 + Premonitions (+1)
 + Second Sight (+1)
 + 2x Improved Characteristics (+2)
 + Shapeshifter (+3)
 
-**Total** +13
+**Total** +15
 
 # Abilities
 
 | Ability            | Spec.           | Start | XP | Score | xp | Remark |
 |--------------------|-----------------| :-    |----|----|----|----|
 | Athletics  | jumping      | 30 | 3 | - | - |
-| Awareness  | at night     | 50 | 2+2 | - | Puissant |
+| Awareness  | at night     | 50 | 4+2 | - | Puissant |
 | Brawl      | claws        | 30 | 3   |   |  | 
 | Hunt       | mice         | 50 | 4   |   |  |
 | Stealth    | stalking     | 50 | 4   |   |  |
-| Leadership | Intimidation | 30 | 3   |
+| Leadership | Intimidation | 50 | 4   |
 | Guile      | Bragging     | 15 | 2   |
 | Penetration| Mentem       | 15 | 2   |
 | Area Lore  | Local Forest | 15 | 2   |
@@ -99,8 +103,9 @@ Vis
 | Premonitions| woodlands   | 10 | 2   |
 | Second Sight| ghosts      | 25 | 3   |
 | Shapeshifter|             |  - | 1   |
+| Finesse     | Terram      |  5 | 1   |
 
-**Total** 335/360
+**Total** 355/360
 
 # Backstory
 
