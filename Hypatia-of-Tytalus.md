@@ -42,8 +42,6 @@
 * Small Frame (-1)
 * Study Requirement (-1)
 
-
-
 ###  Abilities
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
@@ -56,7 +54,7 @@
 | Brawl | Dodge | 5 | - | 1 | - | - |
 | Awareness | Searching | 5 | - | 1 | - | - |
 | Stealth | Hide | 15 | - | 2 | - | - |
-| Persona | - | 15 | - | 2 | - | - |
+| Persona | Mundanes | 15 | - | 2 | - | - |
 | Artes Liberales | Ceremonial Casting | 15 | - | 2 | - | - |
 | Parma Magica | Mentem | 5 | - | 1 | - | - |
 | Magic Theory | Inventing Spells | 50 | - | 4 | - | - |
@@ -95,13 +93,29 @@
 
 ### Background
 
-Being born to a wealthy family of a local lord, Hypatia didn't have much trouble with her gift. Her family's servants would often avoid her, not to the point of dismissal but she rarely had friends to play with. Her parents were not exceptionally loving nor did they hate her, she was just around, another thing to take care of. However she did grow to enjoy plants, the only type of life which didn't avoid her. She grew up mostly alone but did have an imaginary friend, which turned out to be another persona deep inside her. 
+Being born to a wealthy family of a local lord, Hypatia didn't have much trouble with her gift. Her family's servants would often avoid her, not to the point of dismissal but she rarely had friends to play with. Her parents were not exceptionally loving nor did they hate her, she was just around, another thing to take care of. However she did grow to enjoy plants, the only type of life which didn't avoid her. She grew up mostly alone but did have an imaginary friend named Henri, which turned out to be another persona deep inside her. 
 
-Early in her childhood, it was relatively easy to transform between these two "personas". The more time passed and the more she started to learn about the world around her the more she felt like she had a friend. However, when she turned eight things started going downhill. One day when she was playing among the gardens she saw her family gardener kill her father. The gardener fueled by spite which had grown over the years because of poor working conditions and pay had killed his master. Hypatia stared not sure what to think, her other side was in tears. Conflicted by the emotions the next weeks became tough, unable to change from persona to persona she was finally alone once more. Her mother soon passed as well, leaving Hypatia alone, a child unable to do their parent's jobs nor the ability to care for herself. 
+Early in her childhood, it was relatively easy to transform between these two "personas". The more time passed and she started to learn about the world around her the more she felt like she had a friend. However, when she turned eight things started going downhill. One day when she was playing among the gardens she saw her family gardener kill her father. The gardener fueled by spite which had grown over the years because of poor working conditions and pay had killed his master. Hypatia stared not sure what to think, her other side was in tears. Conflicted by the emotions the next weeks became tough, unable to change from persona to persona she was finally alone once more. Her mother soon passed as well, leaving Hypatia alone, a child unable to do their parent's jobs nor the ability to care for herself. 
 
-A man robed head to toe quickly snatched up Hypatia. At first, she struggled but then she learned to respect the man of oddities. She learned that the man was a magi, Hypatia was a quick learner pouring through book after book, and to her paren's surprise had a clear mind. Her paren was of house Tytalus, following a strict code of conduct on how to raise and teach an apprentice like Hypatia. Hypatia was also taught about the cult of Diedne, the story of the house was shed on with a different light and Hypatia accepted her paren's teachings as fact.
+A man robed head to toe quickly snatched up Hypatia. At first, she struggled but then she learned to respect the man of oddities. She realized that the man was a magi, Hypatia was a quick learner pouring through book after book, and to her paren's surprise had a clear mind. Her paren was of house Tytalus, following a strict code of conduct on how to raise and teach an apprentice like Hypatia. Hypatia was also taught about the cult of Diedne, the story of the house was shed on with a different light and Hypatia accepted her paren's teachings as fact.
 
-Hypatia's apprenticeship was quite tough because of the after-mentioned reason of having a tytalus paren. Hypatia's apprenticeship was close to torture and on multiple occasions, she was punished for perfectly normal behavior. Towards the end of her apprenticeship, Hypatia decided that her paren Irenicus should not continue on this mortal coil. Hypatia tried to murder Irenicus while he was asleep. Irenicus caught Hypatia in one of his spells and instead of a beating or lowly punishment he finally admitted Hypatia might be ready for her Gauntlet. During the eristic moot Hypatia and Irenicus battled in the areas of argumentation and spellcraft. Irenicus beat Hypatia easily in both arenas deeming that she was not ready. This happened a second time when Hypatia was completely humiliated. The third gauntlet ended with Hypatia "expressing" her hate for her master which did not land her into the order. A fellow Tytalus magi however talked with Hypatia, which led Hypatia to find a Quaesitor to accept her into the order. Hypatia was accepted, which Irenicus to this day doesn't accept. 
+Hypatia's apprenticeship was quite challenging because of the after-mentioned reason of having a tytalus paren. Hypatia's apprenticeship was close to torture and on multiple occasions, she was punished for perfectly normal behavior. Towards the end of her apprenticeship, Hypatia decided that her paren Irenicus should not continue on this mortal coil. Hypatia tried to murder Irenicus while he was asleep. Irenicus caught Hypatia in one of his spells and instead of a beating or lowly punishment he finally admitted Hypatia might be ready for her Gauntlet. During the eristic moot Hypatia and Irenicus battled in the areas of argumentation and spellcraft. Irenicus beat Hypatia easily in both arenas deeming that she was not ready. This happened a second time when Hypatia was completely humiliated. The third gauntlet ended with Hypatia "expressing" her hate for her master which did not land her into the order. A fellow Tytalus magi however talked with Hypatia, which led Hypatia to find a Quaesitor to accept her into the order. Hypatia was accepted, which Irenicus to this day doesn't accept. 
+
+###  Personas
+
+**Henri:** 
+
+The persona of Henri has been with Hypatia for the longest, the two are almost like siblings, Henri or Hypatia often talking about "them" and not "her" or "him". Henri is a man about the age of Hypatia with short brown hair. He looks a tad rugged in a playful manner. Henri is a lot more humorous opposed to Hypatia and doesn't have any clear goals apart from Hypatias
+
+**Personality of Henri:**
+Mischievous +2, Brave +1, Vengeful 0
+
+**Lucie**
+
+Lucie is the second persona for Hypatia, Lucie appeared when Hypatia was going through her apprenticeship and needed someone to trust. Lucie has long golden locks and freckles. She is about the same age as Hypatia and Henri. Lucie loves speaking and helping others, this way Hypatia often gathers information, which the two other persona use for their own goals.
+
+**Personality of Lucie** 
+Nurturing +2, Optimistic 0, Chatty +2
 
 ###  Advancement log
 
