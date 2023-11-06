@@ -50,11 +50,31 @@
 |---|---|---|---|---|---|---|
 | Occitan | large vocabulary | native |  | 5 | - | - |
 | Latin | Hermetic | 50 | - | 4 | - | - |
+| Charm | Opposite Gender | 15 | - | 2 | - | - |
+| Guile | Opposite Gender | 15 | - | 2 | - | - |
+| Etiquette | Nobility | 15 | - | 3 | - | - |
+| Brawl | Dodge | 5 | - | 1 | - | - |
+| Awareness | Searching | 5 | - | 1 | - | - |
+| Stealth | Hide | 15 | - | 2 | - | - |
+| Persona | - | 15 | - | 2 | - | - |
+| Artes Liberales | 
+| Parma Magica | Mentem | 5 | - | 1 | - | - |
+| Magic Theory | Inventing Spells | 50 | - | 4 | - | - |
+| Code of Hermes | Hedge Magi | 5 | - | 1 | - | - |
+| Area Lore | Occitan | 5 | - | 1 | - | - |
+| House Tytalus Lore | Eristic Moot | 5 | - | 1 | - | - |
+| Finesse | Precision | 30 | - | 3 | - | - |
+| Penetration | Mentem | 5 | - | 1 | - | - |
+| Concentration | Spell Concentration | 15 | - | 2 | - | - |
 
 ###  Arts
 
 | Ability | Start XP | Game XP | Score | XP | Comment |
-| Creo |  15 |  | 5 | - | - |
+| Creo | 21 | - | 6 | - | - |
+| Rego | 44 | - | 11 | - | - |
+| Herbam | 15 | - | 5 | - | - |
+| Ignem | 15 | - | 5 | - | - |
+| Mentem | 15 | - | 5 | - | - |
 
 ###  Spells
 
@@ -65,6 +85,7 @@
 | Tangle of Wood and Thorns | Rego Herbam | 15 | - |
 | Strike of the Angered Branch | Rego Herbam | 15 | - |
 | Lord of the Trees | Rego Herbam | 25 | - |
+| Aura of Rightful Authority | Rego Mentem | 25 | - |
 | Tales of Ashes | Intellego Ignem | 5 | - |
 | Leap of Fire | Rego Ignem | 10 | - |
 | Gloom of Evening | Perdo Ignem | 10 | - | 
