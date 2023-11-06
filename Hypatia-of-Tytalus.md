@@ -82,8 +82,8 @@
 | Spell | Arts | Level | Comment |
 |---|---|---|---|
 | Bridge of Wood | Creo Herbam | 20 | - |
-| Coils of the Englanting Plant | Creo Herbam | 20 | - |
-| Tangle of Wood and Thorns | Rego Herbam | 15 | - |
+| Coils of the Englanting Plant | Creo Herbam | 20 | - |
+| Tangle of Wood and Thorns | Rego Herbam | 15 | - |
 | Strike of the Angered Branch | Rego Herbam | 15 | - |
 | Lord of the Trees | Rego Herbam | 25 | - |
 | Aura of Rightful Authority | Rego Mentem | 25 | - |
