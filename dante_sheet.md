@@ -111,6 +111,10 @@ ReVi 20 Maintain the demanding spell
 
 ReMe 20 Aura of Rightful Authority
 
+Sigil: Spring Ornaments
+
+Warping - Score 3 - Points: 30
+
 ### Equipment
 
 a brown/green monk like cowl, a rope as belt, pants, closed lether shoes 
