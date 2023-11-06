@@ -6,7 +6,7 @@
 
  Personality Traits : Secretive +1, Curious +3, Extravagant +1
 
- Age : 23+3 
+ Age : 26
 
  Born : 1177
 
@@ -115,4 +115,5 @@ Apprenticeship: (Till age 23) (120 or slightly more)
 120 levels of spells 
 Bridge of Wood (CrHe 20), Coils of the Entangling Plants (ReHe 20), Tangle of Wood and Thorns (ReHe 15), Strike of the Angered Branch (ReHe 15), Lord of the Trees (ReHe 25), Tales of the Ashes (InIg 5), Leap of the Fire (ReIg 10), Gloom of Evening (PeIg 10)
 
-After Apprenticeship: 
+After Apprenticeship: from age 23 to 26, 30pts x 3=90pts
+* Mentem 15pts (Score: 5) 
