@@ -1,12 +1,15 @@
-# Gwydion, Familiar to Bartomeus ex Bonisagus  
+# Gaérfeld, Familiar to Bartomeus ex Bonisagus  
 
 <img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/1ce96a51-310e-4ab5-b56c-f3e79877a8c9" width="500" />
 
 Name
-: Gwydion
+: Gaérfeld
 
 Profession
 : Cat Familiar to [Baromeus ex Bonisagus](Bartomeus-Sheet)
+
+Lineage
+: Tortoiseshel Cat
 
 Player
 : George
@@ -41,9 +44,10 @@ Vis
 + Sharp Ears (+1) [mundane cat]
 + Nocturnal (Minor Personality) [mundane cat]
 + Proud (Major Personality) 
-+ Improved Charateristics (+1)
++ Visions (-1; Story)
++ Small Frame (-1). Gigantic (+3)
 
-**Total +5/-5**
+**Total +7/-7**
 
 ## Mundane Qualities
 
@@ -71,9 +75,9 @@ Vis
     + Cat Like a Shadow (15 levels)
     + Puffed Up and Hissing (10 levels)
     + Unmarked Passage (20 levels)
-+ Small Frame (-1). Gigantic (+3)
 + Premonitions (+1)
 + Second Sight (+1)
++ Improved Charateristics (+1)
 
 **Total** +11/-1
 
