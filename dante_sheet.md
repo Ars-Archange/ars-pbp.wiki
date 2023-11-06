@@ -85,6 +85,10 @@
 | Mentem | 15 |  | 5 | - | - |
 | Vim | 15 |  | 5 | - | - |
 
+Sigil: Spring Ornaments
+
+Warping - Score 3 - Points: 30
+
 ###  Spells
 
 ReTe 10 Invisible Sling of Vilano HoH:S 38
@@ -110,10 +114,6 @@ ReIg 15 Ward against Flame
 ReVi 20 Maintain the demanding spell
 
 ReMe 20 Aura of Rightful Authority
-
-Sigil: Spring Ornaments
-
-Warping - Score 3 - Points: 30
 
 ### Equipment
 
