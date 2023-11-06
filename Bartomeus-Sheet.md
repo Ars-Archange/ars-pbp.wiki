@@ -62,8 +62,8 @@ Abilities | Specialty | Score | XP | Early Child (45) | Child (15) | Apprentice 
 Total |   |   | 335 | 45 | 15 | 125 | 150 |   |  
 General Abilities |   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |   |  
-Area Lore (Occitan) | Roads | 1 | 5 | 5 |   |   |   |   |  
-Area Lore (Local Area TBD) | Magical Places | 1 | 5 |   |   |   | 5 |   |  
+Area Lore (Montpelier) | Roads | 1 | 5 | 5 |   |   |   |   |  
+Area Lore (Provence) | Magical Places | 1 | 5 |   |   |   | 5 |   |  
 Athletics | Grace |   | 0 |   |   |   |   |   |  
 Awareness | Alertness | 2 | 15 | 15 |   |   |   |   |  
 Charm | First Impression | 1 | 5 | 5 |   |   |   |   |  
