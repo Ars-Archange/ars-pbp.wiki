@@ -6,7 +6,7 @@
 
  Personality Traits : Secretive +1, Curious +3, Extravagant +1
 
- Age : 23
+ Age : 23+3 
 
  Born : 1177
 
@@ -103,3 +103,5 @@ Apprenticeship: (Till age 23) (120 or slightly more)
 
 120 levels of spells 
 Conjure The Sturdy Vine (CrHe 5), Bridge of Wood (CrHe 20), Pass the Unyielding Portal (MuHe 5), Coils of the Entangling Plants (ReHe 20), Tangle of Wood and Thorns (ReHe 15), Ward Against Faeries of the Wood (ReHe 10), Strike of the Angered Branch (ReHe 15), Palm of Flame (CrIg 5), Tales of the Ashes (InIg 5), Leap of the Fire (ReIg 10), Gloom of Evening (PeIg 10)
+
+After Apprenticeship: 
