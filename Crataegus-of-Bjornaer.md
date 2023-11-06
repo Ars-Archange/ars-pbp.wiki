@@ -7,6 +7,8 @@
 
 * Decrepitude: 0(1)
 
+* Warping: 3(32)
+
 * Personality Traits : Petty -2, Controlling +2, Stubborn +2
 
 * Sigil : Robustness

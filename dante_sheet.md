@@ -147,6 +147,14 @@ The Formulatic Spells where learned over 3 times afterwards with this follow up:
 - Carved Assassin and The Mystical Carpenter
 (lab total for paren at last ReHe50 and ReVi35)
 
+With his wive he had 5 children, 3 male and 2 female. 
+End of 1174 his wive gave birth to their first born, a boy.
+The 2nd, a girl was born 1179
+The 3rd a boy born 1182, but he didn't survive to even celebrate his 2nd birthday.
+The 4th an other boy was born 1186
+The baby girl was born 1191 but vanished without any trace less then 1 month ago.
+Non of the children showed any sign of the gift so far.
+
 ###  Advancement log
 
 Child 45

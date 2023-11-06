@@ -6,7 +6,7 @@
 
  Personality Traits : Secretive +1, Curious +3, Extravagant +1
 
- Age : 23
+ Age : 26
 
  Born : 1177
 
@@ -52,10 +52,20 @@
 ###  Arts
 
 | Ability | Start XP | Game XP | Score | XP | Comment |
-
 | Creo |  15 |  | 5 | - | - |
 
 ###  Spells
+
+| Spell | Arts | Level | Comment |
+|---|---|---|---|
+| Bridge of Wood | Creo Herbam | 20 | - |
+| Coils of the Englanting Plant | Creo Herbam | 20 | - |
+| Tangle of Wood and Thorns | Rego Herbam | 15 | - |
+| Strike of the Angered Branch | Rego Herbam | 15 | - |
+| Lord of the Trees | Rego Herbam | 25 | - |
+| Tales of Ashes | Intellego Ignem | 5 | - |
+| Leap of Fire | Rego Ignem | 10 | - |
+| Gloom of Evening | Perdo Ignem | 10 | - | 
 
 ### Equipment
 
@@ -78,7 +88,32 @@ Childhood:
 * Awareness 5pts (Score: 1)
 * Stealth 5pts (Score: 1)
 
-Later Life: (Till age 8. 15x3=45pts
+Later Life: (Till age 8. 15x3=45pts)
 * Persona 5pts (Score: 1) 
 * Stealth 10pts (Score: 2) 
-* Guile +15pts=30pts (Score 3)
+* Guile +15pts=30pts (Score: 3) 
+* Etiquette (nobility) 15pts (Score: 3)
+
+Apprenticeship: (Till age 23) (120 or slightly more)  
+
+145 points of abilities
+* Artes Liberales 15pts (Score: 2)
+* Parma Magica (Mentem) 5pts (Score: 1)
+* Latin 50pts (Score: 4)
+* Magic Theory (inventing spells) 50pts (Score: 4)
+* Code of Hermes (Hedge Magi) 5pts (Score: 1)
+* House Tytalus lore (Eristic Moot) 5pts (Score: 1)
+* Finesse 5pts (Score: 1)
+* Penetration (Rego) 5pts (Score: 1)
+
+95 points worth of arts
+* Creo 21pts (Score: 6) 
+* Rego 44pts x 1.5=66pts (Score: 11) 
+* Herbam 15pts (Score: 5) 
+* Ignem 15pts (Score: 5) 
+
+120 levels of spells 
+Bridge of Wood (CrHe 20), Coils of the Entangling Plants (ReHe 20), Tangle of Wood and Thorns (ReHe 15), Strike of the Angered Branch (ReHe 15), Lord of the Trees (ReHe 25), Tales of the Ashes (InIg 5), Leap of the Fire (ReIg 10), Gloom of Evening (PeIg 10)
+
+After Apprenticeship: from age 23 to 26, 30pts x 3=90pts
+* Mentem 15pts (Score: 5) 
