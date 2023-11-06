@@ -16,6 +16,8 @@
 
  Size : -1
 
+ Casting Sigil : A dusting of ash
+
 
 ###  Virtues and Flaws
 
@@ -117,3 +119,5 @@ Bridge of Wood (CrHe 20), Coils of the Entangling Plants (ReHe 20), Tangle of Wo
 
 After Apprenticeship: from age 23 to 26, 30pts x 3=90pts
 * Mentem 15pts (Score: 5) 
+* Finesse +15=20 (Score: ?
+* Concentration 15pts (Score: 5) 
