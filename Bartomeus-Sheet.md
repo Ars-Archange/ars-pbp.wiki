@@ -29,6 +29,8 @@ Confidence : 1 (3)
 
 House Acclaim: 0 (4 xp)
 
+Warping: 2 (18)
+
 Familiar : [[Gwydion TBD|Gwydion Sheet]]
 
 ###  Virtues and Flaws
