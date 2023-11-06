@@ -70,6 +70,7 @@
 ###  Arts
 
 | Ability | Start XP | Game XP | Score | XP | Comment |
+|---|---|---|---|---|---|
 | Creo | 21 | - | 6 | - | - |
 | Rego | 44 | - | 11 | - | - |
 | Herbam | 15 | - | 5 | - | - |
