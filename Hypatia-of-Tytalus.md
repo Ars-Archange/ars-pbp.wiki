@@ -57,7 +57,7 @@
 | Awareness | Searching | 5 | - | 1 | - | - |
 | Stealth | Hide | 15 | - | 2 | - | - |
 | Persona | - | 15 | - | 2 | - | - |
-| Artes Liberales | 
+| Artes Liberales | Ceremonial Casting | 15 | - | 2 | - | - |
 | Parma Magica | Mentem | 5 | - | 1 | - | - |
 | Magic Theory | Inventing Spells | 50 | - | 4 | - | - |
 | Code of Hermes | Hedge Magi | 5 | - | 1 | - | - |
