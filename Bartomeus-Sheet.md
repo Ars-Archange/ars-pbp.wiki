@@ -31,7 +31,7 @@ House Acclaim: 0 (4 xp)
 
 Warping: 2 (18)
 
-Familiar : [[Gaérfel|Gwydion Sheet]]
+Familiar : [[Gaérfeld|Gaérfeld Sheet]]
 
 ###  Virtues and Flaws
 
