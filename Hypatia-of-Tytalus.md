@@ -56,6 +56,17 @@
 
 ###  Spells
 
+| Spell | Arts | Level | Comment |
+|---|---|---|---|
+| Bridge of Wood | Creo Herbam | 20 | - |
+| Coils of the Englanting Plant | Creo Herbam | 20 | - |
+| Tangle of Wood and Thorns | Rego Herbam | 15 | - |
+| Strike of the Angered Branch | Rego Herbam | 15 | - |
+| Lord of the Trees | Rego Herbam | 25 | - |
+| Tales of Ashes | Intellego Ignem | 5 | - |
+| Leap of Fire | Rego Ignem | 10 | - |
+| Gloom of Evening | Perdo Ignem | 10 | - | 
+
 ### Equipment
 
 ### Background
