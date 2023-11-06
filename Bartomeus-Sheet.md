@@ -27,6 +27,8 @@ Last Updated : Winter 1199
 
 Confidence : 1 (3)
 
+House Acclaim: 0 (4 xp)
+
 Familiar : [[Gwydion TBD|Gwydion Sheet]]
 
 ###  Virtues and Flaws
