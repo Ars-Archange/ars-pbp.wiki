@@ -9,7 +9,7 @@ Profession
 : Cat Familiar to [Bartomeus ex Bonisagus](Bartomeus-Sheet)
 
 Lineage
-: Tortoiseshel Cat
+: Tortoiseshell Cat
 
 Player
 : George
