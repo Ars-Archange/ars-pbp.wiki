@@ -6,7 +6,7 @@ Name
 : Gaérfeld
 
 Profession
-: Cat Familiar to [Baromeus ex Bonisagus](Bartomeus-Sheet)
+: Cat Familiar to [Bartomeus ex Bonisagus](Bartomeus-Sheet)
 
 Lineage
 : Tortoiseshel Cat
