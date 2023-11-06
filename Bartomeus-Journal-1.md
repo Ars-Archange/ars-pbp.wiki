@@ -11,7 +11,7 @@ _"Not to an intellego specialist!"_
 
 **Archivist's Note: The full text of the document is written by someone in a hurry and occasionally distracted, some words crossed out, some lines lightly illuminated with small flourishes and doodles:**
 
-As suggested by the esteemed magus, Gerbert ex Bonisagus, my parens, I commit to the page a brief history of my birth, childhood and of my years to this point as an apprentice in the Order of Hermes.  What I record here I know to be true and am an eyewitness of much that is recorded here, though not all.  My ask of you, dear reader, is that you delay rendering judgment upon me until the record of my days has been concluded, for how would one judge justly an incomplete life?  
+As suggested by the esteemed magus, [[Gerbert of Bonisagus|NPC-gerbert]], my parens, I commit to the page a brief history of my birth, childhood and of my years to this point as an apprentice in the Order of Hermes.  What I record here I know to be true and am an eyewitness of much that is recorded here, though not all.  My ask of you, dear reader, is that you delay rendering judgment upon me until the record of my days has been concluded, for how would one judge justly an incomplete life?  
 
 I was born in the year 1170 at the end of winter on the 21st day of December, on Alban Arthan, the druidic holy day.  This shortest day and longest night was marked in that year by the Great Conjunction of Jupiter and Saturn.  My mother, Marie, recalls that my father boasted to his sodales of  Cantus Arborum how auspicious the occasion was on the birth of his son, whom he was named Bertram Delbosc.  (I have indeed validated through my studies that a Great Conjunction did, in fact, occur on that solstice date in the year of my birth.)
 
