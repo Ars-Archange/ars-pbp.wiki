@@ -207,7 +207,7 @@ learning Rego 15+2+3+1+3= 24
 learning HeRe 24+5 = 29
 
 ReTe 10 Invisible Sling of Vilano HoH:S 38
-ReHe 25 Carved Assassin ToME 55 (Base 10, +1 Touch, Diam)
+ReHe 25 Carved Assassin ToME 55 (Base 10, +1 Touch, Sun)
 ReHe 25 The Mystical Carpenter Cov 51
 ReHe(An) 20 Everlasting Music MoH 124
 ReHe 20 Mend Thy Broken Strings MoH 139
