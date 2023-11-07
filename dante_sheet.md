@@ -156,7 +156,7 @@ End of 1174 his wive gave birth to their first born, a boy.
 The 2nd, a girl was born 1179
 The 3rd a boy born 1182, but he didn't survive to even celebrate his 2nd birthday.
 The 4th an other boy was born 1186
-The baby girl was born 1191 but vanished without any trace less then 1 month ago.
+The baby girl with the name Nerolia was born Spring 1191. She is a bit of a wild child that suddenly vanished without any trace less then 1 month ago. Her favourite toy is an Wooden Horse.
 Non of the children showed any sign of the gift so far.
 
 ###  Advancement log
