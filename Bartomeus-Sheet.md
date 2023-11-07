@@ -139,7 +139,7 @@ Doublet of Impenetrable Silk | 15 | MuAn |   |  
 Faerie's Eternal Oblivion | 5 | PeVi |   |  
 Crystal Dart | 10 | ReTe |   |  
 Curse of the Unruly Tongue | 5 | ReCo |   |  
-Opening the Intangible Tunnel | 5 | ReVi |   |  
+Opening the Intangible Tunnel | 5, 15 | ReVi |   |  
 
 
 ### Equipment
