@@ -101,6 +101,8 @@ A man robed head to toe quickly snatched up Hypatia. At first, she struggled aga
 
 Hypatia's apprenticeship was quite challenging because of the after-mentioned reason of having a tytalus paren. Hypatia's apprenticeship was close to torture and on multiple occasions, she was punished for perfectly normal behavior. To the residents of Cantus Arborum Irenicus' teaching methods would appear to be quite cruel compared to a normal apprenticeship. Towards the end of her apprenticeship, Hypatia decided that her paren Irenicus should not continue on this mortal coil. Hypatia tried to murder Irenicus while he was asleep. Irenicus caught Hypatia in one of his spells and instead of a beating or lowly punishment he finally admitted Hypatia might be ready for her Gauntlet. During the eristic moot, Hypatia and Irenicus battled in the areas of argumentation and spellcraft. Irenicus beat Hypatia easily in both arenas deeming that she was not ready. This happened a second time, and Hypatia was completely humiliated. The third gauntlet ended with Hypatia "expressing" her hate for her master, including a tantrum of all three of her personas, which did not land her into the order. A fellow Tytalus magi however talked with Hypatia, which led Hypatia to find a Quaesitor to accept her into the order. Hypatia was accepted, which Irenicus to this day does **not** accept. 
 
+When Hypatia was finally made a full member she immediately set out to create her laboratory. After the work was done she started gaining back some control over her personas, though it is fainter than what it was in her childhood.
+
 ###  Personas
 
 **Henri:** 
