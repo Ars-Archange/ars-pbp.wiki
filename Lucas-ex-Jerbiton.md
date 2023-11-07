@@ -1,8 +1,8 @@
 <html><body>
 <!--StartFragment--><h3 id="user-content-john-doe"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#john-doe">Lucas Vagofabulus ex Jerbiton<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><p>Characteristics : Int +3, Per 0, Com +3, Pre +1, Sta +2, Str -3, Dex +2, Qik -3</p>
 <p>Personality Traits : Focused +3, Temperate +2, Talkative +1</p>
-<p>Age : 33</p>
-<p>Born : 1167</p>
+<p>Age : 34</p>
+<p>Born : 1166</p>
 <p>Last Updated : Spring 1200</p>
 <p>Confidence : 1 (3)</p>
 
@@ -63,9 +63,40 @@ Penetration | Mentem | 5 | -- | 1 | -- | --
 
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
-| Creo |  15 |  | 5 | - | - |
+| Creo |  2 | - | 1 | - | - |
+| Intellego |  15 |  | 5 | - | - |
+| Muto |  15 |  | 5 | - | - |
+| Perdo |  10 |  | 4 | - | - |
+| Animal |  1 |  | 1 | - | - |
+| Aquam |  0 |  | 0 | - | - |
+| Auram |  10 |  | 4 | - | - |
+| Corpus |  1 |  | 1 | - | - |
+| Herbam |  1 |  | 1 | - | - |
+| Ignem |  3 |  | 2 | - | - |
+| Imaginem |  55 |  | 10 | - | - |
+| Mentem |  55 |  | 10 | - | - |
+| Terram |  2 |  | 1 | - | - |
+| Vim |  5 |  | 2 | - | - |
+
+
 
 ###  Spells
+* The Evil Eye ReVi15 (Gen)
+* Maintaining the Demanding Spell ReVi15 (Gen)
+* Soothe the Ferocious Bear ReAn10
+* Touch of Falling Feathers ReMe10
+* Trap of Amber ReCo15
+* Wizard's Leap ReCo15
+* Notes of a Delightful Sound MuIm10
+* Veil of Invisibility PeIm20
+* Posing the Silent Question InMe20
+* Perception of the Conflicting Motives InMe15
+* Fooling the Eye CrIm10
+* Whispering Wind InAu15
+
+To be gained shortly:
+* Confusion of the Numbed Will ReMe15
+* Loss of But a Moment's Memory ReMe15
 
 <h3 id="user-content-spells"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#spells">Spells<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
 
