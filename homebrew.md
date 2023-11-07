@@ -26,7 +26,7 @@ About **familiars**:
 * They will start to gain 30XP per year the year after they are bound with a third of these maximum being put in Magic Theory at character creation. 
 
 Finding a Familiar requires :
-* 1 season if it's from South East Europe or Hibernia
+* 1 season if it's from South West Europe or Hibernia
 * 2 season for something farther in Europe
 * 3 or more if it's from outside the Order's reach
 
