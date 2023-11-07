@@ -33,14 +33,14 @@
 * Persona (+1)
 * Sharp Ears (+1)
 * Venus' Blessing (+1)
+* Self Confident (0)
 * Cyclic Magic Negative, night (-1)
 * Dark Secret (0)
-* Deficient Form Imaginem
+* Deficient Form Imaginem (-1)
 * Tormenting Master (-3)
 * Overconfident (-3)
-* Self Confident (0)
 * Small Frame (-1)
-* Study Requirement (-1)
+* Flawed Parma Magica (Imaginem) (-1)
 
 ###  Abilities
 
