@@ -90,6 +90,8 @@ Vis
 
 | Ability            | Spec.           | Start | XP | Score | xp | Remark |
 |--------------------|-----------------| :-    |----|----|----|----|
+| Latin      | Hermetic Usage | N/A |  | 4 | - | bonding |
+| Occitan    | Gascon         | N/A |  | 5 | - | bonding |
 | Athletics  | jumping      | 30 | 3 | - | - |
 | Awareness  | at night     | 50 | 4+2 | - | Puissant |
 | Brawl      | claws        | 30 | 3   |   |  | 
