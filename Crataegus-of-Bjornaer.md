@@ -25,7 +25,6 @@
 
 * Confidence : 1 (3)
 
-
 ###  Virtues and Flaws
 
 * Hermetic Magus (0)
@@ -92,6 +91,13 @@
 | _Mentem_ | 214 |---| 20+3 | 214 | Affinity, Puissant |
 | _Terram_ | 0 |---|---|---|---|
 | _Vim_ | 21 |---| 6 | 21 |---|
+
+### Casting Totals
+
+|---| **Creo** | **Muto** | **Intellego** | **Perdo** | **Rego** |
+|---|---|---|---|---|---|
+| _Mentem_ |---|---|---|---|---|
+| _Vim_ |---|---|---|---|---|
 
 ###  Spells Invented
 * Lord of Itself: Lord of the Trees (ArM, p.139), but Personal and Diameter - ReHe 15
