@@ -13,11 +13,11 @@ Other members:
 + [[Sylvain of Merinita|Sylvain]] (Forest Lore)
 + [[Crataegus of Bjornaer]], a magus of Oak and Mind
 + [[Dante Caesar of Merineta|dante_sheet]], a Rego & Finesse specialist
++ [[Hypatia of Tytalus|Hypatia-of-Tytalus]], a maga of many faces
 
 Unfinished
 + [[Iaculatrix ex Criamon|Iaculatrix sheet]], a half-mad Criamon, twisted by the magic of two houses
 + [[Lucas ex Jerbiton]], a visionary Troubadour with Performance Magic
-+ [[Hypatia of Tytalus|Hypatia-of-Tytalus]], a maga of many faces
 
 
 [[Template|template]] for mages. Usable for Companions and Grogs too...
