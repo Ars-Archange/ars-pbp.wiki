@@ -33,9 +33,11 @@ Warping: 2 (18)
 
 Familiar : [[Garvan|Garvan Sheet]], Tortoiseshell Cat
 
-The Golden Cord: +0 (0 pts)
-The Silver Cord: +1 (5 pts)
-The Bronze Cord: +3 (30 pts)
+**The Three Cords**
+
+*The Golden Cord: +0 (0 pts)
+*The Silver Cord: +1 (5 pts)
+*The Bronze Cord: +3 (30 pts)
 
 ###  Virtues and Flaws
 
