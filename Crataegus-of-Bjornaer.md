@@ -5,9 +5,9 @@
 
 * Aging points: 1 Qik
 
-* Decrepitude: 0(1)
+* Decrepitude: 0 (1)
 
-* Warping: 3(32)
+* Warping: 3 (32)
 
 * Personality Traits : Petty -2, Controlling +2, Stubborn +2
 
@@ -112,16 +112,17 @@ In an Aura of +5 at the covenant
 * Lord of Itself: Lord of the Trees (ArM, p.139), but Personal and Diameter - ReHe 15
 * Minute of Reckoning: (HP, p.80), allows spells up to 15-th level - ReVi 15
 * Unraveling the Fabric of Vim: (ArM, p.161), allows spells up to 15+stress-th level - PeVi 5
-* Master's Message: (HP, p.80), allows spells up to 20-th level - ReVi 15
+* Lunar Connection: Master's Message (HP, p.80), allows spells up to 20-th level - ReVi 15
 * Borrow the Eyes of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Sun - InMe 20
 * Borrow the Ears of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Sun, and targeting hearing - InMe 20
 * Wide Causeway: Minute of Reckoning, but Touch and allows spells up to 45-th level - ReVi 30
 * Lunar Possession: Enslave the Mortal Mind (ArM, p.152), but Moon - ReMe 45
-* Handshake of Bonding: as Minute of Reckoning, but Touch and Group and allows spells up to 15-th level - ReVi 10
+* Handshake of Bonding: as Minute of Reckoning (HP, p.80), but Touch and Group and allows spells up to 15-th level - ReVi 10
 * Lunar Sustenance: as Maintaining the Demanding Spell (ArM, p.162), but Moon - ReVi 25
 
-### Spells Casted Easily
-* Chamber of Connections: as Minute of Reckoning, but Touch and Room and allows spells up to 15-th level - ReVi 10
+### Spells That Are Cast Easily
+* Chamber of Connections: as Minute of Reckoning (HP, p.80), but Touch and Room and allows spells up to 15-th level - ReVi 10
+* Wider Pathway: as Minute of Reckoning (HP, p.80), but Touch and allows spells up to 30-th level - ReVi 15
 * Cursory Understanding: Thoughts Within Babble (ArM, p.149), but Touch, Individual, Concentration so that it allows Crataegus to understand what target of the spell is hearing - InMe 15
 * Borrow the Sense of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Concentration; and for the desired sense - InMe 15
 
