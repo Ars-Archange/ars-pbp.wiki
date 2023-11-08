@@ -5,7 +5,7 @@
 * 1: Salagou's swamp lake
 * 2: Agaras Fall
 * 3: Virgins' rocs
-* 4: Dolmens 
+* 4: Tair Uchaf Dolmens 
 * 5: Baptism Source
 * 6: Menhir
 * 7: Cave of the 4 winds
