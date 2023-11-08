@@ -31,7 +31,7 @@ House Acclaim: 0 (4 xp)
 
 Warping: 2 (18)
 
-Familiar : [[Garvan|Garvan Sheet]], Tortoiseshell Cat
+**Familiar : [[Garvan|Garvan Sheet]], Tortoiseshell Cat**
 
 **The Three Cords**
 * The Golden Cord: +0 (0 pts)
