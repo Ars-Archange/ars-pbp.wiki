@@ -50,7 +50,7 @@
 | Occitan | large vocabulary | native |  | 5 | - | - |
 | Latin | Hermetic | 50 | - | 4 | - | - |
 | Charm | Opposite Gender | 15 | - | 2 | - | - |
-| Guile | Opposite Gender | 15 | - | 2 | - | - |
+| Guile | Opposite Gender | 15 | - | 3 | - | - |
 | Etiquette | Nobility | 15 | - | 3 | - | - |
 | Brawl | Dodge | 5 | - | 1 | - | - |
 | Awareness | Searching | 5 | - | 1 | - | - |
