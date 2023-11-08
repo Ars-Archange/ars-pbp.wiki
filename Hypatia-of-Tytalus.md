@@ -37,9 +37,9 @@
 * Cyclic Magic Negative, night (-1)
 * Dark Secret (0)
 * Deficient Form Imaginem (-1)
-* Tormenting Master (-3)
+* Beloved Rival (-1)
 * Overconfident (-3)
-* Small Frame (-1)
+* Study Requirement (-3)
 * Flawed Parma Magica (Imaginem) (-1)
 
 ###  Abilities
