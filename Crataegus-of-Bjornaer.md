@@ -94,10 +94,19 @@
 
 ### Casting Totals
 
+In an Aura of +2 in a forest in the oak shape
 |---| **Creo** | **Muto** | **Intellego** | **Perdo** | **Rego** |
 |---|---|---|---|---|---|
-| _Mentem_ |---|---|---|---|---|
-| _Vim_ |---|---|---|---|---|
+| _Mentem_ | 34 | 34 | 34 | 34 | 41 |
+| _Vim_ | 17 | 17 | 17 | 17 | 24 |
+
+### Lab Totals
+
+In an Aura of +5 at the covenant
+|---| **Creo** | **Muto** | **Intellego** | **Perdo** | **Rego** |
+|---|---|---|---|---|---|
+| _Mentem_ | 37 | 37 | 37 | 37 | 44 |
+| _Vim_ | 30 | 30 | 30 | 30 | 37 |
 
 ###  Spells Invented
 * Lord of Itself: Lord of the Trees (ArM, p.139), but Personal and Diameter - ReHe 15
