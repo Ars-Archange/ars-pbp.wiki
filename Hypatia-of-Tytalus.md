@@ -33,6 +33,7 @@
 * Persona (+1)
 * Sharp Ears (+1)
 * Venus' Blessing (+1)
+  * +3 on Communication and Presence rolls with the opposite gender 
 * Self Confident (0)
 * Cyclic Magic Negative, night (-1)
 * Dark Secret (0)
