@@ -83,7 +83,7 @@ Guile | Fast Talk | 1 | 5 | 5 |   |   |   |   |  
 Intrigue | Gossip | 1 | 5 |   | 5 |   |   |   |  
 Native Language: Occitan (Gascon) | TBD | 5 | 0 |   |   |   |   |   |  
 Stealth | Hiding | 1 | 5 | 5 |   |   |   |   |  
-Swim | Diving |   | 5 |   |   |   | 5 |   |  
+Swim | Diving |   |  |   |   |   |  |   |  
 Survival | Forests | 1 | 5 | 5 |   |   |   |   |  
   |   |   | 0 |   |   |   |   |   |  
 Academic Abilities |   |   | 0 |   |   |   |   |   |  
@@ -102,10 +102,10 @@ Parma Magica | Mentem | 3 | 30 |   |   | 15 | 15 |   |  
 Penetration | Perdo | 2 | 15 |   |   | 5 | 10 |   |  
   |   |   |   |   |   |   |   |   |  
 Other Abilities |   |   |   |   |   |   |   |   |  
-Diedne Lore (General) | Sites | 2 | 15 |   |   |   | 15 |   |  
+Diedne Lore (General) | Sites | 1 | 5 |   |   |   | 5 |   |  
 Faerie Lore (Arcane) | Brownies | 1 | 5 |   | 5 |   |   |   |  
 Comprehend Magic (Supernatural) | Magical Beasts | 4 | 50 |   |   | 15 | 35 |   |  
-
+Second Sight | Faerie | 2 | 15 |   |   |  | 15 |   |  
 
 
 ###  Arts
