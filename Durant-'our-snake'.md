@@ -63,6 +63,7 @@
 
 
 ###  Magical Items
+
 Iron Ring of the Recognizable Spy (Invested Item)
 * Effect 1 - 10 spell levels: MuIm Spell 2 (Base 1, +1 Concentration) +3 (6 uses per day) +5 item maintains concentration): This power is used to change the look of the item into a particular type of jewelry, which Durant uses to either collect on debtors or to report to nobles or the covenant, since most people forget what he looks like after meeting him, but might recognize gaudy jewelry.
 * Effect 2 - 10 spell levels: As Eyes of the Cat, once per day, D: Conc, item maintains concentration.
@@ -71,6 +72,7 @@ Iron Ring of the Recognizable Spy (Invested Item)
 Boots of Quick Escape (Lesser Enchantment) 20: ReCo Spell 20 (Base 15, +1 touch): Allows the wearer to jump as per Gift of the Frog's Legs.
 
 ### Equipment
+
 Double-sided cloak, one side is black, the other side is brown.
 Excellent Knife +1
 Lock-picking tools, hidden in boot compartment
@@ -78,11 +80,5 @@ Assorted traveling merchant wares and gear in cart.
 Riding Horse
 --
 
-
-
-
-</body>
-
-</html>
 
 ###  Advancement log
