@@ -67,6 +67,7 @@ Penetration | Mentem | 5 | -- | 1 | -- | --
 | Intellego |  15 |  | 5 | - | - |
 | Muto |  15 |  | 5 | - | - |
 | Perdo |  10 |  | 4 | - | - |
+| Rego |  15 |  | 5 | - | - |
 | Animal |  1 |  | 1 | - | - |
 | Aquam |  0 |  | 0 | - | - |
 | Auram |  10 |  | 4 | - | - |
