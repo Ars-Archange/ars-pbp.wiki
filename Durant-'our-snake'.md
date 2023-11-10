@@ -2,25 +2,34 @@
 
 ### Durant 'our snake'
 
- Characteristics : Int +2, Per +1, Com +1, Pre +1, Sta +3, Str -1, Dex -1, Qik -2
+ Characteristics : Int 0, Per +1, Com -1, Pre 0, Sta 0, Str +1, Dex +2, Qik +2
 
- Personality Traits : Compassionate +6, Pious +3, Adventurous +2
+ Personality Traits : Ambitious (become best spymaster) +6, Brave +2, Secretive +3
 
- Age : 23
+ Age : 30 (30)
 
- Born : 1177
+ Born : 1170
 
  Last Updated : Spring 1200
 
- Confidence : 1 (3)
-
+ Confidence : 2 (5)
 
 ###  Virtues and Flaws
 
-* Hermetic Magus (0)
-* the Gift (0)
-* Faerie Magic (0)
-
+* Merchant (0)
+* Forgettable Face (1)
+* Gossip (1)
+* Social Contacts - Rogues and Criminals (1)
+* Piercing Gaze (1)
+* Minor Enchantments (1x2)
+* Self-Confident (1)
+* Wealthy (3)
+* Ambitious (-3)
+* Bigamist (-3)
+* Usurer (-1)
+* Poor Living Conditions (-1)
+* Magical Fascination (-1)
+* Secretive (-1)
 
 ###  Abilities
 
