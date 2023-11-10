@@ -75,9 +75,10 @@ Boots of Quick Escape (Lesser Enchantment) 20: ReCo Spell 20 (Base 15, +1 touch)
 
 Excellent Knife +1
 Lock-picking tools, hidden in boot compartment
-Assorted traveling merchant wares and gear in cart.
+Assorted traveling merchant wares and gear in cart
 Riding Horse
-Double-sided cloak, one side is black, the other side is brown.
-
+Double-sided cloak, one side is black, the other side is brown
 
 ###  Advancement log
+
+Pre-game: 45 xp childhood, 25 years at 20 xp per year (Wealthy)
