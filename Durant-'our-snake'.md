@@ -73,11 +73,11 @@ Boots of Quick Escape (Lesser Enchantment) 20: ReCo Spell 20 (Base 15, +1 touch)
 
 ### Equipment
 
-Excellent Knife +1
-Lock-picking tools, hidden in boot compartment
-Assorted traveling merchant wares and gear in cart
-Riding Horse
-Double-sided cloak, one side is black, the other side is brown
+* Excellent Knife +1
+* Lock-picking tools, hidden in boot compartment
+* Assorted traveling merchant wares and gear in cart
+* Riding Horse
+* Double-sided cloak, one side is black, the other side is brown
 
 ###  Advancement log
 
