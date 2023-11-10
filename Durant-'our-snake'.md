@@ -1,6 +1,6 @@
-(Page under construction)
-
 ### Durant 'our snake'
+
+![](https://www.shutterstock.com/image-photo/silhouette-male-on-gradient-background-260nw-1041063103.jpg)
 
  Characteristics : Int 0, Per +1, Com -1, Pre 0, Sta 0, Str +1, Dex +2, Qik +2
 
