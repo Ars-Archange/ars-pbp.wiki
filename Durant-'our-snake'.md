@@ -43,11 +43,23 @@
 | Area Lore - Arelat | urban areas | 1 | - | 10 | - | - |
 | Athletics | climbing | 3 | - | 30 | - | - |
 | Awareness | urban | 3 | - | 30 | - | - |
-| - | - | - | - | - | - | - |
-| - | - | - | - | - | - | - |
-| - | - | - | - | - | - | - |
-| - | - | - | - | - | - | - |
-| - | - | - | - | - | - | - |
+| Bargain | favors | 2 | - | 15 | - | - |
+| Brawl | knife | 4 | - | 50 | - | - |
+| Carouse | game of chances | 2 | - | 15 | - | - |
+| Charm | commoners | 1 | - | 5 | - | - |
+| Church Lore | personalities | 1 | - | 5 | - | - |
+| Etiquette | nobles | 2 | - | 15 | - | - |
+| Folk Ken | commoners | 3 | - | 30 | - | - |
+| Guile | lying to authority | 5 | - | 75 | - | - |
+| Intrigue | rumormongering | 4 | - | 50 | - | - |
+| Leadership | intimidation | 1 | - | 5 | - | - |
+| Legerdemain | filching | 4 | - | 50 | - | - |
+| Magic Lore | creatures | 1 | - | 5 | - | - |
+| Order of Hermes Lore | personalities | 1 | - | 5 | - | - |
+| Ride | speed | 1 | - | 5 | - | - |
+| Stealth | shadowing | 4 | - | 50 | - | - |
+| Survival | mountains | 1 | - | 5 | - | - |
+| Swim | underwater | 1 | - | 5 | - | - |
 
 
 ###  Magical Items
