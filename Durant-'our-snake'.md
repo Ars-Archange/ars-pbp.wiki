@@ -36,7 +36,19 @@
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
 | Occitan | Provençal | native |  | 5 | - | - |
-| Latin | Hermetic | 50 | - | 4 | - | - |
+| Hebrew | slang | 50 | - | 4 | - | - |
+| Latin | - | - | - | - | - | - |
+| Animal Handling | dogs | 5 | - | 1 | - | - |
+| Area Lore - Narbonnais | nobility | 3 | - | 30 | - | - |
+| Area Lore - Arelat | urban areas | 1 | - | 10 | - | - |
+| Athletics | climbing | 3 | - | 30 | - | - |
+| Awareness | urban | 3 | - | 30 | - | - |
+| - | - | - | - | - | - | - |
+| - | - | - | - | - | - | - |
+| - | - | - | - | - | - | - |
+| - | - | - | - | - | - | - |
+| - | - | - | - | - | - | - |
+
 
 ###  Magical Items
 
