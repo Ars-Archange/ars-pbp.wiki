@@ -18,6 +18,6 @@ Other members:
 Unfinished
 + [[Iaculatrix ex Criamon|Iaculatrix sheet]], a half-mad Criamon, twisted by the magic of two houses
 + [[Lucas ex Jerbiton]], a visionary Troubadour with Performance Magic
-
++ [[Savaric ex Flambeau]]
 
 [[Template|template]] for mages. Usable for Companions and Grogs too...
