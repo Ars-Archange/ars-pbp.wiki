@@ -38,7 +38,7 @@ Warping: 2 (18)
 * The Silver Cord: +1 (5 pts)
 * The Bronze Cord: +3 (30 pts)
 
-**Wizard's Sigil**:  Threads of light manifest coming from random directions to weave into patterns which then fade away from one's peripheral vision.
+**Wizard's Sigil**:  Faint Threads of light manifest coming from random directions to weave into orderly patterns of complexity based on the magnitude of the spell. These patterns then fade away from one's peripheral vision. 
 
 
 ###  Virtues and Flaws
