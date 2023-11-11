@@ -1,26 +1,28 @@
-### John Doe
+### Savaric ex Flambeau
 
- Characteristics : Int +2, Per +1, Com +1, Pre +1, Sta +3, Str -1, Dex -1, Qik -2
+(under construction)
 
- Personality Traits : Compassionate +6, Pious +3, Adventurous +2
+ Characteristics : Int +3, Per +1, Com -1, Pre +1, Sta +1, Str -1, Dex 0, Qik +1
 
- Age : 23
+ Personality Traits : 
 
- Born : 1177
+ Age : 
+
+ Born : 
 
  Last Updated : Spring 1200
 
- Confidence : 1 (3)
+ Confidence : 
 
 
 ###  Virtues and Flaws
 
 * Hermetic Magus (0)
 * the Gift (0)
-* Faerie Magic (0)
-* Pagan (-3)
-* Diedne Magic (+1)
-* Dark Secret (free major flaw)
+* Minor Magical Focus - Elementals (School of Sebastian House virtue) (0)
+* Elementalist (3)
+* Diedne Magic (1)
+* Dark Secret (0)
 
 
 ###  Abilities
