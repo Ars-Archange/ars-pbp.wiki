@@ -73,6 +73,7 @@ Iron Ring of the Recognizable Spy (Invested Item)
 * Effect 2 - 10 spell levels: As Eyes of the Cat, once per day, D: Conc, item maintains concentration.
 * Effect 3 - 10 spell levels: As Ears of the Hare, once per day, touch range, D: Conc, item maintains concentration. 
 * The iron ring is still opened with 2 unused pawns. The ring is otherwise rather plain.
+
 Boots of Quick Escape (Lesser Enchantment) 20: ReCo Spell 20 (Base 15, +1 touch): Allows the wearer to jump as per Gift of the Frog's Legs.
 
 ###  Equipment
