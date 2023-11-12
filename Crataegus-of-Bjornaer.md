@@ -116,7 +116,7 @@ In an Aura of +5 at the covenant
 * Borrow the Eyes of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Sun - InMe 20
 * Borrow the Ears of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Sun, and targeting hearing - InMe 20
 * Wide Causeway: Minute of Reckoning, but Touch and allows spells up to 45-th level - ReVi 30
-* Lunar Possession: Enslave the Mortal Mind (ArM, p.152), but Moon - ReMe 45
+* Lunar Possession: Enslave the Mortal Mind (ArM, p.152), but Tpuch and Moon - ReMe 45
 * Handshake of Bonding: as Minute of Reckoning (HP, p.80), but Touch and Group and allows spells up to 15-th level - ReVi 10
 * Lunar Sustenance: as Maintaining the Demanding Spell (ArM, p.162), but Moon - ReVi 25
 
