@@ -80,15 +80,15 @@
 
 | Spell | Arts | Level | R-D-T | Details |
 |---|---|---|---|---|
-| Lungs of the Fish | MuAq(Au) | 20 | R: Touch, D: Sun, T: Part | - |
-| Defensive Winds of Protection | Cr(Re)Au | 20 | R: Touch, D: Diam, T: Ind | As Circling Winds of Protection, except duration |
-| Mien of Helios | CrIg | 15 | R: Per, D: Diam, T: Ind | - |
-| Pilum of Fire | CrIg | 20 | R: Voice, D: Mom, T: Ind | - |
-| A perfect entrance | PeTe | 15 | R: Touch, D: Diam, T: Part | This spell creates a hole which can be up to 6 foot x 3 foot x 15 foot long in stone or masonry. Savaric occasionally uses this to make new doors in walls to go through, or to remove the wall entirely. For the duration of the spell, no stones may fill the hole, however due to his Harmless Magic, it causes no lasting harm and the wall will repair itself when the spell ends. However, any structural damage caused indirectly (say, because a roof collapsed as a result of not being supported) will last. Characters caught in the stone wall when it reforms may also get crushed. (Base 3, +1 stone, +1 touch, +1 part, +1 size) |
-| Sight of Amassing Power | InVi | 10 | R: Per, D: Conc, T: Vision | The caster sees the presence of vis as a glowing aura where it concentrates or flows. (Base 1, +1 Conc, +4 Vision) |
-| Pebbles of Power | ReVi | 25 | R: Sight, D: Mom, T: Ind | This spell moves the vis contained in the target into a pebble usually carried in a pouch by Savaric. (Base 10, +3 sight) |
-| Circular Ward against magical spirits | ReVi | 15 | R: Touch, D: Ring, T: Circle | - |
-| Suppressing the Wizard's Handiwork | ReVi | 25 | R: Touch, D: Conc, T: Ind | - |
+| Lungs of the Fish | MuAq(Au) | 20 | R:Touch, D:Sun, T:Part | - |
+| Defensive Winds of Protection | Cr(Re)Au | 20 | R:Touch, D:Diam, T:Ind | As Circling Winds of Protection, except duration |
+| Mien of Helios | CrIg | 15 | R:Per, D:Diam, T:Ind | - |
+| Pilum of Fire | CrIg | 20 | R:Voice, D:Mom, T:Ind | - |
+| A perfect entrance | PeTe | 15 | R:Touch, D:Diam, T:Part | This spell creates a hole which can be up to 6 foot x 3 foot x 15 foot long in stone or masonry. Savaric occasionally uses this to make new doors in walls to go through, or to remove the wall entirely. For the duration of the spell, no stones may fill the hole, however due to his Harmless Magic, it causes no lasting harm and the wall will repair itself when the spell ends. However, any structural damage caused indirectly (say, because a roof collapsed as a result of not being supported) will last. Characters caught in the stone wall when it reforms may also get crushed. (Base 3, +1 stone, +1 touch, +1 part, +1 size) |
+| Sight of Amassing Power | InVi | 10 | R:Per, D:Conc, T:Vision | The caster sees the presence of vis as a glowing aura where it concentrates or flows. (Base 1, +1 Conc, +4 Vision) |
+| Pebbles of Power | ReVi | 25 | R:Sight, D:Mom, T:Ind | This spell moves the vis contained in the target into a pebble usually carried in a pouch by Savaric. (Base 10, +3 sight) |
+| Circular Ward against magical spirits | ReVi | 15 | R:Touch, D:Ring, T:Circle | - |
+| Suppressing the Wizard's Handiwork | ReVi | 25 | R:Touch, D:Conc, T:Ind | - |
 | - | - | - | - | - |
 | - | - | - | - | - |
 | - | - | - | - | - |
