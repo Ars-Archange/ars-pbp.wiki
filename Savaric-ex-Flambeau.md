@@ -82,10 +82,10 @@
 
 | Spell | Arts | Level | RDT | Details |
 |---|---|---|---|---|
-| - | - | - | - | - |
-| - | - | - | - | - |
-| - | - | - | - | - |
-| - | - | - | - | - |
+| Lungs of the Fish | MuAq(Au) | 20 | R: Touch, D: Sun, T: Part | - |
+| Defensive Winds of Protection | Cr(Re)Au | 20 | R: Touch, D: Diam, T: Ind | As Circling Winds of Protection, except duration |
+| Mien of Helios | CrIg | 15 | R: Per, D: Diam, T: Ind | - |
+| Sight of Amassing Power | InVi | 10 | R: Per, D: Conc, T: Vision | The caster sees the presence of vis as a glowing aura where it concentrates or flows. |
 | - | - | - | - | - |
 | - | - | - | - | - |
 | - | - | - | - | - |
