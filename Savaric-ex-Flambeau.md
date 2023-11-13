@@ -43,12 +43,17 @@
 |---|---|---|---|---|---|---|
 | Occitan | Provençal | native |  | 5 | - | - |
 | Latin | Hermetic | 50 | - | 4 | - | - |
-| - | - | - | - | - | - | - |
-| - | - | - | - | - | - | - |
-| - | - | - | - | - | - | - |
-| - | - | - | - | - | - | - |
-| - | - | - | - | - | - | - |
-| - | - | - | - | - | - | - |
+| Awareness | alertness | 5 | - | 1 | - | - |
+| Parma Magica | Corpus | 30 | - | 3 | - | - |
+| Artes Liberales | ceremonial | 5 | - | 1 | - | - |
+| Philosophae | ceremonial | 5 | - | 1 | - | - |
+| Penetration | Rego | 15 | - | 2 | - | - |
+| Finesse | precision | 5 | - | 1 | - | - |
+| Concentration | spells | 5 | - | 1 | - | - |
+| Magic Theory | spells | 75 | - | 5 | - | - |
+| Animal Handling | magic things | 30 | - | 3 | - | - |
+| Ride | airborne | 5 | - | 1 | - | - |
+| Swim | underwater | 15 | - | 2 | - | - |
 | - | - | - | - | - | - | - |
 | - | - | - | - | - | - | - |
 | - | - | - | - | - | - | - |
