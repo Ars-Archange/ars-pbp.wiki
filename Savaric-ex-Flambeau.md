@@ -93,3 +93,7 @@
 ### Equipment
 
 ###  Advancement log
+
+Childhood 5 years
+Apprenticeship 15 years
+Post-gauntlet XP 11 years
