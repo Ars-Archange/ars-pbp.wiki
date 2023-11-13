@@ -2,7 +2,7 @@
 
  Characteristics : Int +3, Per +1, Com -1, Pre 0, Sta +1, Str -1, Dex 0, Qik +1
 
- Personality Traits : Rebellious +6, Brave +3, Loyal (Diedne cause) +2, Secretive +1
+ Personality Traits : Brave +3, Loyal (Diedne cause) +2, Secretive +1
 
  Age : At least 32
 
@@ -32,7 +32,7 @@
 
 * Dark Secret (0)
 * Visions (1)
-* Rebellious (3)
+* Overconfident (3)
 * Harmless Magic (1)
 * Ability Block - Martial (1)
 * Pagan (3)
