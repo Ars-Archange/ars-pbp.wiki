@@ -78,7 +78,7 @@
 
 ###  Spells
 
-| Spell | Arts | Level | RDT | Details |
+| Spell | Arts | Level | R / D / T | Details |
 |---|---|---|---|---|
 | Lungs of the Fish | MuAq(Au) | 20 | R: Touch, D: Sun, T: Part | - |
 | Defensive Winds of Protection | Cr(Re)Au | 20 | R: Touch, D: Diam, T: Ind | As Circling Winds of Protection, except duration |
