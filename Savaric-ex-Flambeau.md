@@ -12,6 +12,9 @@
 
  Confidence : 2 (5)
 
+ Warping : 2 (24.25)
+
+ Decrepitude: 0 (0)
 
 ###  Virtues and Flaws
 
@@ -107,5 +110,5 @@ Post-gauntlet 11 years of XP.
 Lab seasons: 
 * 1 to research "A perfect entrance"
 * 1 to research Pilum of Fire
-* 1 to find a familiar, 1 to bind a familiar (Winter season), bound in Rego Auram with triple overtime for a lab total of 58, costing Savaric 1 warping and an aging roll.
+* 1 to find a familiar, 1 to bind a familiar (Winter season), bound in Rego Auram with single overtime for a lab total of 52, costing Savaric 0.25 warping points.
 * Undetermined number of seasons experimenting on spells
