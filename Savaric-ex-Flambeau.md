@@ -48,13 +48,13 @@
 | Artes Liberales | ceremonial | 5 | - | 1 | - | - |
 | Philosophae | ceremonial | 5 | - | 1 | - | - |
 | Penetration | Rego | 15 | - | 2 | - | - |
-| Finesse | precision | 5 | - | 1 | - | - |
+| Finesse |  | - | - | - | - | - |
 | Concentration | spells | 5 | - | 1 | - | - |
 | Magic Theory | spells | 75 | - | 5 | - | - |
 | Animal Handling | magic things | 30 | - | 3 | - | - |
 | Ride | airborne | 5 | - | 1 | - | - |
 | Swim | underwater | 15 | - | 2 | - | - |
-| - | - | - | - | - | - | - |
+| Diedne Lore | self initiation | 5 | - | 1 | - | - |
 | - | - | - | - | - | - | - |
 | - | - | - | - | - | - | - |
 
@@ -95,5 +95,7 @@
 ###  Advancement log
 
 Childhood 5 years
+
 Apprenticeship 15 years
-Post-gauntlet XP 11 years
+
+Post-gauntlet XP 11 years, 1 
