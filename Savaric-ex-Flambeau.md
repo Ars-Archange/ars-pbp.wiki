@@ -4,7 +4,7 @@
 
  Characteristics : Int +3, Per +1, Com -1, Pre 0, Sta +1, Str -1, Dex 0, Qik +1
 
- Personality Traits : Rebellious +6, Brave +3, Loyal (Diedne cause) +2, 
+ Personality Traits : Rebellious +6, Brave +3, Loyal (Diedne cause) +2, Secretive +1
 
  Age : At least 32
 
@@ -85,10 +85,10 @@
 | Lungs of the Fish | MuAq(Au) | 20 | R: Touch, D: Sun, T: Part | - |
 | Defensive Winds of Protection | Cr(Re)Au | 20 | R: Touch, D: Diam, T: Ind | As Circling Winds of Protection, except duration |
 | Mien of Helios | CrIg | 15 | R: Per, D: Diam, T: Ind | - |
-| Sight of Amassing Power | InVi | 10 | R: Per, D: Conc, T: Vision | The caster sees the presence of vis as a glowing aura where it concentrates or flows. |
-| - | - | - | - | - |
-| - | - | - | - | - |
-| - | - | - | - | - |
+| Sight of Amassing Power | InVi | 10 | R: Per, D: Conc, T: Vision | The caster sees the presence of vis as a glowing aura where it concentrates or flows. (Base 1, +1 Conc, +4 Vision) |
+| Pebbles of Power | ReVi | 25 | R: Sight, D: Mom, T: Ind | This spell moves the vis contained in the target into a pebble usually carried in a pouch by Savaric. (Base 10, +3 sight) |
+| Circular Ward against magical spirits | ReVi | 15 | R: Touch, D: Ring, T: Circle | - |
+| Suppressing the Wizard's Handiwork | ReVi | 25 | R: Touch, D: Conc, T: Ind | - |
 
 ### Equipment
 
