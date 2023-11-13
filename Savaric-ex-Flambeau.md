@@ -85,10 +85,16 @@
 | Lungs of the Fish | MuAq(Au) | 20 | R: Touch, D: Sun, T: Part | - |
 | Defensive Winds of Protection | Cr(Re)Au | 20 | R: Touch, D: Diam, T: Ind | As Circling Winds of Protection, except duration |
 | Mien of Helios | CrIg | 15 | R: Per, D: Diam, T: Ind | - |
+| Pilum of Fire | CrIg | 20 | R: Voice, D: Mom, T: Ind | - |
+| - | - | - | - | - |
 | Sight of Amassing Power | InVi | 10 | R: Per, D: Conc, T: Vision | The caster sees the presence of vis as a glowing aura where it concentrates or flows. (Base 1, +1 Conc, +4 Vision) |
 | Pebbles of Power | ReVi | 25 | R: Sight, D: Mom, T: Ind | This spell moves the vis contained in the target into a pebble usually carried in a pouch by Savaric. (Base 10, +3 sight) |
 | Circular Ward against magical spirits | ReVi | 15 | R: Touch, D: Ring, T: Circle | - |
 | Suppressing the Wizard's Handiwork | ReVi | 25 | R: Touch, D: Conc, T: Ind | - |
+| - | - | - | - | - |
+| - | - | - | - | - |
+| - | - | - | - | - |
+| - | - | - | - | - |
 
 ### Equipment
 
@@ -98,4 +104,4 @@ Childhood 5 years
 
 Apprenticeship 15 years
 
-Post-gauntlet XP 11 years, 1 
+Post-gauntlet 11 years of XP. Lab seasons: 1 to research "A perfect entrance", 1 to research Pilum of Fire, 1 to find a familiar, 1 to bind a familiar (Winter season), undetermined number of seasons experimenting on spells
