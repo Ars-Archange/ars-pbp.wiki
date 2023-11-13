@@ -102,4 +102,10 @@ Childhood 5 years
 
 Apprenticeship 15 years
 
-Post-gauntlet 11 years of XP. Lab seasons: 1 to research "A perfect entrance", 1 to research Pilum of Fire, 1 to find a familiar, 1 to bind a familiar (Winter season), undetermined number of seasons experimenting on spells
+Post-gauntlet 11 years of XP. 
+
+Lab seasons: 
+* 1 to research "A perfect entrance"
+* 1 to research Pilum of Fire
+* 1 to find a familiar, 1 to bind a familiar (Winter season), bound in Rego Auram with triple overtime for a lab total of 58, costing Savaric 1 warping and an aging roll.
+* Undetermined number of seasons experimenting on spells
