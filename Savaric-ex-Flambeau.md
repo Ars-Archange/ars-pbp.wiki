@@ -4,9 +4,9 @@
 
  Personality Traits : Brave +3, Loyal (Diedne cause) +2, Secretive +1
 
- Age : At least 32
+ Age : 32
 
- Born : TBD
+ Born : 1168
 
  Last Updated : Spring 1200
 
@@ -111,4 +111,3 @@ Lab seasons:
 * 1 to research "A perfect entrance"
 * 1 to research Pilum of Fire
 * 1 to find a familiar, 1 to bind a familiar (Winter season), bound in Rego Auram with single overtime for a lab total of 52, costing Savaric 0.25 warping points.
-* Undetermined number of seasons experimenting on spells
