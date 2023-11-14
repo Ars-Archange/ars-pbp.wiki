@@ -119,6 +119,7 @@ ReMe 20 Aura of Rightful Authority
 
 a brown/green monk like cowl, a rope as belt, pants, closed lether shoes 
 Staff with an hole for calk on one side and a crutch on the other end where a sling is mounted
+Bag of sling stone, an fresh chalk and an money bag. 
 
 ### Lab:
 
