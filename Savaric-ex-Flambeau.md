@@ -31,8 +31,8 @@
 * Self-Confident (1)
 
 * Dark Secret (0)
-* Visions (1)
-* Overconfident (3)
+* Obsessed - Covenant Defenses (1)
+* Hatred - Tremeres (3)
 * Harmless Magic (1)
 * Ability Block - Martial (1)
 * Pagan (3)
