@@ -21,7 +21,7 @@
 * Hermetic Magus (0)
 * the Gift (0)
 * Diedne Magic (0)
-* Elementalist (3)
+* Elemental Magic (3)
 * Minor Magical Focus - Elementals (1) - officially his House virtue (School of Sebastian)
 * Inventive Genius (1)
 * Enduring Magic (1)
