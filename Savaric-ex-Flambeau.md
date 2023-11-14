@@ -53,9 +53,9 @@
 | Concentration | spells | 5 | - | 1 | - | - |
 | Magic Theory | spells | 75 | - | 5 | - | - |
 | Animal Handling | magic things | 30 | - | 3 | - | - |
-| Ride | airborne | 5 | - | 1 | - | - |
+| Ride | familiar | 5 | - | 1 | - | - |
 | Swim | underwater | 15 | - | 2 | - | - |
-| Diedne Lore | self initiation | 5 | - | 1 | - | - |
+| Diedne Lore | experimental scripts | 5 | - | 1 | - | - |
 | - | - | - | - | - | - | - |
 | - | - | - | - | - | - | - |
 
