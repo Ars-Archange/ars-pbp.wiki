@@ -98,11 +98,9 @@ Supernatural Abilities |   |   |   |  
 Second Sight | Magical Beasts | 4 | 50 | 50
 
 
+### Background
 
-</body>
-
-</html>
-
+Eirrianyr (Rian is the preferred name among non-dragons) is a young true dragon hatched during a particularly strong and violent Mistral winds that rush through southern France toward the Gulf of Lion in the northern Mediterranean. 
 
 
 
