@@ -111,7 +111,7 @@ Vis
 
 # Backstory
 
-Gwydion was born to the familiar of an ancient magus of the 
+Garvan was born to the familiar of an ancient magus of the 
 covenant and a female mundane cat in Montpellier.  He adopted different
 human families in the city, but finding city life rather boring,
 he kept walking out on them, and started roaming the country side
