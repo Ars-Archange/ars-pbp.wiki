@@ -44,7 +44,7 @@ Greater Power (2x) 6pts
 * Jupiter's Resounding Blow (CrAu 10) (1 mp)
 
 Personal Power (3x) 3pts
-Human * Shape (MuAn 20) 1 mp
+* Human Shape (MuAn 20) 1 mp
 * Sight Beyond Sight (InIm 30) 1 mp
 * Hands of the Magical Animal (ReTe 15) 0 mp
 * TBD 10 levels remaining
