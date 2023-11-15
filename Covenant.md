@@ -23,7 +23,7 @@ Cantus Arborum is set in a forest Valley. Within the covenant, a ritual shrouded
 
 But the forest of Arboras was no ordinary woods. It was, in its own enigmatic way, sentient. It bore witness to the covenant's endeavors, and it harbored an active protection for its community. Any interlopers who dared to encroach upon its sanctified domain would face its wrath, for the forest of Arboras was no passive bystander but a vigilant guardian, prepared to defend its secrets at any cost.
 
-The forest is the resting place of many druids and started to grow some form of consciousness aver the time...
+The forest is the resting place of many druids and started to grow some form of consciousness over the time...
 
 * Mystery boon to be discovered
 
