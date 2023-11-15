@@ -33,6 +33,41 @@ Flaws:
 Essential Flaw: Avaricious (+3)
 Black Sheep (+3) (Estranged from dragon kin)
 
+## Magical Qualities
+
+Fatigue Mastery 3pts
+
+Greater Power (2x) 6pts
+* The Incantation of Lightning (CrAu 35) (4 mp)
+* Circling Winds of Protection (Cr(Re)Au 20) (2 mp)
+* Sailor's Foretaste of the Morrow (InAu 20) (2 mp)
+* Jupiter's Resounding Blow (CrAu 10) (1 mp)
+
+Personal Power (3x) 3pts
+Human * Shape (MuAn 20) 1 mp
+* Sight Beyond Sight (InIm 30) 1 mp
+* Hands of the Magical Animal (ReTe 15) 0 mp
+* TBD 10 levels remaining
+
+Gift of Speech 1pt
+
+Minor Virtue: Second Sight: Magical Beasts 1pt
+
+Improved Attack 1pt
+
+Improved Defense 1pt
+
+Improved Powers 1pt (5 mastery points to Mastery of Lightning, Thunderclap)
+
+Note: 4 more points to spend on Magical Qualities
+
+## Magical Inferiorities
+
+
+
+
+
+
 
 
 
