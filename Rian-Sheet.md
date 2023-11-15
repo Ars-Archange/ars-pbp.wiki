@@ -67,37 +67,42 @@ Susceptible to Deprivation
 
 ## Abilities
 
-Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
--- | -- | -- | -- | -- | -- | --
-Total |   |   | 360 | 0 | 0 |  
-General Abilities |   |   |   |   |   |  
-  |   |   |   |   |   |  
-Area Lore (Occitan) | Legends | 2 | 15 | 15 |   |  
-Area Lore (Local Area TBD) | Magical Places | 1 | 5 | 5 |   |  
-Athletics | Flying | 3 | 30 | 30 |   |  
-Awareness | Hearing | 2 | 15 | 15 |   |  
-Brawl | Teeth | 5 | 75 | 75 |   |  
-Concentration | Spells | 1 | 5 | 5 |   |  
-Etiquette | Order | 1 | 5 | 5 |   |  
-Folk Ken | peasants | 2 | 15 | 15 |   |  
-Guile | Fast Talk | 2 | 15 | 15 |   |  
-Hunt | Mice | 3 | 30 | 30 |   |  
-Intrigue | TBD | 2 | 15 | 15 |   |  
-Stealth | Stalking | 2 | 15 | 15 |   |  
-Swim | Diving | 1 | 5 | 5 |   |  
-Survival | Forests | 3 | 30 | 30 |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-Arcane   Abilities |   |   |   |   |   |  
-Finesse | Precision |   | 0 |   |   |  
-  |   |   | 0 |   |   |  
-Magic Lore | TBD |   | 0 |   |   |  
-Magic Theory | TBD |   | 0 |   |   |  
-Penetration | Aurum | 3 | 30 | 30 |   |  
-  |   |   |   |   |   |  
-Supernatural Abilities |   |   |   |   |   |  
-Diedne Lore | Sites | 1 | 5 | 5 |   |  
-Second Sight | Magical Beasts | 4 | 50 | 50 |   |  
+Abilities | Specialty | Score | XP | Pre-Game
+-- | -- | -- | -- | --
+Total |   |   | 410 | 410
+General Abilities |   |   |   |  
+  |   |   |   |  
+Area Lore (Occitan) | Legends | 2 | 15 | 15
+Area Lore (Local Area TBD) | Magical Places | 1 | 5 | 5
+Athletics | Flying | 3 | 30 | 30
+Awareness | Hearing | 2 | 15 | 15
+Brawl | Teeth | 5 | 75 | 75
+Concentration | Spells | 1 | 5 | 5
+Etiquette | Order | 1 | 5 | 5
+Folk Ken | peasants | 2 | 15 | 15
+Guile | Fast Talk | 2 | 15 | 15
+Hunt | Mice | 3 | 30 | 30
+Intrigue | TBD | 2 | 15 | 15
+Stealth | Stalking | 2 | 15 | 15
+Swim | Diving | 1 | 5 | 5
+Survival | Forests | 3 | 30 | 30
+  |   |   |   |  
+  |   |   |   |  
+Arcane   Abilities |   |   |   |  
+Faerie Lore |   | 2 | 15 | 15
+Magic Lore | TBD | 2 | 15 | 15
+Magic Theory | TBD | 1 | 5 | 5
+Penetration | Aurum | 4 | 50 | 50
+  |   |   |   |  
+Supernatural Abilities |   |   |   |  
+Second Sight | Magical Beasts | 4 | 50 | 50
+
+
+
+</body>
+
+</html>
+
 
 
 
