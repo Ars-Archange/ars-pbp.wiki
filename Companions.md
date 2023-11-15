@@ -12,4 +12,4 @@ Notes and more below?
 
 ### Unfinished
 
-* [[Errianyr the Blue Dragon]]
+* [[Eirrianyr the Blue Dragon]]
