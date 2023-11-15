@@ -15,6 +15,8 @@ At its very heart, an imposing structure of weathered stone stood tall and proud
 **Boons**
 * Aura x 2 (minor)
 
+* idyllic surrounding (minor)
+
 * Conscious space (major)
 
 Cantus Arborum is set in a forest Valley. Within the covenant, a ritual shrouded in secrets and reverence is used. The deceased were laid to rest in a most peculiar manner – with a seed of the ancient trees placed gently within their lifeless mouths. Yet, the arboreal offspring that sprouted from these seeds bore no trace of the departed souls or their ethereal essence. Instead, they became sacred sites, silent witnesses to the memories of those who had passed, a place of solace for the living.
