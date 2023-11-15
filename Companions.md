@@ -9,3 +9,7 @@ These are the companions for the Covenant
 Notes and more below?
 
 * [[Garvan|Garvan Sheet]] Tortoiseshell familiar to Bartomeus (loke)
+
+### Unfinished
+
+* [[Errianyr the Blue Dragon]]
