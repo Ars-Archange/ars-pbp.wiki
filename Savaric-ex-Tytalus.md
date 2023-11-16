@@ -1,6 +1,6 @@
-### Savaric ex Flambeau
+### Savaric ex Tytalus
 
- Characteristics : Int +3, Per +1, Com -1, Pre 0, Sta +1, Str -1, Dex 0, Qik +1
+ Characteristics : Int +3, Per 0, Com -1, Pre 0, Sta +1, Str 0, Dex 0, Qik +1
 
  Personality Traits : Brave +3, Loyal (Diedne cause) +2, Secretive +1
 
@@ -22,19 +22,19 @@
 * the Gift (0)
 * Diedne Magic (0)
 * Elemental Magic (3)
-* Minor Magical Focus - Elementals (1) - officially his House virtue (School of Sebastian)
+* Minor Magical Focus - Dragons (1)
 * Inventive Genius (1)
 * Enduring Magic (1)
 * Harnessed Magic (1)
 * Astrologically Cyclic Magic (1) - Winter
 * Fast Caster (1)
-* Self-Confident (1)
+* Self-Confident (1) - officially his House virtue
 
 * Dark Secret (0)
 * Obsessed - Covenant Defenses (1)
 * Hatred - Tremeres (3)
 * Harmless Magic (1)
-* Ability Block - Martial (1)
+* Weak Scholar (1)
 * Pagan (3)
 * Deficient Imaginem (1)
 
@@ -52,12 +52,11 @@
 | Finesse |  | - | - | - | - | - |
 | Concentration | spells | 5 | - | 1 | - | - |
 | Magic Theory | spells | 75 | - | 5 | - | - |
-| Animal Handling | magic things | 30 | - | 3 | - | - |
 | Ride | familiar | 5 | - | 1 | - | - |
 | Swim | underwater | 15 | - | 2 | - | - |
 | Diedne Lore | experimental scripts | 5 | - | 1 | - | - |
-| - | - | - | - | - | - | - |
-| - | - | - | - | - | - | - |
+| Guile | lying to autority | 15 | - | 2 | - | - |
+| Folk Ken | magi | 15 | - | 2 | - | - |
 
 ###  Arts
 
