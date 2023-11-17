@@ -53,10 +53,12 @@
 | Concentration | spells | 5 | - | 1 | - | - |
 | Magic Theory | spells | 75 | - | 5 | - | - |
 | Ride | familiar | 5 | - | 1 | - | - |
-| Swim | underwater | 15 | - | 2 | - | - |
+| Swim | underwater | 5 | - | 1 | - | - |
 | Diedne Lore | experimental scripts | 5 | - | 1 | - | - |
 | Guile | lying to autority | 15 | - | 2 | - | - |
 | Folk Ken | magi | 15 | - | 2 | - | - |
+| Code of Hermes | loopholes | 5 | - | 1 | - | - |
+| Magic Lore | spirits | 5 | - | 1 | - | - |
 
 ###  Arts
 
