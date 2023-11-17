@@ -3,7 +3,7 @@
 <img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/fe446406-b9cb-4b9d-bb0b-3079969c9861" width="500" />
 
 
-Familiar to [[Savaric ex Flambeau]]
+Familiar to [[Savaric ex Tytalus]]
 
 Player: Bartomeus
 
