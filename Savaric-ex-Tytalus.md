@@ -111,4 +111,4 @@ Post-gauntlet 11 years of XP.
 Lab seasons: 
 * 1 to research "A perfect entrance"
 * 1 to research Pilum of Fire
-* 1 to find a familiar, 1 to bind a familiar (Winter season), bound in Rego Auram with single overtime for a lab total of 64, costing Savaric 0.25 warping points.
+* 1 to find a familiar, 1 to bind a familiar (Winter season), bound in Rego Auram with single overtime, early riser routine for a lab total of 65, costing Savaric 0.25 warping points.
