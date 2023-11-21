@@ -1,4 +1,5 @@
 ### Savaric ex Tytalus
+![](https://i.pinimg.com/564x/53/8c/2b/538c2bb174f3074ffbfbc4ffc16667a1.jpg)
 
  Characteristics : Int +3, Per 0, Com -1, Pre 0, Sta +1, Str 0, Dex 0, Qik +1
 
