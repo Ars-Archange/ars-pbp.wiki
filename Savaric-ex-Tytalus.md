@@ -2,7 +2,7 @@
 
  Characteristics : Int +3, Per 0, Com -1, Pre 0, Sta +1, Str 0, Dex 0, Qik +1
 
- Personality Traits : Brave +3, Loyal (Diedne cause) +2, Secretive +1
+ Personality Traits : Brave +3, Loyal (Diedne cause) +2, Secretive +1, Likes to Challenge authority +1
 
  Age : 32
 
@@ -100,6 +100,11 @@
 
 ### Equipment
 
+
+### Background Notes
+* Savaric was picked up as an apprentice by a member of House Tytalus relatively early on, and he grew up at the covenant and has had very little contact with the outside world. He doesn't have a love-hate relationship with his parents as is typical of many members of the House, globally feeling a bond with the local magis as a result of the covenant's Diedne background. He was raised, however, on a strange mix of Diedne pagan upbringing and calliclean ethics. However, he sees the strangehold on power that the elder magi of the covenant have as a result of the charter as a challenge to be overcome. He chooses his time of testing their limits, but fully intends to either force through change for the younger magi, or gain acceptance as an equal.
+* His hatred of the Tremeres grew out of the inevitable tales of the Schism war that has been shared. While he shares the ideal of redeeming House Diedne, Savaric is not hopeful about it, on the contrary. He fully expects that the challenge of getting acceptance from the Order will be complex. Even if they get it, he has no expectations that any arguments will convince the Tremeres to let go of the feud. This perception has developped on a slight obsession with covenant defenses, and increasing the resources to funnel more into defenses and laboratories.
+
 ###  Advancement log
 
 Childhood 5 years
@@ -112,3 +117,4 @@ Lab seasons:
 * 1 to research "A perfect entrance"
 * 1 to research Pilum of Fire
 * 1 to find a familiar, 1 to bind a familiar (Winter season), bound in Rego Auram with single overtime, early riser routine for a lab total of 65, costing Savaric 0.25 warping points.
+
