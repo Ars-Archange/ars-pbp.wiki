@@ -23,7 +23,7 @@
 
 * Last Updated : Spring 1200
 
-* Confidence : 1 (3)
+* Confidence : 1 (2)
 
 ###  Virtues and Flaws
 
