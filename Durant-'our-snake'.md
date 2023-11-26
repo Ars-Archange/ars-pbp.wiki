@@ -12,7 +12,7 @@
 
  Last Updated : Spring 1200
 
- Confidence : 2 (5)
+ Confidence : 2 (4)
 
  Reputation: Depending on the name used: Usurer (4), Gossip (2), Merchant (2)
 
