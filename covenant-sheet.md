@@ -6,5 +6,5 @@ The ones you need to use are :
 * Vis usage : To track vis expenditure
 * Laboratories : To track your lab upgrades
 
-OTher tab will mostly be updated by the GM.
+Other tabs will mostly be updated by the GM.
 
