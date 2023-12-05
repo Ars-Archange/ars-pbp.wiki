@@ -313,3 +313,6 @@ Sacrificed all memory of his parents
 
 Age 45
 30 Penetration (Rego) 3
+
+Age 46 season 1
+In Summa QL 12 lvl 18 
