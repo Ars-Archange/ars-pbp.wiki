@@ -2,7 +2,7 @@ The [Covenant Sheet](https://docs.google.com/spreadsheets/d/1me0yQ_QdJCIPzj4kJ-U
 
 
 The ones you need to use are :
-* Activity log : History of lab activities and covenant decisions
+* Activity log : History of lab activities and covenant decisions. You can plan your activities here (and make sure you don't use the same resources at the same time).
 * Vis usage : To track vis expenditure
 * Laboratories : To track your lab upgrades
 
