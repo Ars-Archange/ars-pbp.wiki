@@ -76,7 +76,7 @@
 
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
-| Intelego | 27|  | 5 | - | - |
+| Intelego | 27|  |21 | - | - |
 | Rego | 140 (210) |  | 20 | - | - |
 | Animal | 6 |  | 3 | - | - |
 | Herbam | 15 |  | 5 | - | - |
