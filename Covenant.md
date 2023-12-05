@@ -4,6 +4,8 @@ In the heart of the Arboras Valley, a remote village lay nestled, a good twelve 
 
 [[Covenant's Charter|covenant-charter]]
 
+[[Covenant's Sheet|covenant-sheet]]
+
 This secluded hamlet is cocooned within the enchanting embrace of an ancient oak forest, its sprawling branches serving as sentinels, safeguarding its inhabitants from any unwelcome trespassers.
 
 The village itself consist of quaint wooden cottages, their architectural simplicity harmonizing beautifully with the surrounding wilderness.
