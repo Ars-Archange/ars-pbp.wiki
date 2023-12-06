@@ -9,6 +9,8 @@
 
 * Warping: 3 (32)
 
+* Confidence : 1 (3)
+
 * Personality Traits : Petty -2, Controlling +2, Stubborn +2
 
 * Sigil : Robustness
@@ -22,8 +24,6 @@
 * Gauntleted : 1185
 
 * Last Updated : Spring 1200
-
-* Confidence : 1 (2)
 
 ###  Virtues and Flaws
 
