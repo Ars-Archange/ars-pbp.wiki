@@ -47,7 +47,7 @@
 | Area Lore - Arelat | urban areas | 1 | - | 10 | - | - |
 | Athletics | climbing | 3 | - | 30 | - | - |
 | Awareness | urban | 3 | - | 30 | - | - |
-| Bargain | favors | 2 | - | 15 | - | - |
+| Bargain | favors | 2 | - | 21 | - | - |
 | Brawl | knife | 4 | - | 50 | - | - |
 | Carouse | game of chances | 2 | - | 15 | - | - |
 | Charm | commoners | 1 | - | 5 | - | - |
@@ -55,7 +55,9 @@
 | Etiquette | nobles | 2 | - | 15 | - | - |
 | Folk Ken | commoners | 3 | - | 30 | - | - |
 | Guile | lying to authority | 5 | - | 75 | - | - |
-| Intrigue | rumormongering | 4 | - | 50 | - | - |
+| Infernal Lore | demons | 0 | - | 1 | - | - |
+| Intrigue | rumormongering | 4 | - | 52 | - | - |
+| Judaic Lore | folklore | 1 | - | 5 | - | - |
 | Leadership | intimidation | 1 | - | 5 | - | - |
 | Legerdemain | filching | 4 | - | 50 | - | - |
 | Magic Lore | creatures | 1 | - | 5 | - | - |
