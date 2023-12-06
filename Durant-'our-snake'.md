@@ -44,7 +44,7 @@
 | Latin | - | - | - | - | - | - |
 | Animal Handling | dogs | 5 | - | 1 | - | - |
 | Area Lore - Narbonnais | nobility | 3 | - | 30 | - | - |
-| Area Lore - Arelat | urban areas | 1 | - | 10 | - | - |
+| Area Lore - Arelat | urban areas | 2 | - | 17 | - | - |
 | Athletics | climbing | 3 | - | 30 | - | - |
 | Awareness | urban | 3 | - | 30 | - | - |
 | Bargain | favors | 2 | - | 21 | - | - |
