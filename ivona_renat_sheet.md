@@ -7,7 +7,7 @@
  Age : 28  
  Born : 1172
 
- Confidence : 1 (3)  
+ Confidence : 1 (4)  
  Reputation: Troubadour! 3 (Provencal)
 
 
