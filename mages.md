@@ -1,7 +1,6 @@
 Inner members of the covenant:
 
 + [[Lacerta of Bjornaer|NPC-lacerta]], Princeps of the covenant
-+ [[Deirdre of Merenita|NPC-deirdre]], Procurator of the covenant
 + [[Falca Ex Miscellanea|NPC-falca]], Rector
 + [[Irenicus of Tytalus|NPC-irenicus]], Rector
 
@@ -19,5 +18,6 @@ Unfinished and retired
 + [[Iaculatrix ex Criamon|Iaculatrix sheet]], a half-mad Criamon, twisted by the magic of two houses
 + [[Lucas ex Jerbiton]], a visionary Troubadour with Performance Magic
 + [[Sylvain of Merinita|Sylvain]] (Forest Lore)
++ [[Deirdre of Merenita|NPC-deirdre]], Procurator of the covenant
 
 [[Template|template]] for mages. Usable for Companions and Grogs too...
