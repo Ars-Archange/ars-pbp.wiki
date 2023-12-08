@@ -24,31 +24,34 @@ Vis: 4 Aurum in Wings
 Season: Summer
 
 Virtues:
-Magical Animal (+0)
-Magical Monster (+1)
-Arcane Lore (+1)
-Improved Characteristics (+3)
+
+* Magical Animal (+0)
+* Magical Monster (+1)
+* Arcane Lore (+1)
+* Improved Characteristics (+3)
 
 (Note: need to balance)
 
 Flaws:
-Essential Flaw: Avaricious (+3)
-Magical Friend (+1)
-Black Sheep (+3) (Estranged from dragon kin)
-Magical Monster (+3)
+
+* Essential Flaw: Avaricious (+3)
+* Magical Friend (+1)
+* Black Sheep (+3) (Estranged from dragon kin)
+* Magical Monster (+3)
 
 ## Basic Qualities
-Accomplished Flyer
-Extra Natural Weapons
-Hardy
-Imposing Appearance (x2)
-Keen Sense of Smell
-Large Claws
-Large Teeth
-Pursuit Predator
-Thick Scales
-Tough Hide
-Vocal
+
+* Accomplished Flyer
+* Extra Natural Weapons
+* Hardy
+* Imposing Appearance (x2)
+* Keen Sense of Smell
+* Large Claws
+* Large Teeth
+* Pursuit Predator
+* Thick Scales
+* Tough Hide
+* Vocal
 
 
 ## Magical Qualities
