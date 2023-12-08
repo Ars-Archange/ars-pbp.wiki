@@ -77,64 +77,61 @@ Susceptible to Deprivation
 
 _The Incantation of Lightning (0 MP)_: CrAu 35, -2 MP (from leftover Greater Power Levels), -2 MP (from Improved Power), Multicasting 1, Pen +2 
 
+_Scent of the Active Magics (1 MP)_: InVi 30, -2 MP (from Improved Power), Penetration +3
 
-_Scent of the Active Magics_
+_True Sight of Air (0 MP)_ : InAu 15, -2 MP (from leftover Greater Power Levels)
 
-* InVi 30 1 MP
-
-* -2 MP (from Improved Power)
-
-* Penetration +3
-
-_True Sight of Air _
-
-InAu 15 0 MP
-
-* -2 MP (from leftover Greater Power Levels)
 
 **Personal Powers**
 
-Human Shape (0 MP): MuAn 20, -1 MP
+_Human Shape (0 MP)_: MuAn 20, -1 MP
 
-Hands of the Magical Animal (0 MP): ReTe 15, -2 MP
+_Hands of the Magical Animal (0 MP)_: ReTe 15, -2 MP
 
 
 ## Abilities
 
-Abilities | Specialty | Score | XP | Pre-Game
--- | -- | -- | -- | --
-Total |   |   | 410 | 410
-General Abilities |   |   |   |  
-  |   |   |   |  
-Area Lore (Occitan) | Legends | 2 | 15 | 15
-Area Lore (Local Area TBD) | Magical Places | 1 | 5 | 5
-Athletics | Flying | 3 | 30 | 30
-Awareness | Hearing | 2 | 15 | 15
-Brawl | Teeth | 5 | 75 | 75
-Concentration | Spells | 1 | 5 | 5
-Etiquette | Order | 1 | 5 | 5
-Folk Ken | peasants | 2 | 15 | 15
-Guile | Fast Talk | 2 | 15 | 15
-Hunt | Mice | 3 | 30 | 30
-Intrigue | TBD | 2 | 15 | 15
-Stealth | Stalking | 2 | 15 | 15
-Swim | Diving | 1 | 5 | 5
-Survival | Forests | 3 | 30 | 30
-  |   |   |   |  
-  |   |   |   |  
-Arcane   Abilities |   |   |   |  
-Faerie Lore |   | 2 | 15 | 15
-Magic Lore | TBD | 2 | 15 | 15
-Magic Theory | TBD | 1 | 5 | 5
-Penetration | Aurum | 4 | 50 | 50
-  |   |   |   |  
-Supernatural Abilities |   |   |   |  
-Second Sight | Magical Beasts | 4 | 50 | 50
+
+Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
+-- | -- | -- | -- | -- | -- | --
+Total |   |   | 610 | 360 | 0 |  
+General Abilities |   |   |   |   |   |  
+  |   |   |   |   |   |  
+Area Lore (Occitan) | Legends | 2 | 15 | 15 |   |  
+Area Lore (Local Area TBD) | Magical Places | 1 | 5 | 5 |   |  
+Athletics | Flying | 6 | 105 | 30 |   | Starts 5 Accomplished Flyer
+Awareness | Smell | 4 | 50 |   |   | Starts 4
+Brawl | Teeth | 6 | 105 | 90 |   | Starts 2
+Concentration | Spells | 1 | 5 | 5 |   |  
+Etiquette | Order | 2 | 15 | 15 |   |  
+Folk Ken | peasants | 2 | 15 | 15 |   |  
+Guile | Fast Talk | 2 | 15 | 15 |   |  
+Hunt | Predators | 4+2 | 50 |   |   | Pursuit Predator + Keen Smell
+Intrigue | TBD | 2 | 15 | 15 |   |  
+Living Language | Occitan | 4 | 50 | 50 |   |  
+Language | Latin | 3 | 30 | 30 |   |  
+Music | Vocal | 3 | 30 |   |   | Start 3
+Stealth | Stalking | 2 | 15 | 15 |   |  
+Swim | Diving | 1 | 5 | 5 |   |  
+Survival | Forests | 3 | 30 |   |   | Starts 3
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+Arcane   Abilities |   |   |   |   |   |  
+Faerie Lore |   | 2 | 15 | 15 |   |  
+Magic Lore | TBD | 2 | 15 | 15 |   |  
+Magic Theory | TBD | 1 | 5 | 5 |   |  
+Penetration | Aurum | 1 | 5 | 5 |   |  
+  |   |   |   |   |   |  
+Supernatural Abilities |   |   |   |   |   |  
+Second Sight | Magical Beasts | 2 | 15 | 15 |   |  
+
 
 
 ### Background
 
-Eirrianyr (Rian is the preferred name among non-dragons) is a young true dragon hatched during a particularly strong and violent Mistral winds that rush through southern France toward the Gulf of Lion in the northern Mediterranean. 
+Rian (Eirrianyr is his fuller dragon name) is a young true dragon hatched during a particularly strong and violent Mistral winds that rush through southern France toward the Gulf of Lion in the northern Mediterranean. 
+
+
 
 
 
