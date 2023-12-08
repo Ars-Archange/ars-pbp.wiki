@@ -12,4 +12,4 @@ Notes and more below?
 
 ### Unfinished
 
-* [[Eirrianyr the Blue Dragon]] True Dragon familiar to Savaric ex Flambeau
+* [[Rian the Blue Dragon]] True Dragon familiar to Savaric ex Flambeau
