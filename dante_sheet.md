@@ -317,6 +317,6 @@ Age 45
 Age 46 season 1
 In Summa QL 12 lvl 18 
 
-Age 47 season 2 In Summa QL 12 lvl 18
+Age 47 season 2 In Summa QL 12 lvl 26
 
-Age 48 season 3 In Summa QL 12 lvl 18
+Age 48 season 3 In Summa QL 12 lvl 34
