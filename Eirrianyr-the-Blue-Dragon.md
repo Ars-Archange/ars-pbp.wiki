@@ -1,4 +1,4 @@
-# Eirrianyr (Rian) the Blue Dragon
+# Rian (Eirrianyr) the Blue Dragon
 
 <img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/fe446406-b9cb-4b9d-bb0b-3079969c9861" width="500" />
 
@@ -6,14 +6,14 @@
 Familiar to [[Savaric ex Tytalus]]
 
 Player: Bartomeus
+Updated (12/8/23)
 
 
+**Magic Might**: 22 (Animal)
 
-**Magic Might**: 20 (Animal)
+**Size**: +3 
 
-**Size**: 0 (But Likely size 1, within Savaric's Familiar Bonding Lab Total)
-
-**Characteristics**: Int +2, Per +2, Str +2, Sta +2, Pre +1, Com +1, Dex +1, Qik +1
+**Characteristics**: Int +2, Per +3, Str +2, Sta +2, Pre +3, Com +2, Dex +1, Qik +1
 
 Confidence: 1 (3)
 
@@ -24,45 +24,79 @@ Vis: 4 Aurum in Wings
 Season: Summer
 
 Virtues:
-Magical Animal (+1)
+Magical Animal (+0)
 Magical Monster (+1)
 Arcane Lore (+1)
-Improved Characteristics (x3)
+Improved Characteristics (+3)
+
+(Note: need to balance)
 
 Flaws:
 Essential Flaw: Avaricious (+3)
+Magical Friend (+1)
 Black Sheep (+3) (Estranged from dragon kin)
+Magical Monster (+3)
+
+## Basic Qualities
+Accomplished Flyer
+Extra Natural Weapons
+Hardy
+Imposing Appearance (x2)
+Keen Sense of Smell
+Large Claws
+Large Teeth
+Pursuit Predator
+Thick Scales
+Tough Hide
+Vocal
+
 
 ## Magical Qualities
 
-Fatigue Mastery 3pts
+Fatigue   Mastery | 3 |  
+-- | -- | --
+Focus Power | 3 | Master of Winds (CrAu)
+Greater Power | 3 | 50 spell levels
+Greater Power | 3 | 50 spell levels
+Gift of Speech | 1 |  
+Personal Power | 1 | Human Shape (20, -1 MP, MuAn 20))
+Personal Power | 1 | Hands… (15, -2 MP, ReTe 15)
+Improved Powers | 1 | Scent of (-3 MP, +2 Pen)
+Improved Powers | 1 | Lightning (-2 MP, 1 MultiCast, 2 Pen)
+Improved Attack | 1 |  
+Improved Defense | 1 |  
 
-Greater Power (2x) 6pts
-* The Incantation of Lightning (CrAu 35) (4 mp)
-* Circling Winds of Protection (Cr(Re)Au 20) (2 mp)
-* Sailor's Foretaste of the Morrow (InAu 20) (2 mp)
-* Jupiter's Resounding Blow (CrAu 10) (1 mp)
-
-Personal Power (3x) 3pts
-* Human Shape (MuAn 20) 1 mp
-* Sight Beyond Sight (InIm 30) 1 mp
-* Hands of the Magical Animal (ReTe 15) 0 mp
-* TBD 10 levels remaining
-
-Gift of Speech 1pt
-
-Minor Virtue: Second Sight: Magical Beasts 1pt
-
-Improved Attack 1pt
-
-Improved Defense 1pt
-
-Improved Powers 1pt (5 mastery points to Mastery of Lightning, Thunderclap)
-
-Note: 4 more points to spend on Magical Qualities  (Likely to Improve combat abilities like Improved Fatigue, Soak, damage)
+Note: 3 more points to spend on Magical Qualities (Likely to Improve combat abilities like Improved Fatigue, Soak, damage)
 
 ## Magical Inferiorities
 Susceptible to Deprivation
+
+## Powers
+
+**Greater Powers**
+
+_The Incantation of Lightning (0 MP)_: CrAu 35, -2 MP (from leftover Greater Power Levels), -2 MP (from Improved Power), Multicasting 1, Pen +2 
+
+
+_Scent of the Active Magics_
+
+* InVi 30 1 MP
+
+* -2 MP (from Improved Power)
+
+* Penetration +3
+
+_True Sight of Air _
+
+InAu 15 0 MP
+
+* -2 MP (from leftover Greater Power Levels)
+
+**Personal Powers**
+
+Human Shape (0 MP): MuAn 20, -1 MP
+
+Hands of the Magical Animal (0 MP): ReTe 15, -2 MP
 
 
 ## Abilities
