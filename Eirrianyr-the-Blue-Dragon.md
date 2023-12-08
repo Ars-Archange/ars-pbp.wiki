@@ -91,40 +91,36 @@ _Hands of the Magical Animal (0 MP)_: ReTe 15, -2 MP
 
 ## Abilities
 
-
 Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 -- | -- | -- | -- | -- | -- | --
 Total |   |   | 610 | 360 | 0 |  
 General Abilities |   |   |   |   |   |  
   |   |   |   |   |   |  
 Area Lore (Occitan) | Legends | 2 | 15 | 15 |   |  
-Area Lore (Local Area TBD) | Magical Places | 1 | 5 | 5 |   |  
+Area Lore (Local Area TBD) | Magical Places | 2 | 15 | 15 |   |  
 Athletics | Flying | 6 | 105 | 30 |   | Starts 5 Accomplished Flyer
-Awareness | Smell | 4 | 50 |   |   | Starts 4
+Awareness | Smell | 5 | 75 | 25 |   | Starts 4
 Brawl | Teeth | 6 | 105 | 90 |   | Starts 2
-Concentration | Spells | 1 | 5 | 5 |   |  
+Concentration | Spells | 2 | 15 | 15 |   |  
 Etiquette | Order | 2 | 15 | 15 |   |  
 Folk Ken | peasants | 2 | 15 | 15 |   |  
 Guile | Fast Talk | 2 | 15 | 15 |   |  
 Hunt | Predators | 4+2 | 50 |   |   | Pursuit Predator + Keen Smell
-Intrigue | TBD | 2 | 15 | 15 |   |  
-Living Language | Occitan | 4 | 50 | 50 |   |  
-Language | Latin | 3 | 30 | 30 |   |  
+Intrigue | Dragonkind | 2 | 15 | 15 |   |  
 Music | Vocal | 3 | 30 |   |   | Start 3
 Stealth | Stalking | 2 | 15 | 15 |   |  
-Swim | Diving | 1 | 5 | 5 |   |  
+Swim | Diving | 3 | 30 | 30 |   |  
 Survival | Forests | 3 | 30 |   |   | Starts 3
   |   |   |   |   |   |  
   |   |   |   |   |   |  
 Arcane   Abilities |   |   |   |   |   |  
 Faerie Lore |   | 2 | 15 | 15 |   |  
 Magic Lore | TBD | 2 | 15 | 15 |   |  
-Magic Theory | TBD | 1 | 5 | 5 |   |  
+Magic Theory | TBD | 2 | 15 | 15 |   |  
 Penetration | Aurum | 1 | 5 | 5 |   |  
   |   |   |   |   |   |  
 Supernatural Abilities |   |   |   |   |   |  
 Second Sight | Magical Beasts | 2 | 15 | 15 |   |  
-
 
 
 ### Background
