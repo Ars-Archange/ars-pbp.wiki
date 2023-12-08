@@ -26,7 +26,6 @@ Season: Summer
 Virtues:
 
 * Magical Animal (+0)
-* Magical Monster (+1)
 * Arcane Lore (+1)
 * Improved Characteristics (+3)
 
@@ -37,7 +36,6 @@ Flaws:
 * Essential Flaw: Avaricious (+3)
 * Magical Friend (+1)
 * Black Sheep (+3) (Estranged from dragon kin)
-* Magical Monster (+3)
 
 ## Basic Qualities
 
