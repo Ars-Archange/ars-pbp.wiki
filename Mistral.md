@@ -54,8 +54,7 @@ Updated (12/9/23)
 
 ## Magical Qualities
 
-Fatigue   Mastery | 3 |  
--- | -- | --
+Fatigue Mastery | 3 | 
 Focus Power | 3 | Master of Winds (CrAu)
 Greater Power | 3 | 50 spell levels
 Greater Power | 3 | 50 spell levels
