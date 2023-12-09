@@ -41,7 +41,7 @@
 |---|---|---|---|---|---|---|
 | Occitan | Provençal | native |  | 5 | - | - |
 | Hebrew | slang | 50 | - | 4 | - | - |
-| Latin | - | - | - | - | - | - |
+| Latin | classical usage | 17 | - | 2 | - | - |
 | Animal Handling | dogs | 5 | - | 1 | - | - |
 | Area Lore - Narbonnais | nobility | 3 | - | 30 | - | - |
 | Area Lore - Arelat | urban areas | 2 | - | 17 | - | - |
