@@ -1,6 +1,6 @@
 # Mistral d'Azur (The Blue Dragon)
 
-<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/a04e609d-6318-4176-a529-5a1171791589" width="500" />
+<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/acd947a7-927e-427f-bd63-46f86f60c98b" width="500" />
 
 
 Familiar to [[Savaric ex Tytalus]]
@@ -136,3 +136,4 @@ Rian (Eirrianyr is his fuller dragon name) is a young true dragon hatched during
 
 <img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/84d264c2-5ce7-4203-a61c-abe39bb888e2" width="500" />
 
+<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/a04e609d-6318-4176-a529-5a1171791589" width="500" />
