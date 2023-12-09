@@ -62,7 +62,7 @@ In the provençal tribunal, favors for vote, resources of access to a good summa
 [[Spell Library|covenant-spell-library]]
 
 
-<img src="github.com/Ars-Archange/ars-pbp/assets/148808780/32bc756f-6e87-4e9f-a463-245f9a997a9b" width="500" />
+<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/f2d78289-c636-45e6-a582-1bad751db964" width="500" />
 
 
 
