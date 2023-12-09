@@ -12,4 +12,4 @@ Notes and more below?
 
 ### Unfinished
 
-* [[Rian the Blue Dragon]] True Dragon familiar to Savaric ex Flambeau
+* [[Mistral]] True Dragon familiar to Savaric ex Flambeau
