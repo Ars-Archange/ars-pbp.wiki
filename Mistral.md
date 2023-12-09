@@ -5,24 +5,20 @@
 Familiar to [[Savaric ex Tytalus]]
 
 Player: Bartomeus
-Updated (12/8/23)
 
+Updated (12/9/23)
 
 **Magic Might**: 22 (Animal)
 
-**Size**: +3 
-
 **Characteristics**: Int +2, Per +3, Str +2, Sta +2, Pre +3, Com +2, Dex +1, Qik +1
 
-Confidence: 1 (3)
+**Size**: +3 
 
-Personality Traits: Avaricious +6, Curious +3, Mistrusting +2
+**Season**: Summer
 
-Vis: 4 Aurum in Wings
+**Confidence**: 1 (3)
 
-Season: Summer
-
-Virtues:
+**Virtues**:
 
 * Magical Animal (+0)
 * Arcane Lore (+1)
@@ -33,7 +29,7 @@ Virtues:
 
 (Note: need to balance)
 
-Flaws:
+**Flaws**:
 
 * Essential Flaw: Avaricious (+3)
 * Magical Friend (+1)
@@ -70,29 +66,29 @@ Improved Powers | 1 | Scent of (-3 MP, +2 Pen)
 Improved Powers | 1 | Lightning (-2 MP, 1 MultiCast, 2 Pen)
 Improved Attack | 1 |  
 Improved Defense | 1 |  
-
-Note: 3 more points to spend on Magical Qualities (Likely to Improve combat abilities like Improved Fatigue, Soak, damage)
+Improved Damage (Claws) | 1 |  
+Improved Soak | 1 |  
+Improved Soak | 1 |  
 
 ## Magical Inferiorities
 Susceptible to Deprivation
 
-## Powers
+**Personality Traits**: Avaricious +6, Curious +3, Mistrusting +2
 
-**Greater Powers**
-
-_The Incantation of Lightning (0 MP)_: CrAu 35, -2 MP (from leftover Greater Power Levels), -2 MP (from Improved Power), Multicasting 1, Pen +2 
-
-_Scent of the Active Magics (1 MP)_: InVi 30, -2 MP (from Improved Power), Penetration +3
-
-_True Sight of Air (0 MP)_ : InAu 15, -2 MP (from leftover Greater Power Levels)
+**Reputations**: TBD
 
 
-**Personal Powers**
+## Combat
 
-_Human Shape (0 MP)_: MuAn 20, -1 MP
+**Large Teeth**: Init +1, Attack +11, Defense + 8, Damage +5
 
-_Hands of the Magical Animal (0 MP)_: ReTe 15, -2 MP
+**Large Claws**: Init +1, Attack +14, Defense + 12, Damage +9
 
+**Soak**: +12
+
+**Fatigue Levels**: OK, 0/0, -1/-1, -3, -5, Unconscious
+
+**Wound Penalties**: -1 (1-8) -3 (9-16), -5 (17-24), Incapacitated (25-32), Dead (33)
 
 ## Abilities
 
@@ -115,22 +111,43 @@ Intrigue | Dragonkind | 2 | 15 | 15 |   |  
 Music | Vocal | 3 | 30 |   |   | Start 3
 Stealth | Stalking | 2 | 15 | 15 |   |  
 Swim | Diving | 3 | 30 | 30 |   |  
-Survival | Forests | 3 | 30 |   |   | Starts 3
+Survival | Forests | 5 | 75 |   |   | Starts 5
   |   |   |   |   |   |  
   |   |   |   |   |   |  
 Arcane   Abilities |   |   |   |   |   |  
 Faerie Lore |   | 2 | 15 | 15 |   |  
 Magic Lore | TBD | 2 | 15 | 15 |   |  
-Magic Theory | TBD | 2 | 15 | 15 |   |  
+Magic Theory | TBD | 0 | 0 | 0 |   |  
 Penetration | Aurum | 1 | 5 | 5 |   |  
   |   |   |   |   |   |  
 Supernatural Abilities |   |   |   |   |   |  
-Second Sight | Magical Beasts | 2 | 15 | 15 |   |  
+Second Sight | Magical Beasts | 3 | 30 | 30 |   |  
 
+## Powers
+
+**Greater Powers**
+
+_Master of Winds_ 1-5 points, Init TBD, Auram.  Mistral can spontaneously conjure Creo Auram effects of 5th magnitude or less.
+
+_The Incantation of Lightning (0 MP)_: CrAu 35, -2 MP (from leftover Greater Power Levels), -2 MP (from Improved Power), Multicasting 1, Pen +2 
+
+_Scent of the Active Magics (1 MP)_: InVi 30, -2 MP (from Improved Power), Penetration +3
+
+_True Sight of Air (0 MP)_ : InAu 15, -2 MP (from leftover Greater Power Levels)
+
+
+**Personal Powers**
+
+_Human Shape (0 MP)_: MuAn 20, -1 MP
+
+_Hands of the Magical Animal (0 MP)_: ReTe 15, -2 MP
+
+
+**Vis**: 4 Aurum in Wings
 
 ### Background
 
-Rian (Eirrianyr is his fuller dragon name) is a young true dragon hatched during a particularly strong and violent Mistral winds that rush through southern France toward the Gulf of Lion in the northern Mediterranean. 
+Mistral d'Azur is a young true dragon hatched during a particularly strong and violent Mistral windstorm that rushed through southern France toward the Gulf of Lion in the northern Mediterranean. 
 
 
 
