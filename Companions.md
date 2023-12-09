@@ -12,4 +12,4 @@ Notes and more below?
 
 ### Unfinished
 
-* [[Mistral]] d'Azur True Blue Dragon familiar to Savaric ex Flambeau
+* [[Mistral | Mistral d'Azur]] True Blue Dragon familiar to Savaric ex Flambeau
