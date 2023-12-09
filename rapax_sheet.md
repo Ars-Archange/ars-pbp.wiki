@@ -4,7 +4,7 @@
 
  Personality Traits : Compassionate +3, Animalistic +1, Reckless +2
 
- Age : 31  
+ Age : 32  [Spring 1201]
  Born : 1169
 
  Confidence : 1 (3)  
@@ -49,7 +49,7 @@
 | Language: Occitan | Provençal |  5 | 75 | Native |
 | Language: Latin | Hermetic | 4 | 50 | - |
 | Magic Lore | Beasts of Virtue | 1 | 5 | -|
-| Magic Theory | inventing spells | 4 | 50 | - |
+| Magic Theory | inventing spells | 4 | 63 | - |
 | Parma Magica | Mentem | 3 | 30 | - |
 | Shapeshifter | while wounded | 3 | 30 | - |
 | Stealth | natural areas | 2 | 15 | - |
@@ -62,14 +62,14 @@
 |---|---|---|---|
 | Creo | 6 | 21 | - |
 | Intellego | 0 | 0 | - |
-| Muto | 10 | 55 | - |
+| Muto | 12 | 89 | - |
 | Perdo | 3 | 7 | - |
 | Rego | 5 | 15 | - |
 | Animal | 14 | 105 | - |
 | Aquam | 0 | 0 | - |
 | Auram | 0 | 0 | - |
-| Corpus | 14 | 105 | - |
-| Herbam | 5 | 15 | - |
+| Corpus | 15 | 126 | - |
+| Herbam | 7 | 29 | - |
 | Ignem | 0 | 0 | - |
 | Imaginem | 0 | 0 | - |
 | Mentem | 0 | 0 | - |
