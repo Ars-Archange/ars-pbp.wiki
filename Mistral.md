@@ -27,6 +27,9 @@ Virtues:
 * Magical Animal (+0)
 * Arcane Lore (+1)
 * Improved Characteristics (+3)
+* Second Sight (+1)
+* Tough (+1)
+* Lightning Reflexes (+1)
 
 (Note: need to balance)
 
@@ -34,7 +37,9 @@ Flaws:
 
 * Essential Flaw: Avaricious (+3)
 * Magical Friend (+1)
-* Black Sheep (+3) (Estranged from dragon kin)
+* Self Confident (+1)
+* Magical Air (+0)
+* Magical Monster (+3)
 
 ## Basic Qualities
 
