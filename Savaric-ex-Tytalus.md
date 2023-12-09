@@ -121,6 +121,7 @@ Lab seasons:
 
 ### Familiar
 [[Mistral]]
+
 Golden Cord +3, Silver Cord +2, Bronze Cord +2
 
 Familiar Enchantments: None for the time being
