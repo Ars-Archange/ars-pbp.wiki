@@ -1,4 +1,4 @@
-# Rian (Eirrianyr) the Blue Dragon
+# Mistral d'Azur (The Blue Dragon)
 
 <img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/fe446406-b9cb-4b9d-bb0b-3079969c9861" width="500" />
 
