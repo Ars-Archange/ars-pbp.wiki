@@ -1,3 +1,7 @@
+
+![image](https://github.com/Ars-Archange/ars-pbp/assets/148808780/9e4ba55f-4a35-47ef-aac2-52846c542263)
+
+
 In the heart of the Arboras Valley, a remote village lay nestled, a good twelve hours' journey on foot from Montpellier.
 
 [[Covenant's Map|covenant-map]] & [[around|around-arboras]]
