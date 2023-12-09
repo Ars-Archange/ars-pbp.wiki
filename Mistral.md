@@ -54,20 +54,21 @@ Updated (12/9/23)
 
 ## Magical Qualities
 
-Fatigue Mastery | 3 | 
-Focus Power | 3 | Master of Winds (CrAu)
-Greater Power | 3 | 50 spell levels
-Greater Power | 3 | 50 spell levels
-Gift of Speech | 1 |  
-Personal Power | 1 | Human Shape (20, -1 MP, MuAn 20))
-Personal Power | 1 | Hands… (15, -2 MP, ReTe 15)
-Improved Powers | 1 | Scent of (-3 MP, +2 Pen)
-Improved Powers | 1 | Lightning (-2 MP, 1 MultiCast, 2 Pen)
-Improved Attack | 1 |  
-Improved Defense | 1 |  
-Improved Damage (Claws) | 1 |  
-Improved Soak | 1 |  
-Improved Soak | 1 |  
+Fatigue   Mastery | 3
+-- | --
+Focus Power | 3
+Greater Power | 3
+Greater Power | 3
+Gift of Speech | 1
+Personal Power | 1
+Personal Power | 1
+Improved Powers | 1
+Improved Powers | 1
+Improved Attack | 1
+Improved Defense | 1
+Improved Damage | 1
+Improved Soak | 1
+Improved Soak | 1
 
 ## Magical Inferiorities
 Susceptible to Deprivation
