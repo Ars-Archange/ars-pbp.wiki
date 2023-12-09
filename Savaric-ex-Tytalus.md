@@ -119,3 +119,7 @@ Lab seasons:
 * 1 to research Pilum of Fire
 * 1 to find a familiar, 1 to bind a familiar (Winter season), bound in Rego Auram with single overtime, early riser routine for a lab total of 62, costing Savaric 0.25 warping points.
 
+### Familiar
+[[Mistral]]
+Golden Cord +3, Silver Cord +2, Bronze Cord +2
+Familiar Enchantments: None for the time being
