@@ -73,7 +73,7 @@
 | Animal | - | - | - | - | - |
 | Aquam | 120 | - | 15 | - | 48 + 72 from Elemental Magic |
 | Auram | 120 | - | 15 | - | 48 + 72 from Elemental Magic |
-| Corpus | - | - | - | - | - |
+| Corpus | - | 16 | 2 | 16 | - |
 | Herbam | - | - | - | - | - |
 | Ignem | 120 | - | 15 | - | 48 + 72 from Elemental Magic |
 | Imaginem | - | - | - | - | - |
