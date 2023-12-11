@@ -9,7 +9,14 @@
  Confidence: 1(3)  
  Warping: 2 (28)  
   
-### Virtues  
+<details>
+<summary>
+
+### Virtues and Flaws
+
+</summary>
+
+#### Virtues  
  Hermetic Maga (Free)  
  The Gift (Free)  
  Diedne Magic (House, Free)  
@@ -24,14 +31,17 @@
  Font of Knowledge? (Minor, Supernatural Ant 109)  
  Secondary Insight (Minor, Hermetic)  
   
-### Flaws  
+#### Flaws  
  Obsession (Codes & Hidden Texts) (Minor, Personality)  
  Rebellious (Major, Personality TC&TC 114)  
  Fragile Constitution (Minor, General)  
  Infernal Stigmata (Minor, Supernatural Grogs 83)  
  Twilight Prone (Major, Hermetic)  
  Legacy (Minor, Story HoH:TL 109)  
-<details><summary>
+</details>
+
+<details>
+<summary>
 
 ### Abilities
 
