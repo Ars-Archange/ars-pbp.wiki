@@ -32,7 +32,7 @@
  Twilight Prone (Major, Hermetic)
  Legacy (Minor, Story HoH:TL 109)
 <details>
-<summary>
+<summary>  
 ### Abilities  
 </summary>
 
