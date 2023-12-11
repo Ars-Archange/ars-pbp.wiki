@@ -97,4 +97,4 @@
 | Deep Dream of Annihilation | ReMe | 20 | +16 |  |  |   
 | Wizard's Leap | ReCo | 15 | +13 | 5 | F | 
 
-[Full Spell List|Iaculatrix Spells]
+[[Full Spell List|Iaculatrix Spells]]
