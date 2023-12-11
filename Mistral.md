@@ -40,7 +40,7 @@ Updated (12/9/23)
 * Mute (+0)
 * Servant of the Sky (+3) 
 
-**Servant of the Sky**: When the Mistral winds blow from southern France into the Gulf of Lyon, Mistral d'Azur must spend significant time (2 of the 3 months in the season) in the skying monitoring and shepherding the winds of Spring. Mistral cannot assist in any lab or study work during this season. If Mistral is unable to fulfill her duties to the sky during Spring, she invokes the Prohibition: Slow Power (Supernatural Flaw) on her Mistress of the Winds Focus Power until she has spent a season shepherding the winds in the region.
+**Servant of the Sky**: When the Mistral winds blow from southern France into the Gulf of Lyon, Mistral d'Azur must spend significant time (2 of the 3 months in the season) in the sky monitoring and shepherding the winds of Spring. Mistral cannot assist in any lab or study work during this season. If Mistral is unable to fulfill her duties to the sky during Spring, she invokes the Prohibition: Slow Power (Supernatural Flaw) on her Mistress of the Winds Focus Power until she has spent a season shepherding the winds in the region.
 
 ## Basic Qualities
 
