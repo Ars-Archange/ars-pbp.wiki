@@ -8,12 +8,12 @@
  Age : 34 (Born 1166 / As of 1200 Spring)  
  Confidence: 1(3)  
  Warping: 2 (28)  
-  
 <details>
 <summary>
 
 ### Virtues and Flaws
 </summary>
+
 #### Virtues  
  Hermetic Maga (Free)  
  The Gift (Free)  
