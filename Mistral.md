@@ -33,9 +33,10 @@ Updated (12/9/23)
 
 * Essential Flaw: Avaricious (+3)
 * Magical Friend (+1)
-* Self Confident (+1)
-* Magical Air (+0)
-* Magical Monster (+3)
+* No Hands (+0)
+* Overconfident (+1)
+* Magical Air (+1)
+* **NEED One Minor Flaw**
 
 ## Basic Qualities
 
