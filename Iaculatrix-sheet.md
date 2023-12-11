@@ -96,3 +96,5 @@
 | Sustain a Spell of Mentem | ReVi | 20 | +20 |  |  |   
 | Deep Dream of Annihilation | ReMe | 20 | +16 |  |  |   
 | Wizard's Leap | ReCo | 15 | +13 | 5 | F | 
+
+[Full Spell List|Iaculatrix Spells]
