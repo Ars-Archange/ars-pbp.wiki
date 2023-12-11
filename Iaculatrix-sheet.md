@@ -21,8 +21,12 @@
  Affinity (Magic Theory) (Minor, General)  
  Inventive Genius (Minor, Hermetic)  
  Study Bonus (Minor, Hermetic)  
- Font of Knowledge? (Minor, Supernatural Ant 109)  
+ Book Learner (Minor, General)  
  Secondary Insight (Minor, Hermetic)  
+ Font of Knowledge (Minor, Supernatural Ant 109)  
+ Path of Seeming 1 (Special, Mystery)  
+ Clear Thinker (Special, Mystery)  
+ Common Sense (Special, Mystery)  
   
 ### Flaws  
  Obsession (Codes & Hidden Texts) (Minor, Personality)  
@@ -31,32 +35,33 @@
  Infernal Stigmata (Minor, Supernatural Grogs 83)  
  Twilight Prone (Major, Hermetic)  
  Legacy (Minor, Story HoH:TL 109)  
+ Vow (Special, Mystery)  
   
 ### Abilities  
 | Ability | Specialty | Level | XP |  
 | --- | --- | --- | --- |  
-| Artes Liberales | Inventing Spells | 2 | 20 |  
+| Artes Liberales | Inventing Spells | 2 | 15 |  
 | Awareness | Alertness | 2 | 15 |  
 | Brawl | Dodging | 1 | 5 |  
 | Concentration | Spell Concentration | 1 | 5 |  
 | Criamon Lore | Personalities | 2 | 15 |  
-| England Lore | History | 1 | 5 |  
 | Enigmatic Wisdom | Labyrinth Med. | 10 | 185 |  
-| Faerie Lore | Sidhe | 0 | 0 |  
 | Finesse | Crafting | 1 | 5 |  
-| France Lore | History | 1 | 5 |  
+| Folk Ken | Magi | 2 | 15 |  
+| Font of Knowledge | Lores | 1 | 5 |  
 | Gaelic | Highland | 5 | 75 |  
-| Infernal Lore | Demons | 1 | 5 |  
-| Ireland Lore | History | 1 | 5 |  
+| Infernal Lore | Demons | 0 | 0 |  
+| Ireland Lore | People | 0 | 0 |  
 | Latin | Hermetic Usage | 4 | 50 |  
-| Magic Lore | Creatures | 0 | 0 |  
+| Magic Lore | Creatures | 1 | 5 |  
 | Magic Theory | Vim | 5 | 50 |  
 | Order of Hermes Lore | History | 1 | 5 |  
 | Parma Magica | Mentem | 6 | 105 |  
-| Penetration | Vim | 0 | 0 |  
+| Penetration | Vim | 1 | 5 |  
 | Philosophae | Ceremonial | 1 | 5 |  
-| Provence Lore | History | 1 | 5 |  
-| Scotland Lore | History | 1 | 5 |  
+| Stealth | Sneaking | 1 | 5 |  
+| Guile | Magi | 0 | 1 |  
+| Mastery | Special | 1 | 5 |  
   
 ### Arts  
 | Art | Level | XP |  
@@ -65,7 +70,7 @@
 | Intellego | 0 | 0 |   
 | Muto | 0 | 0 |   
 | Perdo | 0 | 0 |   
-| Rego | 9 | 36 |   
+| Rego | 8 | 28 |   
 | Animal | 0 | 0 |   
 | Aquam | 0 | 0 |   
 | Auram | 0 | 0 |   
@@ -76,3 +81,16 @@
 | Mentem | 4 | 13 |   
 | Terram | 0 | 0 |   
 | Vim | 7 | 28 |   
+  
+### Spells  
+| Name | TeFo | Lvl | Cast | XP | Mastery |  
+| --- | --- | --- | --- | --- | --- |  
+| Solidifying the Demanding Spell | ReVi | 30 | 20 |  |  |   
+| Opening the Intangible Tunnel | ReVi | 25 | 20 |  |  |   
+| A Second Body for My Mind | ReMe | 25 | 16 |  |  |   
+| Summon a Magic Spirit | ReVi | 25 | 20 |  |  |   
+| Control a Magic Spirit | ReVi | 15 | 20 |  |  |   
+| Sustain a Spell of Vim | ReVi | 20 | 20 |  |  |   
+| Sustain a Spell of Mentem | ReVi | 20 | 20 |  |  |   
+| Deep Dream of Annihilation | ReMe | 20 | 16 |  |  |   
+| Wizard's Leap | ReCo | 15 | 13 | 5 | F | 
