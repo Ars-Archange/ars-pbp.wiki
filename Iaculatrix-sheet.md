@@ -33,6 +33,7 @@
  Legacy (Minor, Story HoH:TL 109)
 <details>
 <summary>  
+
 ### Abilities  
 </summary>
 
