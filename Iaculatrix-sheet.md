@@ -8,13 +8,8 @@
  Age : 34 (Born 1166 / As of 1200 Spring)  
  Confidence: 1(3)  
  Warping: 2 (28)  
-<details>
-<summary>
-
-### Virtues and Flaws
-</summary>
-
-#### Virtues  
+  
+### Virtues  
  Hermetic Maga (Free)  
  The Gift (Free)  
  Diedne Magic (House, Free)  
@@ -29,22 +24,15 @@
  Font of Knowledge? (Minor, Supernatural Ant 109)  
  Secondary Insight (Minor, Hermetic)  
   
-#### Flaws  
+### Flaws  
  Obsession (Codes & Hidden Texts) (Minor, Personality)  
  Rebellious (Major, Personality TC&TC 114)  
  Fragile Constitution (Minor, General)  
  Infernal Stigmata (Minor, Supernatural Grogs 83)  
  Twilight Prone (Major, Hermetic)  
  Legacy (Minor, Story HoH:TL 109)  
-</details>
-
-<details>
-<summary>
-
-### Abilities
-
-</summary>
-
+  
+### Abilities  
 | Ability | Specialty | Level | XP |  
 | --- | --- | --- | --- |  
 | Artes Liberales | Inventing Spells | 2 | 20 |  
@@ -69,5 +57,3 @@
 | Philosophae | Ceremonial | 1 | 5 |  
 | Provence Lore | History | 1 | 5 |  
 | Scotland Lore | History | 1 | 5 |  
-
-</details>
