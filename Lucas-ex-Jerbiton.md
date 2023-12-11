@@ -9,7 +9,7 @@
 <h3 id="user-content-virtues-and-flaws"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#virtues-and-flaws">Virtues and Flaws<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><ul>
 <li>Hermetic Magus (0)</li>
 <li>the Gift (0)</li>
-<li>Enchanting Music (0)</li>
+<li>Enchanting Music (x0)</li>
 <li>Gentle Gift (3)</li>
 <li>Diedne Magic (+1)</li>
 <li>Free Expression (+1)</li>
@@ -58,6 +58,12 @@ Finesse | Imagonem | 30 | -- | 3 | -- | --
 Magic Theory | Spells | 50 | -- | 4 | -- | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
 Penetration | Mentem | 5 | -- | 1 | -- | --
+Mastery (The Evil Eye) | Still | 5 | -- | 1 | -- | Still
+Mastery (Maintaining the Demanding Spell) | Still | 5 | -- | 1 | -- | Still
+Mastery (Wizard’s Leap) | Fast | 5 | -- | 1 | -- | Fast
+Mastery (Veil of Invisibility) | Quiet | 5 | -- | 1 | -- | Quiet
+Mastery (Posing the Silent Question)| Quiet | 5 | -- | 1 | -- | Quiet
+Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 
 ###  Arts
 
