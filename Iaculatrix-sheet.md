@@ -33,8 +33,7 @@
  Legacy (Minor, Story HoH:TL 109)
 <details>
 <summary>
-### Abilities
-
+### Abilities  
 </summary>
 
 | Ability | Specialty | Level | XP |
