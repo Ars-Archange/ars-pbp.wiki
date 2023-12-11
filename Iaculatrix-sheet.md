@@ -31,7 +31,6 @@
  Infernal Stigmata (Minor, Supernatural Grogs 83)  
  Twilight Prone (Major, Hermetic)  
  Legacy (Minor, Story HoH:TL 109)  
-  
 <details>
 <summary>
 
