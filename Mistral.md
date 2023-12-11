@@ -10,7 +10,7 @@ Updated (12/9/23)
 
 **Magic Might**: 22 (Animal)
 
-**Characteristics**: Int +2, Per +3, Str +2, Sta +2, Pre +3, Com +2, Dex +1, Qik +1
+**Characteristics**: Int +2, Per +2, Str +6, Sta +2, Pre +3, Com +2, Dex +1, Qik +2
 
 **Size**: +3 
 
@@ -21,9 +21,10 @@ Updated (12/9/23)
 **Virtues**:
 
 * Magical Animal (+0)
-* Arcane Lore (+1)
-* Improved Characteristics (+3)
 * Second Sight (+1)
+* Arcane Lore (+1)
+* Improved Characteristics (3x) (+3)
+* Great Quickness (2x) (+2)
 * Tough (+1)
 * Lightning Reflexes (+1)
 
@@ -31,12 +32,16 @@ Updated (12/9/23)
 
 **Flaws**:
 
+* Overconfident (+1)
 * Essential Flaw: Avaricious (+3)
+* Magical Air (+1)
 * Magical Friend (+1)
 * No Hands (+0)
-* Overconfident (+1)
-* Magical Air (+1)
-* **NEED One Minor Flaw**
+* Mute (+0)
+* Reckless (+1)
+* Anchored to the Sky (+1)
+* Visions (+1)
+
 
 ## Basic Qualities
 
