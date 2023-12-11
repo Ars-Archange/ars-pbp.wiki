@@ -13,7 +13,6 @@
 <summary>
 ### Virtues and Flaws
 </summary>
-
 #### Virtues  
  Hermetic Maga (Free)  
  The Gift (Free)  
