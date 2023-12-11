@@ -1,9 +1,12 @@
 <html><body>
 <!--StartFragment--><h3 id="user-content-john-doe"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#john-doe">Lucas Vagofabulus ex Jerbiton<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><p>Characteristics : Int +3, Per 0, Com +3, Pre +1, Sta +2, Str -3, Dex +2, Qik -3</p>
 <p>Personality Traits : Focused +3, Temperate +2, Talkative +1</p>
-<p>Age : 34</p>
-<p>Born : 1166</p>
+<p>Age : 36</p>
+<p>Apparent Age : 34</p> 
+<p>Born : 1164</p>
 <p>Last Updated : Spring 1200</p>
+<p>Warping Points : 24</p>
+<p>Warping Score : 2</p>
 <p>Confidence : 1 (3)</p>
 
 <h3 id="user-content-virtues-and-flaws"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#virtues-and-flaws">Virtues and Flaws<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><ul>
