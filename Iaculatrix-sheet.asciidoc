@@ -32,9 +32,9 @@
  Twilight Prone (Major, Hermetic)
  Legacy (Minor, Story HoH:TL 109)
 
-
-
-
+### Abilities
+| Ability | Specialty | Level | XP |
+| --- | --- | --- | --- |
 | Artes Liberales | Inventing Spells | 2 | 20 |
 | Awareness | Alertness | 2 | 15 |
 | Brawl | Dodging | 1 | 5 |
