@@ -33,15 +33,14 @@ Updated (12/9/23)
 **Flaws**:
 
 * Overconfident (+1)
-* Essential Flaw: Avaricious (+3)
+* Avaricious (+3)
 * Magical Air (+1)
 * Magical Friend (+1)
 * No Hands (+0)
 * Mute (+0)
-* Reckless (+1)
-* Anchored to the Sky (+1)
-* Visions (+1)
+* Servant of the Sky (+3) 
 
+**Servant of the Sky**: When the Mistral winds blow from southern France into the Gulf of Lyon, Mistral d'Azur must spend significant time (2 of the 3 months in the season) in the skying monitoring and shepherding the winds of Spring. Mistral cannot assist in any lab or study work during this season. If Mistral is unable to fulfill her duties to the sky during Spring, she invokes the Prohibition: Slow Power (Supernatural Flaw) on her Mistress of the Winds Focus Power until she has spent a season shepherding the winds in the region.
 
 ## Basic Qualities
 
