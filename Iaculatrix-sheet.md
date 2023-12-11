@@ -34,7 +34,7 @@
 
 ### Abilities
 <details>
-<summary>Abilities</summary>
+<summary>### Abilities</summary>
 
 | Ability | Specialty | Level | XP |
 | --- | --- | --- | --- |
