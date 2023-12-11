@@ -1,4 +1,4 @@
-"## Spells
+## Spells
 _**Solidifying the Demanding Spell (ReVi30)**_  
 R: Touch D:Sun T:Ind.  
 Based on Maintaining the Demanding Spell (ArM5 p. 162), but with a duration of Sun, so it affects spells one magnitude lower than its level (in this case, 25).  
@@ -40,4 +40,4 @@ From ArM5, p. 162. Puts a spell cast at the same time on hold until triggered.
 _**Wizard's Leap (Ritual) (ReCo15)**_  
 R: Pers. D:Mom. T:Ind.  
 From HoH:S p. 36. Transports the caster 50 paces instantly. Mastered to allow Fast Casting.  
-(Base 15)  "
+(Base 15)  
