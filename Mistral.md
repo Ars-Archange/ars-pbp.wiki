@@ -86,9 +86,9 @@ Susceptible to Deprivation
 
 ## Combat
 
-**Large Teeth**: Init +1, Attack +11, Defense + 8, Damage +5
+**Large Teeth**: Init +1, Attack +11, Defense + 8, Damage +9
 
-**Large Claws**: Init +1, Attack +14, Defense + 12, Damage +9
+**Large Claws**: Init +1, Attack +14, Defense + 12, Damage +13
 
 **Soak**: +12
 
