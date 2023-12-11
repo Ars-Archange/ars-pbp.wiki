@@ -4,13 +4,13 @@
 
  Personality Traits : Compassionate +6, Pious +3, Adventurous +2
 
- Age : 23
+ Age : 23  
 
- Born : 1177
+ Born : 1177  
 
- Last Updated : Spring 1200
+ Last Updated : Spring 1200  
 
- Confidence : 1 (3)
+ Confidence : 1 (3)  
 
 
 ###  Virtues and Flaws
