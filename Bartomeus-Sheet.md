@@ -27,7 +27,7 @@ Born : 1170
 
 Last Updated : Winter 1199
 
-Confidence : 1 (3)
+Confidence : 1 (4)
 
 House Acclaim: 0 (4 xp)
 
@@ -102,7 +102,7 @@ Code of Hermes | Mundane Relations | 2 | 15 |   |   | 10 | 5 |   |  
 Finesse | Precision | 2 | 15 |   |   | 5 | 10 |   |  
   |   |   | 0 |   |   |   |   |   |  
 Magic Lore | Regiones | 2 | 15 |   |   |   | 15 |   |  
-Magic Theory | Inventing Spells | 4+2 | 50 |   |   | 15 | 35 |   |  
+Magic Theory | Inventing Spells | 5+2 | 50 |   |   | 15 | 35 |   |  
 Parma Magica | Mentem | 3 | 30 |   |   | 15 | 15 |   |  
 Penetration | Perdo | 2 | 15 |   |   | 5 | 10 |   |  
   |   |   |   |   |   |   |   |   |  
@@ -118,8 +118,8 @@ Second Sight | Faerie | 2 | 15 |   |   |  | 15 |   |  
 
 **Hermetic   Arts | Score | XP Total | At Gauntlet | Post | Aff XP | Game XP | Notes**
 -- | -- | -- | -- | -- | -- | -- | --
-Creo | 2 | 3 | 3 |   |   |   |  
-Intellego | 13 | 92 | 83 | 6 | 3 |   | 28xp aff at G
+Creo | 7 | 28 | 15 |   |   |   |  
+Intellego | 14 | 110 | 83 | 6 | 9 | 12  | Affinity
 Muto | 3 | 6 |   | 6 |   |   |  
 Perdo | 3 | 6 | 6 |   |   |   |  
 Rego | 9 | 45 | 36 | 9 |   |   |  
