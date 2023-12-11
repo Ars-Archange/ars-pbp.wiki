@@ -10,7 +10,6 @@
  Warping: 2 (28)
 
 ### Virtues
-
  Hermetic Maga (Free)
  The Gift (Free)
  Diedne Magic (House, Free)
@@ -26,10 +25,35 @@
  Secondary Insight (Minor, Hermetic)
 
 ### Flaws
-
  Obsession (Codes & Hidden Texts) (Minor, Personality)
  Rebellious (Major, Personality TC&TC 114)
  Fragile Constitution (Minor, General)
  Infernal Stigmata (Minor, Supernatural Grogs 83)
  Twilight Prone (Major, Hermetic)
  Legacy (Minor, Story HoH:TL 109)
+
+
+
+
+| Artes Liberales | Inventing Spells | 2 | 20 |
+| Awareness | Alertness | 2 | 15 |
+| Brawl | Dodging | 1 | 5 |
+| Concentration | Spell Concentration | 1 | 5 |
+| Criamon Lore | Personalities | 2 | 15 |
+| England Lore | History | 1 | 5 |
+| Enigmatic Wisdom | Labyrinth Med. | 10 | 185 |
+| Faerie Lore | Sidhe | 0 | 0 |
+| Finesse | Crafting | 1 | 5 |
+| France Lore | History | 1 | 5 |
+| Gaelic | Highland | 5 | 75 |
+| Infernal Lore | Demons | 1 | 5 |
+| Ireland Lore | History | 1 | 5 |
+| Latin | Hermetic Usage | 4 | 50 |
+| Magic Lore | Creatures | 0 | 0 |
+| Magic Theory | Vim | 5 | 50 |
+| Order of Hermes Lore | History | 1 | 5 |
+| Parma Magica | Mentem | 6 | 105 |
+| Penetration | Vim | 0 | 0 |
+| Philosophae | Ceremonial | 1 | 5 |
+| Provence Lore | History | 1 | 5 |
+| Scotland Lore | History | 1 | 5 |
