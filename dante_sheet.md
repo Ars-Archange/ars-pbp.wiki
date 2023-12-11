@@ -311,12 +311,16 @@ Minor Faerie Friend Flaw
 Minor Prohibition never break his word 
 Sacrificed all memory of his parents
 
-Age 45
+Age 45 Season 1
 30 Penetration (Rego) 3
 
-Age 46 season 1
+Age 45 season 2
 In Summa QL 12 lvl 18 
 
-Age 47 season 2 In Summa QL 12 lvl 26
+Age 45 season 3 In Summa QL 12 lvl 26
 
-Age 48 season 3 In Summa QL 12 lvl 34
+Age 45 season 4 In Summa QL 12 lvl 34
+
+Age 46 season Corpus 1 Ql 13 lvl 15
+
+Age 46 season Corpus 2 Ql 13 lvl 30
