@@ -35,6 +35,7 @@
 ### Abilities
 <details>
 <summary>Abilities</summary>
+
 | Ability | Specialty | Level | XP |
 | --- | --- | --- | --- |
 | Artes Liberales | Inventing Spells | 2 | 20 |
@@ -59,4 +60,5 @@
 | Philosophae | Ceremonial | 1 | 5 |
 | Provence Lore | History | 1 | 5 |
 | Scotland Lore | History | 1 | 5 |
+
 </details>
