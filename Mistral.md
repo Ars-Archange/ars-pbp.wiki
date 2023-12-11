@@ -132,7 +132,7 @@ Second Sight | Magical Beasts | 3 | 30 | 30 |   |  
 
 **Greater Powers**
 
-_Master of Winds_ 1-5 points, Init TBD, Auram.  Mistral can spontaneously conjure Creo Auram effects of 5th magnitude or less.
+_Mistress of Winds_ 1-5 points, Init TBD, Auram.  Mistral can spontaneously conjure Creo Auram effects of 5th magnitude or less.
 
 _The Incantation of Lightning (0 MP)_: CrAu 35, -2 MP (from leftover Greater Power Levels), -2 MP (from Improved Power), Multicasting 1, Pen +2 
 
