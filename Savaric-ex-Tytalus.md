@@ -9,7 +9,7 @@
 
  Born : 1168
 
- Last Updated : Spring 1200
+ Last Updated : Fall 1200
 
  Confidence : 2 (5)
 
@@ -60,6 +60,7 @@
 | Folk Ken | magi | 15 | - | 2 | - | - |
 | Code of Hermes | loopholes | 5 | - | 1 | - | - |
 | Magic Lore | spirits | 5 | - | 1 | - | - |
+| Teaching | familiar | 2 | - | 0 | - | - |
 
 ###  Arts
 
@@ -73,7 +74,7 @@
 | Animal | - | - | - | - | - |
 | Aquam | 120 | - | 15 | - | 48 + 72 from Elemental Magic |
 | Auram | 120 | - | 15 | - | 48 + 72 from Elemental Magic |
-| Corpus | - | 16 | 2 | 16 | - |
+| Corpus | - | 32 | 7 | 32 | - |
 | Herbam | - | - | - | - | - |
 | Ignem | 120 | - | 15 | - | 48 + 72 from Elemental Magic |
 | Imaginem | - | - | - | - | - |
