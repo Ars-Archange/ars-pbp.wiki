@@ -69,6 +69,7 @@
 | Charm | Pleas | 30 | 0 | 3 | 30 |---|
 | Intrigue | Rumours | 30 | 0 | 3 | 30 |---|
 | Folk Ken | Violence | 30 | 0 | 3 | 30 |---|
+| Guile | Blatant lies | 0 | 3 | 0 | 3 |---|
 | Occitan | Provençal | native |---| 5 |---|---|
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|
 
@@ -76,10 +77,10 @@
 
 | Art | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
-| **Creo** | 1 |---| 1 | 1 |---|
-| **Muto** | 1 |---| 1 | 1 |---|
-| **Intellego** | 1 |---| 1 | 1 |---|
-| **Perdo** | 1 |---| 1 | 1 |---|
+| **Creo** | 1 | 14 | 5 | 15 |---|
+| **Muto** | 1 | 15 | 5 | 16 |---|
+| **Intellego** | 1 | 14 | 5 | 15 |---|
+| **Perdo** | 1 | 15 | 5 | 16 |---|
 | **Rego** | 36 |---| 8 | 36 |---|
 | _Animal_ | 0 |---|---|---|---|
 | _Aquam_ | 0 |---|---|---|---|
@@ -97,16 +98,16 @@
 In an Aura of +2 in a forest in the oak shape
 |---| **Creo** | **Muto** | **Intellego** | **Perdo** | **Rego** |
 |---|---|---|---|---|---|
-| _Mentem_ | 34 | 34 | 34 | 34 | 41 |
-| _Vim_ | 17 | 17 | 17 | 17 | 24 |
+| _Mentem_ | 38 | 38 | 38 | 38 | 41 |
+| _Vim_ | 21 | 21 | 21 | 21 | 24 |
 
 ### Lab Totals
 
 In an Aura of +5 at the covenant
 |---| **Creo** | **Muto** | **Intellego** | **Perdo** | **Rego** |
 |---|---|---|---|---|---|
-| _Mentem_ | 37 | 37 | 37 | 37 | 44 |
-| _Vim_ | 30 | 30 | 30 | 30 | 37 |
+| _Mentem_ | 41 | 41 | 41 | 41 | 44 |
+| _Vim_ | 34 | 34 | 34 | 34 | 37 |
 
 ###  Spells Invented
 * Lord of Itself: Lord of the Trees (ArM, p.139), but Personal and Diameter - ReHe 15
@@ -190,3 +191,5 @@ Magushood:
 * 1197: Inventing Lunar Possession (15), Parma Magica 15, Aging points in Qik 1
 * 1198: The Deed of the Woodland Warden, Sourcing Longevity Ritual of 50, Inventing Handshake of Bonding in one season
 * 1199: Inventing Lunar Sustenance (25), Concentration 5
+* 1200: Adventure (1 Creo, 2 Intellego, 3 Guile), Reading "The Source of Life" (13 Creo), Reading "The Power of Knowledge" (12 Intellego), Reading "Alfredo le Vert's journey" (15 Muto)
+* 1201: Reading "Imperium" (15 Perdo)
