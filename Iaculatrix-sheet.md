@@ -1,11 +1,11 @@
   
 ## Iaculatrix ex Criamon  
   
- Characteristics : Int +3, Per +3, Com -3, Pre +1, Sta +3, Str -3, Dex -2, Qik +2  
+ Characteristics: Int +3, Per +3, Com -3, Pre +1, Sta +3, Str -3, Dex -2, Qik +2  
   
- Personality Traits : Rebellious +6, Obsessive +3, Precise +3, Brave -1, Cryptic +3     
+ Personality Traits: Rebellious +6, Obsessive +3, Precise +3, Brave -1, Cryptic +3     
   
- Age : 34 (Born 1166 / As of 1200 Spring)  
+ Age: 34 (Born 1166 / As of 1200 Spring)  
  Confidence: 1(3)  
  Warping: 2 (28)  
   
@@ -57,3 +57,22 @@
 | Philosophae | Ceremonial | 1 | 5 |  
 | Provence Lore | History | 1 | 5 |  
 | Scotland Lore | History | 1 | 5 |  
+  
+### Arts  
+| Art | Level | XP |  
+| --- | --- | --- |  
+| Creo | 0 | 0 |   
+| Intellego | 0 | 0 |   
+| Muto | 0 | 0 |   
+| Perdo | 0 | 0 |   
+| Rego | 9 | 36 |   
+| Animal | 0 | 0 |   
+| Aquam | 0 | 0 |   
+| Auram | 0 | 0 |   
+| Corpus | 0 | 0 |   
+| Herbam | 0 | 0 |   
+| Ignem | 0 | 0 |   
+| Imaginem | 0 | 0 |   
+| Mentem | 4 | 13 |   
+| Terram | 0 | 0 |   
+| Vim | 7 | 28 |   
