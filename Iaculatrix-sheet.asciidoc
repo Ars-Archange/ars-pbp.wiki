@@ -1,5 +1,5 @@
 
-# Iaculatrix ex Criamon
+### Iaculatrix ex Criamon
 
  Characteristics : Int +3, Per +3, Com -3, Pre +1, Sta +3, Str -3, Dex -2, Qik +2
 
@@ -14,12 +14,18 @@
  The Gift (Free)
  Diedne Magic (House, Free)
  The Enigma (House, Minor, Mystery)
-  Imbued with the Spirit of Vim (Minor, Hermetic)
-  Spell Binding (Minor, Hermetic)
-  Mythic Int. (Expans. Know.) (Minor, Heroic)
-  Affinity (Enigmatic Wisdom) (Minor, General)
-  Affinity (Magic Theory) (Minor, General)
-  Inventive Genius (Minor, Hermetic)
-  Study Bonus (Minor, Hermetic)
+ Imbued with the Spirit of Vim (Minor, Hermetic)
+ Spell Binding (Minor, Hermetic)
+ Mythic Int. (Expans. Know.) (Minor, Heroic)
+ Affinity (Enigmatic Wisdom) (Minor, General)
+ Affinity (Magic Theory) (Minor, General)
+ Inventive Genius (Minor, Hermetic)
+ Study Bonus (Minor, Hermetic)
  Font of Knowledge? (Minor, Supernatural)
-  Secondary Insight (Minor, Hermetic)
+ Secondary Insight (Minor, Hermetic)
+
+## Flaws
+ Obsession (Codes & Hidden Texts) (Minor, Personality)
+ Rebellious (Major, Personality)
+ Twilight Prone (Major, Hermetic)
+ Legacy (Minor, Story)
