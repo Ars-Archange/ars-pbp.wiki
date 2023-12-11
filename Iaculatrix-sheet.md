@@ -11,9 +11,7 @@
   
 <details>
 <summary>
-
 ### Virtues and Flaws
-
 </summary>
 
 #### Virtues  
