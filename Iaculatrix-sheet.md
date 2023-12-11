@@ -1,5 +1,5 @@
 
-# Iaculatrix ex Criamon
+## Iaculatrix ex Criamon
 
  Characteristics : Int +3, Per +3, Com -3, Pre +1, Sta +3, Str -3, Dex -2, Qik +2
 
@@ -9,7 +9,7 @@
  Confidence: 1(3)
  Warping: 2 (28)
 
-## Virtues
+### Virtues
  Hermetic Maga (Free)
  The Gift (Free)
  Diedne Magic (House, Free)
@@ -24,7 +24,7 @@
  Font of Knowledge? (Minor, Supernatural)
  Secondary Insight (Minor, Hermetic)
 
-## Flaws
+### Flaws
  Obsession (Codes & Hidden Texts) (Minor, Personality)
  Rebellious (Major, Personality)
  Twilight Prone (Major, Hermetic)
