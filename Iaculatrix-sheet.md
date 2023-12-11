@@ -27,6 +27,8 @@
  Path of Seeming 1 (Special, Mystery)  
  Clear Thinker (Special, Mystery)  
  Common Sense (Special, Mystery)  
+ Keen Vision (Special, Mystery)  
+ Path of Seeming 2 (Special, Mystery)  
   
 ### Flaws  
  Obsession (Codes & Hidden Texts) (Minor, Personality)  
