@@ -23,6 +23,7 @@
  Study Bonus (Minor, Hermetic)
  Font of Knowledge? (Minor, Supernatural Ant 109)
  Secondary Insight (Minor, Hermetic)
+
 ### Flaws
  Obsession (Codes & Hidden Texts) (Minor, Personality)
  Rebellious (Major, Personality TC&TC 114)
