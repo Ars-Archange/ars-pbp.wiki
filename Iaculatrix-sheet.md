@@ -85,12 +85,12 @@
 ### Spells  
 | Name | TeFo | Lvl | Cast | XP | Mastery |  
 | --- | --- | --- | --- | --- | --- |  
-| Solidifying the Demanding Spell | ReVi | 30 | 20 |  |  |   
-| Opening the Intangible Tunnel | ReVi | 25 | 20 |  |  |   
-| A Second Body for My Mind | ReMe | 25 | 16 |  |  |   
-| Summon a Magic Spirit | ReVi | 25 | 20 |  |  |   
-| Control a Magic Spirit | ReVi | 15 | 20 |  |  |   
-| Sustain a Spell of Vim | ReVi | 20 | 20 |  |  |   
-| Sustain a Spell of Mentem | ReVi | 20 | 20 |  |  |   
-| Deep Dream of Annihilation | ReMe | 20 | 16 |  |  |   
-| Wizard's Leap | ReCo | 15 | 13 | 5 | F | 
+| Solidifying the Demanding Spell | ReVi | 30 | +20 |  |  |   
+| Opening the Intangible Tunnel | ReVi | 25 | +20 |  |  |   
+| A Second Body for My Mind | ReMe | 25 | +16 |  |  |   
+| Summon a Magic Spirit | ReVi | 25 | +20 |  |  |   
+| Control a Magic Spirit | ReVi | 15 | +20 |  |  |   
+| Sustain a Spell of Vim | ReVi | 20 | +20 |  |  |   
+| Sustain a Spell of Mentem | ReVi | 20 | +20 |  |  |   
+| Deep Dream of Annihilation | ReMe | 20 | +16 |  |  |   
+| Wizard's Leap | ReCo | 15 | +13 | 5 | F | 
