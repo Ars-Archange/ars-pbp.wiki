@@ -97,13 +97,13 @@ Susceptible to Deprivation
 
 ## Abilities
 
+
 Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 -- | -- | -- | -- | -- | -- | --
-Total |   |   | 610 | 360 | 0 |  
+Total |   |   | 705 | 410 | 0 |  
 General Abilities |   |   |   |   |   |  
-  |   |   |   |   |   |  
 Area Lore (Occitan) | Legends | 2 | 15 | 15 |   |  
-Area Lore (Local Area TBD) | Magical Places | 2 | 15 | 15 |   |  
+Area Lore (Local Area) | Magical Places | 2 | 15 | 15 |   |  
 Athletics | Flying | 6 | 105 | 30 |   | Starts 5 Accomplished Flyer
 Awareness | Smell | 5 | 75 | 25 |   | Starts 4
 Brawl | Teeth | 6 | 105 | 90 |   | Starts 2
@@ -116,17 +116,19 @@ Intrigue | Dragonkind | 2 | 15 | 15 |   |  
 Music | Vocal | 3 | 30 |   |   | Start 3
 Stealth | Stalking | 2 | 15 | 15 |   |  
 Swim | Diving | 3 | 30 | 30 |   |  
-Survival | Forests | 5 | 75 |   |   | Starts 5
+Survival | Forests | 5 | 75 |   |   | Survival 5
   |   |   |   |   |   |  
   |   |   |   |   |   |  
 Arcane   Abilities |   |   |   |   |   |  
 Faerie Lore |   | 2 | 15 | 15 |   |  
 Magic Lore | TBD | 2 | 15 | 15 |   |  
-Magic Theory | TBD | 0 | 0 | 0 |   |  
+Magic Theory | TBD | 2 | 15 | 15 |   |  
 Penetration | Aurum | 1 | 5 | 5 |   |  
   |   |   |   |   |   |  
 Supernatural Abilities |   |   |   |   |   |  
-Second Sight | Magical Beasts | 3 | 30 | 30 |   |  
+Second Sight | Magical Beasts | 3 | 25 | 25 |   |  
+Magical Meditation |   | 3 | 40 | 40 |   |  
+
 
 ## Powers
 
