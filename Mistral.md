@@ -129,7 +129,7 @@ Magical Meditation |   | 3 | 40 | 40 |   |  
 
 **Focus Power**
 
-_Ruler of Wind_ (1-5 point MP), Init Qik (2 - Magnitude), Auram.  Mistral can spontaneously conjure Auram effects of 5th magnitude or less.  This power is restricted to effects related to wind.
+_Ruler of Winds_ (1-5 point MP), Init Qik (2 - Magnitude), Auram.  Mistral can spontaneously conjure Auram effects of 5th magnitude or less.  This power is restricted to effects related to wind.
 
 **Greater Powers**
 
