@@ -140,7 +140,7 @@ _True Sight of Air (0 MP)_ : InAu 15, -2 MP (from leftover Greater Power Levels)
 
 **Personal Powers**
 
-_Human Shape (0 MP)_: MuAn 20, -1 MP
+_Human Shape (1 MP)_: MuAn 20, -1 MP
 
 _Hands of the Magical Animal (0 MP)_: ReTe 15, -2 MP
 
