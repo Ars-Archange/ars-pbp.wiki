@@ -100,7 +100,7 @@ Susceptible to Deprivation
 
 Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 -- | -- | -- | -- | -- | -- | --
-Total |   |   | 705 | 410 | 0 |  
+Total |   |   | 705 | 415 | 0 |  
 General Abilities |   |   |   |   |   |  
 Area Lore (Occitan) | Legends | 2 | 15 | 15 |   |  
 Area Lore (Local Area) | Magical Places | 2 | 15 | 15 |   |  
@@ -126,7 +126,7 @@ Magic Theory | TBD | 2 | 15 | 15 |   |  
 Penetration | Aurum | 1 | 5 | 5 |   |  
   |   |   |   |   |   |  
 Supernatural Abilities |   |   |   |   |   |  
-Second Sight | Magical Beasts | 3 | 25 | 25 |   |  
+Second Sight | Magical Beasts | 3 | 30 | 30 |   |  
 Magical Meditation |   | 3 | 40 | 40 |   |  
 
 
