@@ -20,7 +20,6 @@
  Affinity (Enigmatic Wisdom) (Minor, General)  
  Affinity (Magic Theory) (Minor, General)  
  Inventive Genius (Minor, Hermetic)  
- Study Bonus (Minor, Hermetic)  
  Book Learner (Minor, General)  
  Secondary Insight (Minor, Hermetic)  
  Font of Knowledge (Minor, Supernatural Ant 109)  
@@ -72,7 +71,7 @@
 | Intellego | 0 | 0 |   
 | Muto | 0 | 0 |   
 | Perdo | 0 | 0 |   
-| Rego | 8 | 28 |   
+| Rego | 9 | 36 |   
 | Animal | 0 | 0 |   
 | Aquam | 0 | 0 |   
 | Auram | 0 | 0 |   
@@ -82,19 +81,17 @@
 | Imaginem | 0 | 0 |   
 | Mentem | 4 | 13 |   
 | Terram | 0 | 0 |   
-| Vim | 7 | 28 |   
+| Vim | 8 | 36 |   
   
 ### Spells  
 | Name | TeFo | Lvl | Cast | XP | Mastery |  
 | --- | --- | --- | --- | --- | --- |  
 | Solidifying the Demanding Spell | ReVi | 30 | +20 |  |  |   
-| Opening the Intangible Tunnel | ReVi | 25 | +20 |  |  |   
+| Creating the Intangible Tunnel | ReVi | 25 | +20 |  |  |   
 | A Second Body for My Mind | ReMe | 25 | +16 |  |  |   
 | Summon a Magic Spirit | ReVi | 25 | +20 |  |  |   
 | Control a Magic Spirit | ReVi | 15 | +20 |  |  |   
 | Sustain a Spell of Vim | ReVi | 20 | +20 |  |  |   
 | Sustain a Spell of Mentem | ReVi | 20 | +20 |  |  |   
-| Deep Dream of Annihilation | ReMe | 20 | +16 |  |  |   
+| Watching Ward | ReMe | 20 | +16 |  |  |   
 | Wizard's Leap | ReCo | 15 | +13 | 5 | F | 
-
-[[Full Spell List|Iaculatrix Spells]]
