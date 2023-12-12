@@ -57,21 +57,18 @@ Updated (12/9/23)
 
 ## Magical Qualities
 
-Fatigue   Mastery | 3
+Power | Cost
 -- | --
+Fatigue Mastery | 3
 Focus Power | 3
-Greater Power | 3
-Greater Power | 3
+Greater Power x2 | 6
 Gift of Speech | 1
-Personal Power | 1
-Personal Power | 1
-Improved Powers | 1
-Improved Powers | 1
+Personal Power x2 | 2
+Improved Powers x2 | 2
 Improved Attack | 1
 Improved Defense | 1
 Improved Damage | 1
-Improved Soak | 1
-Improved Soak | 1
+Improved Soak x2 | 2
 
 ## Magical Inferiorities
 Susceptible to Deprivation
