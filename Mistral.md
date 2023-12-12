@@ -28,8 +28,6 @@ Updated (12/9/23)
 * Tough (+1)
 * Lightning Reflexes (+1)
 
-(Note: need to balance)
-
 **Flaws**:
 
 * Overconfident (+1)
