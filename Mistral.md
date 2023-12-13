@@ -126,7 +126,7 @@ Second Sight | Magical Beasts | 3 | 30 | 30 |   |  
   |   |   |   |   |   |  
 Languages |   |   |   |   |   |  
 Living Language: Occitan | Poetry | 5 |   |   |   | Fam. Bond
-Dead Language: Latin | Academic | 3 |   |   |   | Fam. Bond
+Dead Language: Latin | Academic | 4 |   |   |   | Fam. Bond
 
 ## Powers
 
