@@ -27,6 +27,7 @@ Updated (12/9/23)
 * Great Quickness (2x) (+2)
 * Tough (+1)
 * Lightning Reflexes (+1)
+* True Friend (+0)
 
 **Flaws**:
 
@@ -80,9 +81,9 @@ Susceptible to Deprivation
 
 ## Combat
 
-**Large Teeth**: Init +1, Attack +11, Defense + 8, Damage +9
+**Large Teeth**: Init +2, Attack +11, Defense + 9, Damage +9
 
-**Large Claws**: Init +1, Attack +14, Defense + 12, Damage +13
+**Large Claws**: Init +2, Attack +15, Defense + 14, Damage +13
 
 **Soak**: +12
 
@@ -92,38 +93,40 @@ Susceptible to Deprivation
 
 ## Abilities
 
-
 Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 -- | -- | -- | -- | -- | -- | --
-Total |   |   | 705 | 415 | 0 |  
+Total |   |   | 710 | 415 | 0 |  
 General Abilities |   |   |   |   |   |  
 Area Lore (Occitan) | Legends | 2 | 15 | 15 |   |  
 Area Lore (Local Area) | Magical Places | 2 | 15 | 15 |   |  
 Athletics | Flying | 6 | 105 | 30 |   | Starts 5 Accomplished Flyer
 Awareness | Smell | 5 | 75 | 25 |   | Starts 4
-Brawl | Teeth | 6 | 105 | 90 |   | Starts 2
-Concentration | Spells | 2 | 15 | 15 |   |  
+Brawl | Claws | 6 | 105 | 90 |   | Starts 2
+Concentration | Spells | 4 | 50 | 50 |   |  
 Etiquette | Order | 2 | 15 | 15 |   |  
-Folk Ken | peasants | 2 | 15 | 15 |   |  
+Folk Ken | Peasants | 2 | 15 | 15 |   |  
 Guile | Fast Talk | 2 | 15 | 15 |   |  
 Hunt | Predators | 4+2 | 50 |   |   | Pursuit Predator + Keen Smell
 Intrigue | Dragonkind | 2 | 15 | 15 |   |  
 Music | Vocal | 3 | 30 |   |   | Start 3
 Stealth | Stalking | 2 | 15 | 15 |   |  
-Swim | Diving | 3 | 30 | 30 |   |  
+Swim | Diving | 2 | 15 | 15 |   |  
 Survival | Forests | 5 | 75 |   |   | Survival 5
   |   |   |   |   |   |  
   |   |   |   |   |   |  
 Arcane   Abilities |   |   |   |   |   |  
-Faerie Lore |   | 2 | 15 | 15 |   |  
-Magic Lore | TBD | 2 | 15 | 15 |   |  
-Magic Theory | TBD | 2 | 15 | 15 |   |  
-Penetration | Aurum | 1 | 5 | 5 |   |  
+Faerie Lore | Regiones | 2 | 15 | 15 |   |  
+Magic Lore | Regiones | 2 | 15 | 15 |   |  
+Magic Theory |   |   | 0 |   |   |  
+Finesse | Aurum | 1 | 10 | 10 |   |  
+Penetration | Aurum | 3 | 30 | 30 |   |  
   |   |   |   |   |   |  
 Supernatural Abilities |   |   |   |   |   |  
 Second Sight | Magical Beasts | 3 | 30 | 30 |   |  
-Magical Meditation |   | 3 | 40 | 40 |   |  
-
+  |   |   |   |   |   |  
+Languages |   |   |   |   |   |  
+Living Language: Occitan | Poetry | 5 |   |   |   | Fam. Bond
+Dead Language: Latin | Academic | 3 |   |   |   | Fam. Bond
 
 ## Powers
 
