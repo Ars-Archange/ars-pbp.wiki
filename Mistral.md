@@ -6,7 +6,7 @@ Familiar to [[Savaric ex Tytalus]]
 
 Player: Bartomeus
 
-Updated (12/9/23)
+Updated (12/12/23)
 
 **Magic Might**: 22 (Animal)
 
