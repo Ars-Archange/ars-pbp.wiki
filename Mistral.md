@@ -74,7 +74,7 @@ Improved Soak x2 | 2
 ## Magical Inferiorities
 Susceptible to Deprivation
 
-**Personality Traits**: Avaricious +6, Curious +3, Mistrusting +2
+**Personality Traits**: Avaricious +6, Curious +3, Mistrusting +2, Loyal (Savaric) +3
 
 **Reputations**: TBD
 
