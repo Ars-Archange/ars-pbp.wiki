@@ -132,7 +132,7 @@ Dead Language: Latin | Academic | 4 |   |   |   | Fam. Bond
 
 **Focus Power**
 
-_Crafter of Auram_ (1-5 point MP), Init Qik (2) - Magnitude.  Mistral can spontaneously conjure any non-ritual Creo or Rego Auram effects of 5th magnitude or lower.  Improved Power: 1 pt to raise to 5th magnitude spells. 2 pts to Quick 2 (+2 init)
+_Crafter of Auram_ (1-5 point MP), Init (Qik - Magnitude).  Mistral can spontaneously conjure any non-ritual Creo or Rego Auram effects of 5th magnitude or lower.  Improved Power: 1 pt to raise to 5th magnitude spells. 2 pts to Quick 2 (+2 init)
 
 **Greater Powers**
 
