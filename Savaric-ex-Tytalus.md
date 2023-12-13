@@ -3,7 +3,7 @@
 
  Characteristics : Int +3, Per 0, Com -1, Pre 0, Sta +1, Str 0, Dex 0, Qik +1
 
- Personality Traits : Brave +3, Loyal (Diedne cause) +2, Secretive +1, Likes to Challenge authority +1
+ Personality Traits : Brave +3, Loyal (Mistral) +3, Loyal (Diedne cause) +2, Secretive +1, Likes to Challenge authority +1
 
  Age : 32
 
@@ -30,6 +30,7 @@
 * Cyclic Magic (1) - Fall & Winter
 * Fast Caster (1)
 * Self-Confident (1) - officially his House virtue
+* True Friend (from familiar bond)
 
 * Dark Secret (0)
 * Obsessed - Covenant Defenses (1)
