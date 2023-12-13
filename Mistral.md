@@ -132,7 +132,7 @@ Dead Language: Latin | Academic | 3 |   |   |   | Fam. Bond
 
 **Focus Power**
 
-_Ruler of Winds_ (1-5 point MP), Init Qik (2 - Magnitude), Auram.  Mistral can spontaneously conjure any non-ritual Auram effects of 5th magnitude or less.  This power is restricted to effects related to wind.
+_Crafter of Auram_ (1-5 point MP), Init Qik (2) - Magnitude.  Mistral can spontaneously conjure any non-ritual Creo or Rego Auram effects of 5th magnitude or lower.
 
 **Greater Powers**
 
