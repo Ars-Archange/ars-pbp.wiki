@@ -136,7 +136,7 @@ _Crafter of Auram_ (1-5 point MP), Init (Qik - Magnitude).  Mistral can spontane
 
 **Greater Powers**
 
-_The Incantation of Lightning (0 MP)_: CrAu 35, -2 MP (from leftover Greater Power Levels), Improved Power: -2 MP, Multicasting 1, Pen 1 
+_The Incantation of Lightning (0 MP)_: CrAu 35, -2 MP (from leftover Greater Power Levels), Improved Power: -2 MP, Multicasting 1, Pen 1, Magic Resistance 1
 
 _Scent of the Active Magics (1 MP)_: InVi 30, -2 MP (from Improved Power)
 
