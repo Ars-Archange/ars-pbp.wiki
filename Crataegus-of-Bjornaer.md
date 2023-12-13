@@ -134,7 +134,7 @@ In an Aura of +5 at the covenant
 * Branch Attack: Init +5, Attack +5, Defense +1, Damage +10
 * Soak +15
 * Wound Penalties: –1 (1–10), –3 (11–20), –5 (21–30), Incapacitated (31-40), Dead (41+)
-* Fatigue Penalties: Winded, Winded, Winded, Weary,Weary, Tired, Dazed 
+* Fatigue Penalties: Winded, Winded, Winded, Weary, Weary, Tired, Dazed 
 * Abilities: Brawl 3 (branch), Survival 5 (forest)
 * Branch Weapon: Init +10, Atk +4, Dfn +2, Dam +2
 
