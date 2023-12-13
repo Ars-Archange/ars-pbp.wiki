@@ -156,6 +156,10 @@ _Hands of the Magical Animal (0 MP)_: ReTe 15, -2 MP
 
 Mistral d'Azur is a young true dragon hatched during a particularly strong and violent Mistral windstorm that rushed through southern France toward the Gulf of Lion in the northern Mediterranean. 
 
+Mistral in Human Form:
+<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/d4c4ecd4-7f50-40cd-93b1-a45d0d178760" width="500" />
+
+
 
 
 
