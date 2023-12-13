@@ -132,13 +132,13 @@ Dead Language: Latin | Academic | 4 |   |   |   | Fam. Bond
 
 **Focus Power**
 
-_Crafter of Auram_ (1-5 point MP), Init Qik (2) - Magnitude.  Mistral can spontaneously conjure any non-ritual Creo or Rego Auram effects of 5th magnitude or lower.
+_Crafter of Auram_ (1-5 point MP), Init Qik (2) - Magnitude.  Mistral can spontaneously conjure any non-ritual Creo or Rego Auram effects of 5th magnitude or lower.  Improved Power: 1 pt to raise to 5th magnitude spells. 2 pts to Quick 2 (+2 init)
 
 **Greater Powers**
 
-_The Incantation of Lightning (0 MP)_: CrAu 35, -2 MP (from leftover Greater Power Levels), -2 MP (from Improved Power), Multicasting 1, Pen +2 
+_The Incantation of Lightning (0 MP)_: CrAu 35, -2 MP (from leftover Greater Power Levels), Improved Power: -2 MP, Multicasting 1, Quick (+1 Init) 
 
-_Scent of the Active Magics (1 MP)_: InVi 30, -2 MP (from Improved Power), Penetration +3
+_Scent of the Active Magics (1 MP)_: InVi 30, -2 MP (from Improved Power)
 
 _True Sight of Air (0 MP)_ : InAu 15, -2 MP (from leftover Greater Power Levels)
 
