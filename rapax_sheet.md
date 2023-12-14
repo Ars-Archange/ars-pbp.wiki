@@ -99,4 +99,6 @@ When he was finally gauntleted, introduced to the Tribunal, and took his hermeti
 This would turn out to be a very, very troublesome reputation. The next season, a Stag of Virtue needed help rescuing his newborn son from a magus, and the negotiation was almost violent before the magus convinced the Stag and his son of the benefits of the familiar bond.  Later that year, an Owl of Virtue needed help rescuing his home forest from loggers.  
 When Rapax's parens sent him as a representative to a burgeoning covenant of the Secret Knowledge, he was more than happy to get himself away from the highlands - but the Magic beasts still seem to need his help, even here.  
 
-###  Advancement log
+<details>
+
+<summary>Advancement Log</summary>
