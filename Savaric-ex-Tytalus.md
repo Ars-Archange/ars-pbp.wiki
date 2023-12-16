@@ -68,7 +68,7 @@
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
 | Creo | 78 | - | 12 | - | - |
-| Intellego | 1 | - | 1 | - | - |
+| Intellego | 19 | - | 5 | - | - |
 | Muto | - | - | - | - | - |
 | Perdo | - | - | - | - | - |
 | Rego | 78 | - | 12 | - | - |
