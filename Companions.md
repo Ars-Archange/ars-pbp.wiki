@@ -6,10 +6,12 @@ These are the companions for the Covenant
 
 * [[Durant 'our snake']] - A merchant, rogue, spymaster, or something along those lines
 
+* [[Mistral d'Azur|Mistral]] True Blue Dragon familiar to Savaric ex Flambeau
+
 Notes and more below?
 
 * [[Garvan|Garvan Sheet]] Tortoiseshell familiar to Bartomeus (loke)
 
 ### Unfinished
 
-* [[Mistral d'Azur|Mistral]] True Blue Dragon familiar to Savaric ex Flambeau
+
