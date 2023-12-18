@@ -325,4 +325,5 @@ Age 46 season 3 In Summa QL 12 lvl 34
 
 Age 46 season 4 Corpus 1 Ql 13 lvl 30
 
+Age 47 season 5 Corpus 2 Ql 13 lvl 60
 
