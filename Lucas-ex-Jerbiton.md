@@ -45,7 +45,7 @@ Charm | First Impressions | 15 | -- | 2 | -- | --
 Etiquette | Court | 15 | -- | 2 | -- | --
 Folk Ken | Court | 15 | -- | 2 | -- | --
 Guile | Excuses | 5 | -- | 1 | -- | --
-Music | Lyre | 30 | -- | 3 | -- | --
+Music | Harp | 30 | -- | 3 | -- | --
 Stealth | Sneak | 15 | -- | 2 | -- | --
 Swim | Rivers | 5 | -- | 1 | -- | --
 Concentration | Spells | 15 | -- | 2 | -- | --
@@ -107,6 +107,11 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 To be gained shortly:
 * Confusion of the Numbed Will ReMe15
 * Loss of But a Moment's Memory ReMe15
+
+
+### Talisman
+A harp, enchanted with eight pawns of vis, and attuned to him.
+
 
 ### Backstory
 Lucas was born into a family of travelling players. While many aspects of the songs, poems and stories had an impact, it was the tales of ancient heroes which made the greatest impresssion. They made his heart race like nothing else until he discovered magic and girls.
