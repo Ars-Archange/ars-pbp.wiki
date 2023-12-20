@@ -123,17 +123,11 @@ Lucas is in many respects similar to his parens, the little-regarded Melodio ex 
 He was certainly prolific, and conscientiously kept a record of his progeny. He also gathered mundane contacts, but because of his primary goal and the collateral damage of his transient relationships, he struggled to maintain these, so took to gathering intelligence by magical means so as to have fewer mundane connections through which he might be traced. Only his ability with Imagonem prevented his poor mundane reputation from becoming even worse, and there were incidents of outraged families trying to track him down; angry nobles had been known to post a bounty, and Cantus Arborum could not afford a Quaesitorial investigation.
 Finally, after an aging crisis the elders insisted that they would provide him with a longevity potion only once he trained an apprentice. Melodio buckled down in an uncharacteristic way and did as he was bidden. Lucas was the result, and Melodio became quite fond of his adoptive child. However, by the time he could take Lucas back out on the road as a performer in his own right, his age was catching up with him fast, and he did not long survive Lucas’ gauntlet.
 
-###Advancement log
-Early childhood, 5 years Later life, 15 years apprenticeship (120 xp in Abilities, 120 levels of spells, 120 xp in Arts).
-Nine years post-gauntlet training to age 34: 270 xp, split as: 150 to Abilities, 70 to Arts, 50 to spells.
-Virtues: Also 50 Ability xp from Well-Travelled, 5 from  buying a Supernatural virtue, and 25 from an Affinity.
-One year lab work to age 35: 2 seasons to gain a longevity ritual of 50 levels. One season to attune a Talisman, a harp, one to prepare it for initial enchantment (8 pawns of vis).
-Late addition: One year of Spell Mastery practice (30 xp) to age 36.
-
-
 <h3 id="user-content-spells"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#spells">Spells<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
 
-<h3 id="user-content-equipment"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#equipment">Equipment<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3 id="user-content-advancement-log"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#advancement-log">Advancement log<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
+<h3 id="user-content-equipment"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#equipment">Equipment<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
+
+<h3 id="user-content-advancement-log"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#advancement-log">Advancement log<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
 
 Pre-play:
 Early childhood, 5 years Later life, 15 years apprenticeship (120 xp in Abilities, 120 levels of spells, 120 xp in Arts).
