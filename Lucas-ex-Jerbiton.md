@@ -1,11 +1,11 @@
 <html><body>
 <!--StartFragment--><h3 id="user-content-john-doe"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#john-doe">Lucas Vagofabulus ex Jerbiton<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><p>Characteristics : Int +3, Per 0, Com +3, Pre +1, Sta +2, Str -3, Dex +2, Qik -3</p>
 <p>Personality Traits : Focused +3, Temperate +2, Talkative +1</p>
-<p>Age : 36</p>
+<p>Age : 37</p>
 <p>Apparent Age : 34</p> 
 <p>Born : 1164</p>
-<p>Last Updated : Spring 1200</p>
-<p>Warping Points : 24 (11 years since gauntlet pre-play, 2 years under a longevity ritual)</p>
+<p>Last Updated : Spring 1201</p>
+<p>Warping Points : 27 (12 years since gauntlet pre-play, 3 years under a longevity ritual)</p>
 <p>Warping Score : 2</p>
 <p>Confidence : 1 (3)</p>
 
@@ -59,7 +59,7 @@ Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
 Faerie Lore | Montpellier | 5 | -- | 1 | -- | --
 Magic Lore | Tales & Legends | 5 | -- | 1 | -- | --
 Finesse | Imagonem | 30 | -- | 3 | -- | --
-Magic Theory | Spells | 50 | 13 | 4 | -- | --
+Magic Theory | Spells | 50 | 13 | 4 | 63 | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
 Penetration | Mentem | 5 | -- | 1 | -- | --
 Mastery (The Evil Eye) | Still | 5 | -- | 1 | -- | Still
@@ -71,10 +71,10 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 
 ###  Arts
 
-| Ability | Start XP | Game XP | Score | XP | Comment |
+| Art | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
 | Creo |  2 | - | 1 | - | - |
-| Intellego | 15 | 12 | 5 | - | - |
+| Intellego | 15 | 24 | 8 | 39 | - |
 | Muto |  15 |  | 5 | - | - |
 | Perdo |  10 |  | 4 | - | - |
 | Rego |  15 |  | 5 | - | - |
@@ -85,7 +85,7 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Herbam |  1 |  | 1 | - | - |
 | Ignem |  3 |  | 2 | - | - |
 | Imaginem |  55 |  | 10 | - | - |
-| Mentem |  55 | 11 | 10 | - | - |
+| Mentem |  55 | 22 | 11 | 77 | - |
 | Terram |  2 |  | 1 | - | - |
 | Vim |  5 |  | 2 | - | - |
 
@@ -146,8 +146,8 @@ In play:
 Spring 1200: Intellego summa 12
 Summer 1200: Mentem summa 11
 Autumn 1200: Magic Theory summa 13
-Winter 1200: 
-Spring 1201: 
+Winter 1200: Mentem summa 11
+Spring 1201: Intellego summa 12
 
 <!--EndFragment-->
 </body>
