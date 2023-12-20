@@ -59,7 +59,7 @@ Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
 Faerie Lore | Montpellier | 5 | -- | 1 | -- | --
 Magic Lore | Tales & Legends | 5 | -- | 1 | -- | --
 Finesse | Imagonem | 30 | -- | 3 | -- | --
-Magic Theory | Spells | 50 | -- | 4 | -- | --
+Magic Theory | Spells | 50 | 13 | 4 | -- | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
 Penetration | Mentem | 5 | -- | 1 | -- | --
 Mastery (The Evil Eye) | Still | 5 | -- | 1 | -- | Still
@@ -74,7 +74,7 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
 | Creo |  2 | - | 1 | - | - |
-| Intellego |  15 |  | 5 | - | - |
+| Intellego | 15 | 12 | 5 | - | - |
 | Muto |  15 |  | 5 | - | - |
 | Perdo |  10 |  | 4 | - | - |
 | Rego |  15 |  | 5 | - | - |
@@ -85,7 +85,7 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Herbam |  1 |  | 1 | - | - |
 | Ignem |  3 |  | 2 | - | - |
 | Imaginem |  55 |  | 10 | - | - |
-| Mentem |  55 |  | 10 | - | - |
+| Mentem |  55 | 11 | 10 | - | - |
 | Terram |  2 |  | 1 | - | - |
 | Vim |  5 |  | 2 | - | - |
 
@@ -135,11 +135,19 @@ Late addition: One year of Spell Mastery practice (30 xp) to age 36.
 
 <h3 id="user-content-equipment"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#equipment">Equipment<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3 id="user-content-advancement-log"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#advancement-log">Advancement log<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
 
+Pre-play:
 Early childhood, 5 years Later life, 15 years apprenticeship (120 xp in Abilities, 120 levels of spells, 120 xp in Arts).
 Nine years post-gauntlet training to age 34: 270 xp, split as: 150 to Abilities, 70 to Arts, 50 to spells.
 Virtues: Also 50 Ability xp from Well-Travelled, 5 from  buying a Supernatural virtue, and 25 from an Affinity.
 One year lab work to age 35: 2 seasons to gain a longevity ritual of 50 levels. One season to attune a Talisman, a harp, one to prepare it for initial enchantment (8 pawns of vis).
 Late addition: One year of Spell Mastery practice (30 xp) to age 36.
+
+In play: 
+Spring 1200: Intellego summa 12
+Summer 1200: Mentem summa 11
+Autumn 1200: Magic Theory summa 13
+Winter 1200: 
+Spring 1201: 
 
 <!--EndFragment-->
 </body>
