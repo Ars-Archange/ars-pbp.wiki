@@ -56,7 +56,8 @@ Diedne Lore | -- | 5 | -- | 1 | -- | --
 Artes Liberales| Music | 5 | -- | 1 | -- | --
 Latin | Hermetic | 50 | - | 4 | - | -
 Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
-Faerie Lore | Monpellier | 5 | -- | 1 | -- | --
+Faerie Lore | Montpellier | 5 | -- | 1 | -- | --
+Magic Lore | Tales & Legends | 5 | -- | 1 | -- | --
 Finesse | Imagonem | 30 | -- | 3 | -- | --
 Magic Theory | Spells | 50 | -- | 4 | -- | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
@@ -132,6 +133,14 @@ Late addition: One year of Spell Mastery practice (30 xp) to age 36.
 
 <h3 id="user-content-spells"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#spells">Spells<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
 
-<h3 id="user-content-equipment"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#equipment">Equipment<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3 id="user-content-advancement-log"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#advancement-log">Advancement log<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><!--EndFragment-->
+<h3 id="user-content-equipment"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#equipment">Equipment<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3 id="user-content-advancement-log"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#advancement-log">Advancement log<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
+
+Early childhood, 5 years Later life, 15 years apprenticeship (120 xp in Abilities, 120 levels of spells, 120 xp in Arts).
+Nine years post-gauntlet training to age 34: 270 xp, split as: 150 to Abilities, 70 to Arts, 50 to spells.
+Virtues: Also 50 Ability xp from Well-Travelled, 5 from  buying a Supernatural virtue, and 25 from an Affinity.
+One year lab work to age 35: 2 seasons to gain a longevity ritual of 50 levels. One season to attune a Talisman, a harp, one to prepare it for initial enchantment (8 pawns of vis).
+Late addition: One year of Spell Mastery practice (30 xp) to age 36.
+
+<!--EndFragment-->
 </body>
 </html>
