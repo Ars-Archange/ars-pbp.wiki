@@ -60,7 +60,7 @@
 | Finesse | Rego Craft Magic | 94 (141) | - | 7+2 | - | - |
 | Folk Ken | Preasants | 5 | - | 1 | - | - |
 | Guile | Body Language | 5 | - | 1 | - | - |
-| House of Merineta Lore | Path of Arcadia | 30 | - | 1 | - | - |
+| House of Merineta Lore | Path of Arcadia | 30 | - | 3 | - | - |
 | Leadership | Covefolk | 15 | - | 2 | - | - |
 | Music | Singing | 5 | - | 1 | - | - |
 | Magic Theory | Rego | 75 | - | 5 | - | - |
