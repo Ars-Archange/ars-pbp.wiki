@@ -1,6 +1,6 @@
 # Wise Owl
 
-![](https://ibb.co/y6jXY9z)
+![](https://i.postimg.cc/x1SMWdJy/Zwergohreulen-1.jpg)
 
 Familiar to [[Lucas ex Jerbiton]]
 
