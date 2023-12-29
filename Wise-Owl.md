@@ -8,19 +8,19 @@ Player:
 
 **Magic Might**: 26 
 
-**Characteristics**: 
+**Characteristics**: Int +1, Per +2, Str -7, Sta +1, Prs 0, Com -1, Dex +1, Qik +5
 
-**Size**: 
+**Size**: -4
 
 **Season**: Summer
 
 **Confidence**: 1 (3)
 
+**Basic Qualities**: Accomplished Flyer, Ambush Predator, Sharp Ears, Pursuit Predator
+
 **Virtues**:
 
 **Flaws**:
-
-## Basic Qualities
 
 ## Magical Qualities
 
