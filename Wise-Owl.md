@@ -51,3 +51,7 @@ Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 **Vis**: 
 
 ### Background
+
+To be expanded
+
+Based on the Wise Owl of the Forest found in RoP:M with a bit more of a stealthy feel, capable of observing as a chameleon, and globally aware of what's going on in the forest.
