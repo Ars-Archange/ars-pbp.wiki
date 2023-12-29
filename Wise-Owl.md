@@ -1,6 +1,6 @@
-# Mistral d'Azur (The Blue Dragon)
+# Wise Owl
 
-Familiar to [[Savaric ex Tytalus]]
+Familiar to [[Lucas ex Jerbiton]]
 
 Player: 
 
