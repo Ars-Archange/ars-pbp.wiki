@@ -14,4 +14,4 @@ Notes and more below?
 
 ### Unfinished
 
-
+* [[Wise Owl]] A familiar for Lucas
