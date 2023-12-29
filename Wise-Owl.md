@@ -1,4 +1,5 @@
 # Wise Owl
+
 ![](https://ibb.co/y6jXY9z)
 
 Familiar to [[Lucas ex Jerbiton]]
