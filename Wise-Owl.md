@@ -8,7 +8,7 @@ Player:
 
 **Magic Might**: 26 
 
-**Characteristics**: Int +1, Per +2, Str -7, Sta +1, Prs 0, Com -1, Dex +1, Qik +5
+**Characteristics**: Int +1, Per +3, Str -7, Sta +1, Prs 0, Com -1, Dex +1, Qik +5
 
 **Size**: -4
 
@@ -34,10 +34,11 @@ Power | Cost
 **Reputations**: TBD
 
 ## Combat
+Claws:
 
 **Soak**: 
 
-**Fatigue Levels**: 
+**Fatigue Levels**: +1
 
 **Wound Penalties**: 
 
@@ -45,6 +46,18 @@ Power | Cost
 
 Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 -- | -- | -- | -- | -- | -- | --
+Athletics | flying | 5 | 75 | 75 | -- | Accomplished Flyer
+Awareness | food | 4 | 50 | 50 | -- | Bird, +3 hearing
+Brawl | claws | 2 | 15 | 15 | -- | Bird
+Hunt | prey | 4 | 50 | 50 | -- | Ambush Predator
+Stealth | stalking prey | 4 | 50 | -- | -- | Ambush Predator
+Survival | forests | 3 | 30 | 30 | -- | Bird
+-- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | --
+
 
 ## Powers
 
