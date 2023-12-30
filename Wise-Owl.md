@@ -20,7 +20,7 @@ Player:
 
 **Virtues**:
 
-**Flaws**:
+**Flaws**: Busybody (Minor), Nocturnal (Minor)
 
 **Magical Qualities**: Magic Animal (Free), Mute (Free), No Hands (Free)
 
