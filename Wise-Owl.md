@@ -22,12 +22,9 @@ Player:
 
 **Flaws**:
 
-## Magical Qualities
+**Magical Qualities**: Magic Animal (Free), Mute (Free), No Hands (Free)
 
-Power | Cost
--- | --
-
-## Magical Inferiorities
+**Magical Inferiorities**:
 
 **Personality Traits**: 
 
