@@ -37,35 +37,35 @@
 
 ###  Abilities
 
-|Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
+|Ability|Speciality|Start XP|Game XP|Total|Score|Comment|
 |---|---|---|---|---|---|---|
-| Occitan | Provençal | native |  | 5 | - | - |
-| Hebrew | slang | 50 | - | 4 | - | - |
-| Latin | classical usage | 17 | - | 2 | - | - |
-| Animal Handling | dogs | 5 | - | 1 | - | - |
-| Area Lore - Narbonnais | nobility | 3 | - | 30 | - | - |
-| Area Lore - Arelat | urban areas | 2 | - | 17 | - | - |
-| Athletics | climbing | 3 | - | 30 | - | - |
-| Awareness | urban | 3 | - | 30 | - | - |
-| Bargain | favors | 2 | - | 21 | - | - |
-| Brawl | knife | 4 | - | 50 | - | - |
-| Carouse | game of chances | 2 | - | 15 | - | - |
-| Charm | commoners | 1 | - | 5 | - | - |
-| Church Lore | personalities | 1 | - | 5 | - | - |
-| Etiquette | nobles | 2 | - | 15 | - | - |
-| Folk Ken | commoners | 3 | - | 30 | - | - |
-| Guile | lying to authority | 5 | - | 75 | - | - |
-| Infernal Lore | demons | 0 | - | 1 | - | - |
-| Intrigue | rumormongering | 4 | - | 52 | - | - |
-| Judaic Lore | folklore | 1 | - | 5 | - | - |
-| Leadership | intimidation | 1 | - | 5 | - | - |
-| Legerdemain | filching | 4 | - | 50 | - | - |
-| Magic Lore | creatures | 1 | - | 5 | - | - |
-| Order of Hermes Lore | personalities | 1 | - | 5 | - | - |
-| Ride | speed | 1 | - | 5 | - | - |
-| Stealth | shadowing | 4 | - | 50 | - | - |
-| Survival | mountains | 1 | - | 5 | - | - |
-| Swim | underwater | 1 | - | 5 | - | - |
+| Occitan | Provençal | native | 0 | 75 | 5 | - |
+| Hebrew | slang | 50 | 0 | 50 | 4 | - |
+| Latin | classical usage | 0 | 17 | 17 | 2 | - |
+| Animal Handling | dogs | 5 | - | 5 | 1 | - |
+| Area Lore - Narbonnais | nobility | 30 | - | 30 | 3 | - |
+| Area Lore - Arelat | urban areas | 10 | - | 10 | 1 | - |
+| Athletics | climbing | 30 | - | 30 | 3 | - |
+| Awareness | urban | 30 | - | 30 | 3 | - |
+| Bargain | favors | 15 | 2 | 17 | 2 | - |
+| Brawl | knife | 50 | - | 50 | 4 | - |
+| Carouse | game of chances | 15 | - | 15 | 2 | - |
+| Charm | commoners | 5 | - | 5 | 1 | - |
+| Church Lore | personalities | 5 | - | 5 | 1 | - |
+| Etiquette | nobles | 15 | - | 15 | 2 | - |
+| Folk Ken | commoners | 30 | - | 30 | 3 | - |
+| Guile | lying to authority | 75 | - | 75 | 5 | - |
+| Infernal Lore | demons | 0 | 1 | 1 | 0 | - |
+| Intrigue | rumormongering | 50 | 4 | 54 | 4 | - |
+| Judaic Lore | folklore | 0 | 5 | 5 | 1 | - |
+| Leadership | intimidation | 5 | - | 5 | 1 | - |
+| Legerdemain | filching | 50 | - | 50 | 4 | - |
+| Magic Lore | creatures | 5 | - | 5 | 1 | - |
+| Order of Hermes Lore | personalities | 5 | - | 5 | 1 | - |
+| Ride | speed | 5 | - | 5 | 1 | - |
+| Stealth | shadowing | 50 | - | 50 | 4 | - |
+| Survival | mountains | 5 | - | 5 | 1 | - |
+| Swim | underwater | 5 | - | 5 | 1 | - |
 
 
 ###  Magical Items
