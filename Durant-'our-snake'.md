@@ -98,6 +98,6 @@ His personal fortune is not tied to the covenant, however, it is tied to his per
 
 ### Agents
 
-|Name|Location|Social Status|Modifiers|Resources|Resistance Strength|Agency Points|Relationship with Durant|Bond Score|
-|---|---|---|---|---|---|---|---|---|
-|Estève|Montpellier|Town Magistrate (Minor)|Dependant|Underlings|+1|---|---|---|
+|Name|Location|Social Status|Modifiers|Resources|Resistance Strength|Agency Points|Relationship with Durant|Bond Score|Comments|
+|---|---|---|---|---|---|---|---|---|---|
+|Estève|Montpellier|Town Magistrate (Minor)|Dependant|Underlings|+1|2|Loyal|---|Recruitment underway|
