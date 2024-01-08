@@ -8,7 +8,7 @@ Player:
 
 **Magic Might**: 26 
 
-**Characteristics**: Int +3, Per +3, Str -7, Sta +1, Prs +1, Com -1, Dex +1, Qik +5
+**Characteristics**: Int +2, Per +4, Str -7, Sta +1, Prs +1, Com -1, Dex +1, Qik +5
 
 **Size**: -4
 
