@@ -26,7 +26,7 @@ Player:
 
 **Magical Inferiorities**: Magical Friend (Minor)
 
-**Personality Traits**: 
+**Personality Traits**: Owl +3*
 
 **Reputations**: TBD
 
