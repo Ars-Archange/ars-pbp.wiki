@@ -18,7 +18,7 @@ Player:
 
 **Basic Qualities**: Accomplished Flyer, Ambush Predator, Sharp Ears, Pursuit Predator, Magic Animal (Free), Mute (Free), No Hands (Free)
 
-**Virtues**: Improved Characteristics (x2)
+**Virtues**: Improved Characteristics x2 (Minor)
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
