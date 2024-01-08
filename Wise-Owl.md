@@ -66,6 +66,12 @@ Survival | forests | 3 | 30 | 30 | -- | Bird
 
 ## Powers
 
+**Greater Power**
+
+_Converse with Plant and Tree (3 MP)_, InHe 25, Init Qik-3, 
+
+25 points left
+
 **Vis**: 
 
 ### Background
