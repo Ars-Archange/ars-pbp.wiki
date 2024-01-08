@@ -31,13 +31,13 @@ Player:
 **Reputations**: TBD
 
 ## Combat
-Claws:
+Claws: Init +4, Atk +6, Dfn +11, Dam -5
 
-**Soak**: 
+**Soak**: +1
 
 **Fatigue Levels**: +1
 
-**Wound Penalties**: 
+**Wound Penalties**: Light (1), Medium (2), Heavy (3), Incapacitated (4), Dead (5+)
 
 ## Abilities
 
@@ -54,7 +54,6 @@ Survival | forests | 3 | 30 | 30 | -- | Bird
 -- | -- | -- | -- | -- | -- | --
 -- | -- | -- | -- | -- | -- | --
 -- | -- | -- | -- | -- | -- | --
-
 
 ## Powers
 
