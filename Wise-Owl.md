@@ -22,10 +22,10 @@ Player:
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
-24 points left
-**Magical Qualities**: Gift of Speech (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Animal Ken (Minor)
+21 points left
+**Magical Qualities**: Major Virtue: Ways of the Forest (Major), Gift of Speech (Minor), Minor Virtue: Animal Ken (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory(Minor)
 
-**Magical Inferiorities**: Magical Friend (Minor)
+**Magical Inferiorities**: Magical Friend (Minor), Suspectible to Deprivation (Minor)
 
 **Personality Traits**: Owl +3*
 
@@ -44,11 +44,18 @@ Claws: Init +4, Atk +6, Dfn +11, Dam -5
 
 Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 -- | -- | -- | -- | -- | -- | --
-Animal Ken | birds | 1 | 5 | 5 | -- | --
+Animal Ken | forest animals | 1 | 5 | 5 | -- | --
+Area Lore TBD | woods | -- | -- | -- | -- | --
 Athletics | flying | 5 | 75 | 75 | -- | Accomplished Flyer
 Awareness | food | 4 | 50 | 50 | -- | Bird, +3 hearing
+Bargain | -- | -- | -- | -- | -- | --
 Brawl | claws | 2 | 15 | 15 | -- | Bird
+Charm | -- | -- | -- | -- | -- | --
+Faerie Lore | -- | -- | -- | -- | -- | --
+Folk Ken | -- | -- | -- | -- | -- | --
 Hunt | prey | 4 | 50 | 50 | -- | Ambush Predator
+Magic Lore | -- | -- | -- | -- | -- | --
+Penetration | -- | -- | -- | -- | -- | --
 Stealth | stalking prey | 4 | 50 | -- | -- | Ambush Predator
 Survival | forests | 3 | 30 | 30 | -- | Bird
 -- | -- | -- | -- | -- | -- | --
