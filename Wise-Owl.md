@@ -8,7 +8,7 @@ Player:
 
 **Magic Might**: 26 
 
-**Characteristics**: Int +1, Per +3, Str -7, Sta +1, Prs 0, Com -1, Dex +1, Qik +5
+**Characteristics**: Int +3, Per +3, Str -7, Sta +1, Prs +1, Com -1, Dex +1, Qik +5
 
 **Size**: -4
 
@@ -18,13 +18,13 @@ Player:
 
 **Basic Qualities**: Accomplished Flyer, Ambush Predator, Sharp Ears, Pursuit Predator
 
-**Virtues**:
+**Virtues**: Improved Characteristics (x2)
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
 **Magical Qualities**: Magic Animal (Free), Mute (Free), No Hands (Free)
 
-**Magical Inferiorities**:
+**Magical Inferiorities**: Magical Friend (Minor)
 
 **Personality Traits**: 
 
