@@ -16,13 +16,13 @@ Player:
 
 **Confidence**: 1 (3)
 
-**Basic Qualities**: Accomplished Flyer, Ambush Predator, Sharp Ears, Pursuit Predator
+**Basic Qualities**: Accomplished Flyer, Ambush Predator, Sharp Ears, Pursuit Predator, Magic Animal (Free), Mute (Free), No Hands (Free)
 
 **Virtues**: Improved Characteristics (x2)
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
-**Magical Qualities**: Magic Animal (Free), Mute (Free), No Hands (Free)
+**Magical Qualities**: 
 
 **Magical Inferiorities**: Magical Friend (Minor)
 
