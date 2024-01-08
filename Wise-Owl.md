@@ -22,8 +22,8 @@ Player:
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
-21 points left
-**Magical Qualities**: Major Virtue: Ways of the Forest (Major), Gift of Speech (Minor), Minor Virtue: Animal Ken (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory(Minor)
+18 points left
+**Magical Qualities**: Greater Power (Major) x1, Major Virtue: Ways of the Forest (Major), Gift of Speech (Minor), Minor Virtue: Animal Ken (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory(Minor)
 
 **Magical Inferiorities**: Magical Friend (Minor), Suspectible to Deprivation (Minor)
 
