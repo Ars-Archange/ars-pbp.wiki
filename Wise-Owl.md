@@ -22,8 +22,7 @@ Player:
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
-18 points left
-**Magical Qualities**: Greater Power (Major) x1, Major Virtue: Ways of the Forest (Major), Gift of Speech (Minor), Minor Virtue: Animal Ken (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory(Minor)
+**Magical Qualities**: Greater Power (Major) x1, Major Virtue: Ways of the Forest (Major), Gift of Speech (Minor), Minor Virtue: Animal Ken (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory(Minor), Personal Power (Minor) x1, 17 points left
 
 **Magical Inferiorities**: Magical Friend (Minor), Suspectible to Deprivation (Minor)
 
@@ -76,6 +75,15 @@ Any creature that makes eye contact with the Owl is unable to move and may only 
 ReMe(An) 15 (Base 5, +1 Eye, +1 Conc)
 
 _Sight of the Transparent Motive (1 MP)_, Init Qik-1: See AM5 148.
+
+**Personal Power**
+
+_Invisibility of the Standing Owl (1 MP)_, Init Qik-2:
+R: Per, D: Conc, T: Ind
+The owl becomes invisible, but the spell is broken if he moves (aside from breathing and shifting slightly in place). He still casts a shadow.
+(Base 4, +1 Conc)
+
+20 points left
 
 **Vis**: 6 pawns of Intellego in its wings.
 
