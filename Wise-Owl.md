@@ -69,10 +69,12 @@ Survival | forests | 3 | 30 | 30 | -- | Bird
 **Greater Power**
 
 _Converse with Plant and Tree (3 MP)_, Init Qik-3: See AM5 136
+
 _Immobilize Prey (2 MP)_, Init Qik-2:
 R: Eye, D: Conc, T: Ind
 Any creature that makes eye contact with the Owl is unable to move and may only make small whining or moaning sounds. The target may move only if he successfully makes a Strength roll against an Ease Factor of 9.
 ReMe(An) 15 (Base 5, +1 Eye, +1 Conc)
+
 _Sight of the Transparent Motive (1 MP)_, Init Qik-1: See AM5 148.
 
 **Vis**: 6 pawns of Intellego in its wings.
