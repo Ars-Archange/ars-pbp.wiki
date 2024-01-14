@@ -31,7 +31,7 @@ Player:
 **Reputations**: TBD
 
 ## Combat
-Claws: Init +4, Atk +6, Dfn +11, Dam -5
+Claws: Init +4, Atk +8, Dfn +13, Dam -5
 
 **Soak**: +1
 
@@ -43,19 +43,19 @@ Claws: Init +4, Atk +6, Dfn +11, Dam -5
 
 Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 -- | -- | -- | -- | -- | -- | --
-Animal Ken | forest animals | 1 | 5 | 5 | -- | 5 from Virtue
-Area Lore TBD | woods | -- | -- | -- | -- | --
+Animal Ken | forest animals | 4 | 50 | 50 | -- | 5 from Virtue
+Area Lore TBD | woods | 1 | 5 | 5 | -- | --
 Athletics | flying | 5 | 75 | 75 | -- | Accomplished Flyer
-Awareness | food | 4 | 50 | 50 | -- | Bird, +3 hearing
-Bargain | -- | -- | -- | -- | -- | --
-Brawl | claws | 2 | 15 | 15 | -- | Bird
-Charm | -- | -- | -- | -- | -- | --
-Faerie Lore | -- | -- | -- | -- | -- | --
-Folk Ken | -- | -- | -- | -- | -- | --
+Awareness | food | 5 | 75 | 75 | -- | Bird, +3 hearing
+Bargain | 1 | 5 | 5 | -- | -- | --
+Brawl | claws | 4 | 50 | 50 | -- | Bird
+Charm | TBD | 1 | 5 | 5 | -- | --
+Faerie Lore | woods | 1 | 5 | 5 | -- | --
+Folk Ken | 1 | 5 | 5 | -- | -- | --
 Hunt | prey | 4 | 50 | 50 | -- | Ambush Predator
-Magic Lore | -- | -- | -- | -- | -- | --
-Penetration | -- | -- | -- | -- | -- | --
-Second Sight | illusions | 1 | 5 | 5 | -- | 5 from Virtue
+Magic Lore | beasts | 2 | 15 | 15 | -- | --
+Penetration | Mentem | 2 | 15 | 15 | -- | --
+Second Sight | illusions | 4 | 50 | 50 | -- | 5 from Virtue
 Stealth | stalking prey | 4 | 50 | 50 | -- | Ambush Predator
 Survival | forests | 3 | 30 | 30 | -- | Bird
 -- | -- | -- | -- | -- | -- | --
@@ -63,6 +63,8 @@ Survival | forests | 3 | 30 | 30 | -- | Bird
 -- | -- | -- | -- | -- | -- | --
 -- | -- | -- | -- | -- | -- | --
 -- | -- | -- | -- | -- | -- | --
+
+155 XP left
 
 ## Powers
 
