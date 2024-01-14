@@ -22,7 +22,7 @@ Player:
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
-**Magical Qualities**: Greater Power (Major) x1, Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Gift of Speech (Minor), Minor Virtue: Animal Ken (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Personal Power (Minor) x1, 14 points left
+**Magical Qualities**: Greater Power (Major) x1, Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Gift of Speech (Minor), Minor Virtue: Animal Ken (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Minor Virtue: See in Darkness (Minor), Personal Power (Minor) x1, 13 points left
 
 **Magical Inferiorities**: Magical Friend (Minor), Suspectible to Deprivation (Minor)
 
@@ -81,15 +81,18 @@ _Sight of the Transparent Motive (1 MP)_, Init Qik-1: See AM5 148.
 
 _Converse with Plant and Tree (5 MP)_, Init Qik-10: See AM5 136
 
-_Heart of the Lion (3 MP)_, Init Qik-6: See HoH:S 37
+_Courage of the Owl (4 MP)_, Init Qik-8:
+R: Voice, D: Sun, T: Ind
+Instill a person with indomitable courage, increasing his Brave Personality Trait by +3. This may, but does not always, lead to acts of recklessness.
+(Base 4, +2 Voice, +2 Sun)
 
-10 points left
+5 points left
 
 **Personal Power**
 
 _Invisibility of the Standing Owl (1 MP)_, Init Qik-2:
 R: Per, D: Conc, T: Ind
-The owl becomes invisible, but the spell is broken if he moves (aside from breathing and shifting slightly in place). He still casts a shadow.
+The owl becomes invisible, but the spell is broken if it moves (aside from breathing and shifting slightly in place). The owl still casts a shadow.
 (Base 4, +1 Conc)
 
 20 points left
