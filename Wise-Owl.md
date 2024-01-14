@@ -22,7 +22,7 @@ Player:
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
-**Magical Qualities**: Greater Power (Major) x1, Major Virtue: Ways of the Forest (Major), Gift of Speech (Minor), Minor Virtue: Animal Ken (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory(Minor), Personal Power (Minor) x1, 17 points left
+**Magical Qualities**: Greater Power (Major) x1, Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Gift of Speech (Minor), Minor Virtue: Animal Ken (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Personal Power (Minor) x1, 14 points left
 
 **Magical Inferiorities**: Magical Friend (Minor), Suspectible to Deprivation (Minor)
 
@@ -43,7 +43,7 @@ Claws: Init +4, Atk +6, Dfn +11, Dam -5
 
 Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 -- | -- | -- | -- | -- | -- | --
-Animal Ken | forest animals | 1 | 5 | 5 | -- | --
+Animal Ken | forest animals | 1 | 5 | 5 | -- | 5 from Virtue
 Area Lore TBD | woods | -- | -- | -- | -- | --
 Athletics | flying | 5 | 75 | 75 | -- | Accomplished Flyer
 Awareness | food | 4 | 50 | 50 | -- | Bird, +3 hearing
@@ -55,7 +55,8 @@ Folk Ken | -- | -- | -- | -- | -- | --
 Hunt | prey | 4 | 50 | 50 | -- | Ambush Predator
 Magic Lore | -- | -- | -- | -- | -- | --
 Penetration | -- | -- | -- | -- | -- | --
-Stealth | stalking prey | 4 | 50 | -- | -- | Ambush Predator
+Second Sight | illusions | 1 | 5 | 5 | -- | 5 from Virtue
+Stealth | stalking prey | 4 | 50 | 50 | -- | Ambush Predator
 Survival | forests | 3 | 30 | 30 | -- | Bird
 -- | -- | -- | -- | -- | -- | --
 -- | -- | -- | -- | -- | -- | --
@@ -67,14 +68,22 @@ Survival | forests | 3 | 30 | 30 | -- | Bird
 
 **Greater Power**
 
-_Converse with Plant and Tree (3 MP)_, Init Qik-3: See AM5 136
-
 _Immobilize Prey (2 MP)_, Init Qik-2:
 R: Eye, D: Conc, T: Ind
 Any creature that makes eye contact with the Owl is unable to move and may only make small whining or moaning sounds. The target may move only if he successfully makes a Strength roll against an Ease Factor of 9.
-ReMe(An) 15 (Base 5, +1 Eye, +1 Conc)
+ReCo(An) 20 (Base 5, +1 Eye, +1 Conc, +1 requisite)
 
 _Sight of the Transparent Motive (1 MP)_, Init Qik-1: See AM5 148.
+
+20 points left
+
+**Lesser Power**
+
+_Converse with Plant and Tree (5 MP)_, Init Qik-10: See AM5 136
+
+_Heart of the Lion (3 MP)_, Init Qik-6: See HoH:S 37
+
+10 points left
 
 **Personal Power**
 
