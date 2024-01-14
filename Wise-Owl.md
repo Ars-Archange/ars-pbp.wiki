@@ -31,7 +31,7 @@ Player:
 **Reputations**: TBD
 
 ## Combat
-Claws: Init +4, Atk +8, Dfn +13, Dam -5
+Claws: Init +4, Atk +9, Dfn +14, Dam -5
 
 **Soak**: +1
 
@@ -48,7 +48,7 @@ Area Lore - Comté de Toulouse | woods | 1 | 5 | 5 | -- | --
 Athletics | flying | 5 | 75 | 75 | -- | Accomplished Flyer
 Awareness | food | 5 | 75 | 75 | -- | Bird, +3 hearing
 Bargain | small talk | 1 | 5 | 5 | -- | --
-Brawl | claws | 4 | 50 | 50 | -- | Bird
+Brawl | claws | 5 | 75 | 75 | -- | Bird
 Charm | travelers | 1 | 5 | 5 | -- | --
 Faerie Lore | woods | 1 | 5 | 5 | -- | --
 Folk Ken | travelers | 1 | 5 | 5 | -- | --
@@ -64,7 +64,7 @@ Survival | forests | 3 | 30 | 30 | -- | Bird
 -- | -- | -- | -- | -- | -- | --
 -- | -- | -- | -- | -- | -- | --
 
-155 XP left
+130 XP left
 
 ## Powers
 
@@ -75,20 +75,26 @@ R: Eye, D: Conc, T: Ind
 Any creature that makes eye contact with the Owl is unable to move and may only make small whining or moaning sounds. The target may move only if he successfully makes a Strength roll against an Ease Factor of 9.
 ReCo(An) 20 (Base 5, +1 Eye, +1 Conc, +1 requisite)
 
-_Sight of the Transparent Motive (1 MP)_, Init Qik-1: See AM5 148.
+_Sight of the Transparent Motive (1 MP)_, Init Qik-1:
+R: Eye, D: Mom, T: Ind
+Detects the general motive most powerfully influencing the target at the moment. General motives are such things as fear, anger, and greed, not specific things like the desire to look good before one’s superiors.
+(Base 5, +1 Eye)
 
 20 points left
 
 **Lesser Power**
 
-_Converse with Plant and Tree (5 MP)_, Init Qik-10: See AM5 136
+_Converse with Plant and Tree (5 MP)_, Init Qik-10:
+R: Touch, D: Conc, T: Ind
+You can speak with a plant for one conversation. The level of conversation depends on the type of plants; longer-lived and more noble plants have more to say. A single question and response takes ten to thirty minutes, with slower-growing plants speaking more slowly. Typically, plants can talk about the soil and about other plants around them, but have limited awareness of more momentary events, such as the passing of animals or people, unless that passing has a direct bearing on the plant (for example, a person cut its trunk). News can spread quickly through a forest when it has to, called from tree to tree on the wind. Bystanders cannot understand your conversation.
+(Base 15, +1 Touch, +1 Concentration)
 
-_Courage of the Owl (4 MP)_, Init Qik-8:
-R: Voice, D: Sun, T: Ind
+_Courage of the Owl (5 MP)_, Init Qik-10:
+R: Sight, D: Sun, T: Ind
 Instill a person with indomitable courage, increasing his Brave Personality Trait by +3. This may, but does not always, lead to acts of recklessness.
 (Base 4, +2 Voice, +2 Sun)
 
-5 points left
+0 points left
 
 **Personal Power**
 
