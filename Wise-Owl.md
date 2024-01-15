@@ -22,7 +22,7 @@ Player:
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
-**Magical Qualities**: Greater Power (Major) x1, Improved Soak (Minor), Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Gift of Speech (Minor), Minor Virtue: Animal Ken (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Minor Virtue: See in Darkness (Minor), Personal Power (Minor) x1, 12 points left
+**Magical Qualities**: Gift of Speech (Minor), Greater Power (Major) x1, Improved Soak (Minor), Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Minor Virtue: Animal Ken (Minor), Minor Virtue: Clear Thinker (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Minor Virtue: See in Darkness (Minor), Personal Power (Minor) x1, Ritual Power (Major) x1, 8 points left
 
 **Magical Inferiorities**: Magical Friend (Minor), Suspectible to Deprivation (Minor)
 
@@ -44,18 +44,18 @@ Claws: Init +4, Atk +9, Dfn +14, Dam -5
 Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 -- | -- | -- | -- | -- | -- | --
 Animal Ken | forest animals | 4 | 50 | 50 | -- | 5 from Virtue
-Area Lore - Comté de Toulouse | woods | 1 | 5 | 5 | -- | --
+Area Lore - Comté de Toulouse | woods | 2 | 15 | 15 | -- | --
 Athletics | flying | 5 | 75 | 75 | -- | Accomplished Flyer
 Awareness | food | 5 | 75 | 75 | -- | Bird, +3 hearing
 Bargain | small talk | 1 | 5 | 5 | -- | --
 Brawl | claws | 5 | 75 | 75 | -- | Bird
 Charm | travelers | 1 | 5 | 5 | -- | --
-Faerie Lore | woods | 1 | 5 | 5 | -- | --
+Faerie Lore | woods | 2 | 15 | 15 | -- | --
 Folk Ken | travelers | 1 | 5 | 5 | -- | --
 Hunt | prey | 4 | 50 | 50 | -- | Ambush Predator
 Magic Lore | beasts | 2 | 15 | 15 | -- | --
 Penetration | Mentem | 2 | 15 | 15 | -- | --
-Second Sight | illusions | 4 | 50 | 50 | -- | 5 from Virtue
+Second Sight | illusions | 5 | 75 | 75 | -- | 5 from Virtue
 Stealth | stalking prey | 4 | 50 | 50 | -- | Ambush Predator
 Survival | forests | 3 | 30 | 30 | -- | Bird
 -- | -- | -- | -- | -- | -- | --
@@ -64,7 +64,7 @@ Survival | forests | 3 | 30 | 30 | -- | Bird
 -- | -- | -- | -- | -- | -- | --
 -- | -- | -- | -- | -- | -- | --
 
-130 XP left
+85 XP left
 
 ## Powers
 
@@ -104,6 +104,14 @@ The owl becomes invisible, but the spell is broken if it moves (aside from breat
 (Base 4, +1 Conc)
 
 20 points left
+
+**Ritual Power**
+
+_Grant Clear Thinker (5 MP)_, Init Qik-10:
+R: Touch, D: Mom, T: Ind, Ritual
+Imposes the Clear Thinker Minor Virtue upon a target. The owl can decide to bestow the Virtue permanently or temporarily. If permanent, the power is a 
+ritual-like power and costs points from the creature’s Might score as well as Might pool (see Ritual Power, above). If temporary, the Might points spent on this power are only recovered when its effects are withdrawn. Might Score is recovered at
+
 
 **Vis**: 6 pawns of Intellego in its wings.
 
