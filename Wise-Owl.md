@@ -110,8 +110,7 @@ The owl becomes invisible, but the spell is broken if it moves (aside from breat
 _Grant Clear Thinker (5 MP)_, Init Qik-10:
 R: Touch, D: Mom, T: Ind, Ritual
 Imposes the Clear Thinker Minor Virtue upon a target. The owl can decide to bestow the Virtue permanently or temporarily. If permanent, the power is a 
-ritual-like power and costs points from the creature’s Might score as well as Might pool (see Ritual Power, above). If temporary, the Might points spent on this power are only recovered when its effects are withdrawn. Might Score is recovered at
-
+ritual-like power and costs points from the creature’s Might score as well as Might pool (see Ritual Power, above). If temporary, the Might points spent on this power are only recovered when its effects are withdrawn. Might Score is recovered at a rate of 1 point per season spent in a magic aura, 2 if that magic aura is in the woods.
 
 **Vis**: 6 pawns of Intellego in its wings.
 
