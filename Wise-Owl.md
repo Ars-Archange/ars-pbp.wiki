@@ -103,7 +103,12 @@ R: Per, D: Conc, T: Ind
 The owl becomes invisible, but the spell is broken if it moves (aside from breathing and shifting slightly in place). The owl still casts a shadow.
 (Base 4, +1 Conc)
 
-20 points left
+_Athene noctua (2 MP)_, Init Qik-4:
+R: Per, D: Sun, T: Ind
+This spell allows the Wise Owl to become a Little Owl. Size is reduced by 2, to -6, with corresponding increase of Quickness by 2, and reduction in Strength by 4. Wise Owl uses this to be less threatening.
+(Base 4, +2 Sun)
+
+10 points left
 
 **Ritual Power**
 
