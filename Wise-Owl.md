@@ -22,7 +22,7 @@ Player:
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
-**Magical Qualities**: Gift of Speech (Minor), Greater Power (Major) x1, Improved Soak (Minor), Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Minor Virtue: Animal Ken (Minor), Minor Virtue: Clear Thinker (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Minor Virtue: See in Darkness (Minor), Personal Power (Minor) x1, Ritual Power (Major) x1, 8 points left
+**Magical Qualities**: Gift of Speech (Minor), Greater Power (Major) x1, Magical Meditation (Major), Improved Soak (Minor), Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Minor Virtue: Animal Ken (Minor), Minor Virtue: Clear Thinker (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Minor Virtue: See in Darkness (Minor), Minor Virtue: Unaffected by the Gift (Minor), Personal Power (Minor) x1, Ritual Power (Major) x1, 4 points left
 
 **Magical Inferiorities**: Magical Friend (Minor), Suspectible to Deprivation (Minor)
 
@@ -54,17 +54,17 @@ Faerie Lore | woods | 2 | 15 | 15 | -- | --
 Folk Ken | travelers | 1 | 5 | 5 | -- | --
 Hunt | prey | 4 | 50 | 50 | -- | Ambush Predator
 Magic Lore | beasts | 2 | 15 | 15 | -- | --
-Penetration | Mentem | 2 | 15 | 15 | -- | --
-Second Sight | illusions | 5 | 75 | 75 | -- | 5 from Virtue
+Magical Meditation | TBD | 3 | 30 | 30 | -- | 5 from Virtue
+Penetration | Mentem | 3 | 30 | 30 | -- | --
+Second Sight | illusions | 6 | 105 | 105 | -- | 5 from Virtue
 Stealth | stalking prey | 4 | 50 | 50 | -- | Ambush Predator
 Survival | forests | 3 | 30 | 30 | -- | Bird
 -- | -- | -- | -- | -- | -- | --
 -- | -- | -- | -- | -- | -- | --
 -- | -- | -- | -- | -- | -- | --
 -- | -- | -- | -- | -- | -- | --
--- | -- | -- | -- | -- | -- | --
 
-85 XP left
+15 XP left
 
 ## Powers
 
