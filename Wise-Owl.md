@@ -22,7 +22,7 @@ Player:
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
-**Magical Qualities**: Gift of Speech (Minor), Greater Power (Major) x1, Magical Meditation (Major), Improved Soak (Minor), Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Minor Virtue: Animal Ken (Minor), Minor Virtue: Clear Thinker (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Minor Virtue: See in Darkness (Minor), Minor Virtue: Unaffected by the Gift (Minor), Personal Power (Minor) x1, Ritual Power (Major) x1, 4 points left
+**Magical Qualities**: Gift of Speech (Minor), Greater Power (Major) x2, Magical Meditation (Major), Improved Soak (Minor), Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Minor Virtue: Animal Ken (Minor), Minor Virtue: Clear Thinker (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Minor Virtue: See in Darkness (Minor), Minor Virtue: Unaffected by the Gift (Minor), Personal Power (Minor) x1, Ritual Power (Major) x1, 1 points left
 
 **Magical Inferiorities**: Magical Friend (Minor), Suspectible to Deprivation (Minor)
 
@@ -80,7 +80,14 @@ R: Eye, D: Mom, T: Ind
 Detects the general motive most powerfully influencing the target at the moment. General motives are such things as fear, anger, and greed, not specific things like the desire to look good before one’s superiors.
 (Base 5, +1 Eye)
 
-20 points left
+_To See as the other birds see (4 MP)_, Init Qik-4
+R: Sight, D: Conc, T: Group
+
+The wise owl mostly uses this power on a group of birds to recon the forest, hence the name, however it may be used on any animal group. This power allows the owl to read the thoughts of an animal, and give it directions. The owl may indirectly sense the animals’s location, using the group as a spy. The owl’s perceptions are filtered through the minds of the animals, so they focus on those stimuli that the animal finds most vivid. Dogs find smell vivid, so the owl’s perceptions, when using a dog, will focus on odiferous substances. If reading the mind of a magpie, the owl will find that they fixate on reflective surfaces.
+
+In(Re)An 40 (Base 5, +3 Sight, +1 Conc, +2 group, +1 extra effect from requisite)
+
+30 points left
 
 **Lesser Power**
 
