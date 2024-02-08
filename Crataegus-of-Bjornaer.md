@@ -9,7 +9,7 @@
 
 * Warping: 3 (33)
 
-* Confidence : 1 (3)
+* Confidence : 1 (2)
 
 * Personality Traits : Petty -2, Controlling +2, Stubborn +2
 
