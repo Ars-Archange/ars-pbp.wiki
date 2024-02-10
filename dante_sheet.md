@@ -328,4 +328,4 @@ Age 46 season 4 Corpus 1 Ql 13 lvl 30
 
 Age 47 season 5 Corpus 2 Ql 13 lvl 60
 
-Age 48 9 exp Music 5 exp Faerie Magic 4 Exp
+Age 47 season 6 9 exp Music 5 exp Faerie Magic 4 Exp
