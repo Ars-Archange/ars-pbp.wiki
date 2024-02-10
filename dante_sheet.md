@@ -56,13 +56,13 @@
 | Cult of Diedne | Members | 5 | - | 1 | - | - |
 | Etiquette | Hermetic | 5 | - | 1 | - | - |
 | Faerie Lore | Occitania | 30 | - | 3 | - | - |
-| Faerie Magic | Fearie Vis | 15 | - | 2 | - | - |
+| Faerie Magic | Fearie Vis | 19 | - | 2 | - | - |
 | Finesse | Rego Craft Magic | 94 (141) | - | 7+2 | - | - |
 | Folk Ken | Preasants | 5 | - | 1 | - | - |
 | Guile | Body Language | 5 | - | 1 | - | - |
 | House of Merineta Lore | Path of Arcadia | 30 | - | 3 | - | - |
 | Leadership | Covefolk | 15 | - | 2 | - | - |
-| Music | Singing | 5 | - | 1 | - | - |
+| Music | Singing | 10 | - | 1 | - | - |
 | Magic Theory | Rego | 75 | - | 5 | - | - |
 | Parma Magica | Teram | 15 | - | 2 | - | - |
 | Penetration | Rego | 30 | - | 3 | - | - |
@@ -328,3 +328,4 @@ Age 46 season 4 Corpus 1 Ql 13 lvl 30
 
 Age 47 season 5 Corpus 2 Ql 13 lvl 60
 
+Age 48 9 exp Music 5 exp Faerie Magic 4 Exp
