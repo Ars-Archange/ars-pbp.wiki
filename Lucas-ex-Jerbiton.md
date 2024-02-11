@@ -141,6 +141,7 @@ Summer 1200: Mentem summa 11
 Autumn 1200: Magic Theory summa 13
 Winter 1200: Mentem summa 11
 Spring 1201: Intellego summa 12
+Summer 1201: Vis hunt 9xp; 1 Me, 6 In, 1 each Area Lore (Provencal Tribunal) and Folk Ken
 
 <!--EndFragment-->
 </body>
