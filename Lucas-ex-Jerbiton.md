@@ -34,16 +34,16 @@
 
 Ability | Speciality | Start XP | Game XP | Score | XP | Comment
 -- | -- | -- | -- | -- | -- | --
-Occitan | Songs | native |   | 5 | - | -
-Area Lore (Montpellier) | Patrons | 15 | -- | 2 | -- | --
-Area Lore (Provencal Tribunal)| Nobles | 15 | -- | 2 | -- | --
+Occitan | Songs | 75 | —- | 5 | 75 | --
+Area Lore (Montpellier) | Patrons | 15 | -- | 2 | 15 | --
+Area Lore (Provencal Tribunal)| Nobles | 15 | 1 | 2 | 16 | --
 Athletics | Running | 5 | -- | 1 | -- | --
 Awareness | Alertness | 5 | -- | 1 | -- | --
 Bargain | Patrons | 15 | -- | 2 | -- | --
 Carouse | Merriment | 5 | -- | 1 | -- | --
 Charm | First Impressions | 15 | -- | 2 | -- | --
 Etiquette | Court | 15 | -- | 2 | -- | --
-Folk Ken | Court | 15 | -- | 2 | -- | --
+Folk Ken | Court | 15 | 1 | 2 | 16 | --
 Guile | Excuses | 5 | -- | 1 | -- | --
 Music | Harp | 30 | -- | 3 | -- | --
 Stealth | Sneak | 15 | -- | 2 | -- | --
@@ -74,7 +74,7 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Art | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
 | Creo |  2 | - | 1 | - | - |
-| Intellego | 15 | 24 | 8 | 39 | - |
+| Intellego | 15 | 30 | 9 |45 | - |
 | Muto |  15 |  | 5 | - | - |
 | Perdo |  10 |  | 4 | - | - |
 | Rego |  15 |  | 5 | - | - |
@@ -85,7 +85,7 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Herbam |  1 |  | 1 | - | - |
 | Ignem |  3 |  | 2 | - | - |
 | Imaginem |  55 |  | 10 | - | - |
-| Mentem |  55 | 22 | 11 | 77 | - |
+| Mentem |  55 | 23 | 12 | 78 | - |
 | Terram |  2 |  | 1 | - | - |
 | Vim |  5 |  | 2 | - | - |
 
