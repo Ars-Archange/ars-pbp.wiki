@@ -50,6 +50,7 @@ Awareness | food | 5 | 75 | 75 | -- | Bird, +3 hearing
 Bargain | small talk | 1 | 5 | 5 | -- | --
 Brawl | claws | 5 | 75 | 75 | -- | Bird
 Charm | travelers | 1 | 5 | 5 | -- | --
+Concentration | powers | 2 | 15 | 15 | -- | --
 Faerie Lore | woods | 2 | 15 | 15 | -- | --
 Folk Ken | travelers | 1 | 5 | 5 | -- | --
 Hunt | prey | 4 | 50 | 50 | -- | Ambush Predator
@@ -60,11 +61,6 @@ Second Sight | illusions | 6 | 105 | 105 | -- | 5 from Virtue
 Stealth | stalking prey | 4 | 50 | 50 | -- | Ambush Predator
 Survival | forests | 3 | 30 | 30 | -- | Bird
 -- | -- | -- | -- | -- | -- | --
--- | -- | -- | -- | -- | -- | --
--- | -- | -- | -- | -- | -- | --
--- | -- | -- | -- | -- | -- | --
-
-15 XP left
 
 ## Powers
 
