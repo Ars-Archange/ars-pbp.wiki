@@ -6,7 +6,7 @@ Familiar to [[Lucas ex Jerbiton]]
 
 Player: 
 
-**Magic Might**: 26 
+**Magic Might**: 27 
 
 **Characteristics**: Int +2, Per +4, Str -7, Sta +1, Prs +1, Com -1, Dex +1, Qik +5
 
@@ -22,7 +22,7 @@ Player:
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
-**Magical Qualities**: Gift of Speech (Minor), Greater Power (Major) x2, Magical Meditation (Major), Improved Soak (Minor), Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Minor Virtue: Animal Ken (Minor), Minor Virtue: Clear Thinker (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Minor Virtue: See in Darkness (Minor), Minor Virtue: Unaffected by the Gift (Minor), Personal Power (Minor) x1, Ritual Power (Major) x1, 1 points left
+**Magical Qualities**: Gift of Speech (Minor), Greater Power (Major) x2, Magical Meditation (Major), Improved Soak (Minor), Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Minor Virtue: Animal Ken (Minor), Minor Virtue: Clear Thinker (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Minor Virtue: See in Darkness (Minor), Minor Virtue: Unaffected by the Gift (Minor), Personal Power (Minor) x1, Ritual Power (Major) x1, 2 points left
 
 **Magical Inferiorities**: Magical Friend (Minor), Suspectible to Deprivation (Minor)
 
