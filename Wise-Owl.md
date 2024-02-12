@@ -55,7 +55,7 @@ Faerie Lore | woods | 2 | 15 | 15 | -- | --
 Folk Ken | travelers | 1 | 5 | 5 | -- | --
 Hunt | prey | 4 | 50 | 50 | -- | Ambush Predator
 Magic Lore | beasts | 2 | 15 | 15 | -- | --
-Magical Meditation | TBD | 3 | 30 | 30 | -- | 5 from Virtue
+Magical Meditation | recovering Might Points | 3 | 30 | 30 | -- | 5 from Virtue
 Penetration | Mentem | 3 | 30 | 30 | -- | --
 Second Sight | illusions | 6 | 105 | 105 | -- | 5 from Virtue
 Stealth | stalking prey | 4 | 50 | 50 | -- | Ambush Predator
