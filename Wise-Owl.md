@@ -64,61 +64,51 @@ Survival | forests | 3 | 30 | 30 | -- | Bird
 
 ## Powers
 
-**Greater Power**
-
-_Immobilize Prey (2 MP)_, Init Qik-2:
-R: Eye, D: Conc, T: Ind
-Any creature that makes eye contact with the Owl is unable to move and may only make small whining or moaning sounds. The target may move only if he successfully makes a Strength roll against an Ease Factor of 9.
-ReCo(An) 20 (Base 5, +1 Eye, +1 Conc, +1 requisite)
-
-_Sight of the Transparent Motive (1 MP)_, Init Qik-1:
-R: Eye, D: Mom, T: Ind
-Detects the general motive most powerfully influencing the target at the moment. General motives are such things as fear, anger, and greed, not specific things like the desire to look good before one’s superiors.
-(Base 5, +1 Eye)
-
-_To See as the other birds see (4 MP)_, Init Qik-4
-R: Sight, D: Conc, T: Group
-
-The wise owl mostly uses this power on a group of birds to recon the forest, hence the name, however it may be used on any animal group. This power allows the owl to read the thoughts of an animal, and give it directions. The owl may indirectly sense the animals’s location, using the group as a spy. The owl’s perceptions are filtered through the minds of the animals, so they focus on those stimuli that the animal finds most vivid. Dogs find smell vivid, so the owl’s perceptions, when using a dog, will focus on odiferous substances. If reading the mind of a magpie, the owl will find that they fixate on reflective surfaces.
-
-In(Re)An 40 (Base 5, +3 Sight, +1 Conc, +2 group, +1 extra effect from requisite)
-
-30 points left
-
-**Lesser Power**
+_Athene noctua (1 MP)_, Init Qik-2:
+R: Per, D: Sun, T: Ind
+This spell allows the Wise Owl to become a Little Owl. Size is reduced by 2, to -6, with corresponding increase of Quickness by 2, and reduction in Strength by 4. Wise Owl uses this to be less threatening.
+MuAn 10 (Base 4, +2 Sun): Personal Power (10 levels)
 
 _Converse with Plant and Tree (5 MP)_, Init Qik-10:
 R: Touch, D: Conc, T: Ind
 You can speak with a plant for one conversation. The level of conversation depends on the type of plants; longer-lived and more noble plants have more to say. A single question and response takes ten to thirty minutes, with slower-growing plants speaking more slowly. Typically, plants can talk about the soil and about other plants around them, but have limited awareness of more momentary events, such as the passing of animals or people, unless that passing has a direct bearing on the plant (for example, a person cut its trunk). News can spread quickly through a forest when it has to, called from tree to tree on the wind. Bystanders cannot understand your conversation.
-(Base 15, +1 Touch, +1 Concentration)
+InHe 25 (Base 15, +1 Touch, +1 Concentration): Lesser Power (25 levels)
 
 _Courage of the Owl (5 MP)_, Init Qik-10:
 R: Sight, D: Sun, T: Ind
 Instill a person with indomitable courage, increasing his Brave Personality Trait by +3. This may, but does not always, lead to acts of recklessness.
-(Base 4, +2 Voice, +2 Sun)
-
-0 points left
-
-**Personal Power**
-
-_Invisibility of the Standing Owl (1 MP)_, Init Qik-2:
-R: Per, D: Conc, T: Ind
-The owl becomes invisible, but the spell is broken if it moves (aside from breathing and shifting slightly in place). The owl still casts a shadow.
-(Base 4, +1 Conc)
-
-_Athene noctua (2 MP)_, Init Qik-4:
-R: Per, D: Sun, T: Ind
-This spell allows the Wise Owl to become a Little Owl. Size is reduced by 2, to -6, with corresponding increase of Quickness by 2, and reduction in Strength by 4. Wise Owl uses this to be less threatening.
-(Base 4, +2 Sun)
-
-10 points left
-
-**Ritual Power**
+CrMe 25 (Base 4, +3 Sight, +2 Sun): Lesser Power (25 levels)
 
 _Grant Clear Thinker (5 MP)_, Init Qik-10:
 R: Touch, D: Mom, T: Ind, Ritual
 Imposes the Clear Thinker Minor Virtue upon a target. The owl can decide to bestow the Virtue permanently or temporarily. If permanent, the power is a 
 ritual-like power and costs points from the creature’s Might score as well as Might pool (see Ritual Power, above). If temporary, the Might points spent on this power are only recovered when its effects are withdrawn. Might Score is recovered at a rate of 1 point per season spent in a magic aura, 2 if that magic aura is in the woods.
+No Hermetic equivalent: Ritual Power
+
+_Immobilize Prey (2 MP)_, Init Qik-2:
+R: Eye, D: Conc, T: Ind
+Any creature that makes eye contact with the Owl is unable to move and may only make small whining or moaning sounds. The target may move only if he successfully makes a Strength roll against an Ease Factor of 9.
+ReCo(An) 20 (Base 5, +1 Eye, +1 Conc, +1 requisite): Greater Power (20 levels)
+
+_Invisibility of the Standing Owl (0 MP)_, Init Qik-1:
+R: Per, D: Sun, T: Ind
+The owl becomes invisible, but the spell is broken if it moves (aside from breathing and shifting slightly in place). The owl still casts a shadow.
+PeIm 10 (Base 4, +2 Sun): Personal Power (10 levels, -1 Might cost)
+
+_Music of Unwanted Attention (3 MP)_, Init Qik-3
+R: Per, D: Diam, T: Hearing
+The owl is able to sense anyone who is aware of her for the duration of the power. A person’s attention, regardless how fleeting, is heard as a musical chime, and each individual is represented by a different tone. She doesn’t detect any information about them other than they are aware of her existence. The information gained from this spell is only applicable to those who have an active interest in the caster’s presence. This spell operates by interrogating the common sense (see Art & Academe, page 33) for images of the owl.
+InMe 30 (Base 10, +1 Diam, +3 Hearing): Greater Power (30 levels)
+
+_Sight of the Transparent Motive (1 MP)_, Init Qik-1:
+R: Eye, D: Mom, T: Ind
+Detects the general motive most powerfully influencing the target at the moment. General motives are such things as fear, anger, and greed, not specific things like the desire to look good before one’s superiors.
+InMe 10 (Base 5, +1 Eye): Greater Power (10 levels)
+
+_To See as the other birds see (4 MP)_, Init Qik-4
+R: Sight, D: Conc, T: Group
+The wise owl mostly uses this power on a group of birds to recon the forest, hence the name, however it may be used on any animal group. This power allows the owl to read the thoughts of an animal, and give it directions. The owl may indirectly sense the animals’s location, using the group as a spy. The owl’s perceptions are filtered through the minds of the animals, so they focus on those stimuli that the animal finds most vivid. Dogs find smell vivid, so the owl’s perceptions, when using a dog, will focus on odiferous substances. If reading the mind of a magpie, the owl will find that they fixate on reflective surfaces.
+In(Re)An 40 (Base 5, +3 Sight, +1 Conc, +2 group, +1 extra effect from requisite): Greater Power (40 levels)
 
 **Vis**: 6 pawns of Intellego in its wings.
 
