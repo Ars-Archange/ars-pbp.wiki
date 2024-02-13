@@ -68,6 +68,7 @@ _Athene noctua (1 MP)_, Init Qik-2:
 R: Per, D: Sun, T: Ind
 This spell allows the Wise Owl to become a Little Owl. Size is reduced by 2, to -6, with corresponding increase of Quickness by 2, and reduction in Strength by 4. Wise Owl uses this to be less threatening.
 MuAn 10 (Base 4, +2 Sun): Personal Power (10 levels)
+
 ![](https://postimg.cc/gwLnn8rT)
 
 _Converse with Plant and Tree (5 MP)_, Init Qik-10:
