@@ -22,16 +22,16 @@ Player:
 
 **Flaws**: Busybody (Minor), Nocturnal (Minor)
 
-**Magical Qualities**: Gift of Speech (Minor), Greater Power (Major) x2, Magical Meditation (Major), Improved Soak (Minor), Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Minor Virtue: Animal Ken (Minor), Minor Virtue: Clear Thinker (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Minor Virtue: See in Darkness (Minor), Minor Virtue: Unaffected by the Gift (Minor), Personal Power (Minor) x1, Ritual Power (Major) x1, 2 points left
+**Magical Qualities**: Gift of Speech (Minor), Greater Power (Major) x2, Improved Damage (Minor), Improved Powers (Minor), Magical Meditation (Major), Improved Soak (Minor), Lesser Power (Minor) x2, Major Virtue: Ways of the Forest (Major), Minor Virtue: Animal Ken (Minor), Minor Virtue: Clear Thinker (Minor), Minor Virtue: Gift of Tongues (Minor), Minor Virtue: Messenger's Memory (Minor), Minor Virtue: Second Sight (Minor), Minor Virtue: See in Darkness (Minor), Minor Virtue: Unaffected by the Gift (Minor), Personal Power (Minor) x1, Ritual Power (Major) x1
 
 **Magical Inferiorities**: Magical Friend (Minor), Suspectible to Deprivation (Minor)
 
 **Personality Traits**: Owl +3*
 
-**Reputations**: TBD
+**Reputations**: -
 
 ## Combat
-Claws: Init +4, Atk +9, Dfn +14, Dam -5
+Claws: Init +4, Atk +9, Dfn +14, Dam -2
 
 **Soak**: +3
 
@@ -68,6 +68,7 @@ _Athene noctua (1 MP)_, Init Qik-2:
 R: Per, D: Sun, T: Ind
 This spell allows the Wise Owl to become a Little Owl. Size is reduced by 2, to -6, with corresponding increase of Quickness by 2, and reduction in Strength by 4. Wise Owl uses this to be less threatening.
 MuAn 10 (Base 4, +2 Sun): Personal Power (10 levels)
+![](https://postimg.cc/gwLnn8rT)
 
 _Converse with Plant and Tree (5 MP)_, Init Qik-10:
 R: Touch, D: Conc, T: Ind
@@ -85,25 +86,25 @@ Imposes the Clear Thinker Minor Virtue upon a target. The owl can decide to bes
 ritual-like power and costs points from the creature’s Might score as well as Might pool (see Ritual Power, above). If temporary, the Might points spent on this power are only recovered when its effects are withdrawn. Might Score is recovered at a rate of 1 point per season spent in a magic aura, 2 if that magic aura is in the woods.
 No Hermetic equivalent: Ritual Power
 
-_Immobilize Prey (2 MP)_, Init Qik-2:
+_Immobilize Prey (0 MP)_, Init Qik-2:
 R: Eye, D: Conc, T: Ind
 Any creature that makes eye contact with the Owl is unable to move and may only make small whining or moaning sounds. The target may move only if he successfully makes a Strength roll against an Ease Factor of 9.
-ReCo(An) 20 (Base 5, +1 Eye, +1 Conc, +1 requisite): Greater Power (20 levels)
+ReCo(An) 20 (Base 5, +1 Eye, +1 Conc, +1 requisite): Greater Power (20 levels), Improved Powers (-2 MP)
 
 _Invisibility of the Standing Owl (0 MP)_, Init Qik-1:
 R: Per, D: Sun, T: Ind
 The owl becomes invisible, but the spell is broken if it moves (aside from breathing and shifting slightly in place). The owl still casts a shadow.
 PeIm 10 (Base 4, +2 Sun): Personal Power (10 levels, -1 Might cost)
 
-_Music of Unwanted Attention (3 MP)_, Init Qik-3
+_Music of Unwanted Attention (1 MP)_, Init Qik-3
 R: Per, D: Diam, T: Hearing
 The owl is able to sense anyone who is aware of her for the duration of the power. A person’s attention, regardless how fleeting, is heard as a musical chime, and each individual is represented by a different tone. She doesn’t detect any information about them other than they are aware of her existence. The information gained from this spell is only applicable to those who have an active interest in the caster’s presence. This spell operates by interrogating the common sense (see Art & Academe, page 33) for images of the owl.
-InMe 30 (Base 10, +1 Diam, +3 Hearing): Greater Power (30 levels)
+InMe 30 (Base 10, +1 Diam, +3 Hearing): Greater Power (30 levels), Improved Powers (-2 MP)
 
-_Sight of the Transparent Motive (1 MP)_, Init Qik-1:
+_Sight of the Transparent Motive (0 MP)_, Init Qik-1:
 R: Eye, D: Mom, T: Ind
 Detects the general motive most powerfully influencing the target at the moment. General motives are such things as fear, anger, and greed, not specific things like the desire to look good before one’s superiors.
-InMe 10 (Base 5, +1 Eye): Greater Power (10 levels)
+InMe 10 (Base 5, +1 Eye): Greater Power (10 levels), Improved Powers (-1 MP)
 
 _To See as the other birds see (4 MP)_, Init Qik-4
 R: Sight, D: Conc, T: Group
@@ -111,9 +112,3 @@ The wise owl mostly uses this power on a group of birds to recon the forest, hen
 In(Re)An 40 (Base 5, +3 Sight, +1 Conc, +2 group, +1 extra effect from requisite): Greater Power (40 levels)
 
 **Vis**: 6 pawns of Intellego in its wings.
-
-### Background
-
-To be expanded
-
-Based on the Wise Owl of the Forest found in RoP:M with a bit more of a stealthy feel, capable of observing as a chameleon, and globally aware of what's going on in the forest.
