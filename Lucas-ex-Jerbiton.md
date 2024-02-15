@@ -4,7 +4,7 @@
 <p>Age : 37</p>
 <p>Apparent Age : 34</p> 
 <p>Born : 1164</p>
-<p>Last Updated : Spring 1201</p>
+<p>Last Updated : Early Summer 1201</p>
 <p>Warping Points : 25 (11 years since gauntlet pre-play, 3 years under a longevity ritual)</p>
 <p>Warping Score : 2</p>
 <p>Confidence : 1 (3)</p>
@@ -129,19 +129,19 @@ A harp, attuned as a Talisman and opened with 8 pawns of vis.
 <h3 id="user-content-advancement-log"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#advancement-log">Advancement log<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
 
 Pre-play:
-Early childhood, 5 years Later life, 15 years apprenticeship (120 xp in Abilities, 120 levels of spells, 120 xp in Arts).
-Nine years post-gauntlet training to age 34: 270 xp, split as: 150 to Abilities, 70 to Arts, 50 to spells.
-Virtues: Also 50 Ability xp from Well-Travelled, 5 from  buying a Supernatural virtue, and 25 from an Affinity.
-One year lab work to age 35: 2 seasons to gain a longevity ritual of 50 levels. One season to attune a Talisman, a harp, one to prepare it for initial enchantment (8 pawns of vis).
-Late addition: One year of Spell Mastery practice (30 xp) to age 36.
+<p>Early childhood, 5 years Later life, 15 years apprenticeship (120 xp in Abilities, 120 levels of spells, 120 xp in Arts).</p>
+<p>Nine years post-gauntlet training to age 34: 270 xp, split as: 150 to Abilities, 70 to Arts, 50 to spells.</p>
+<p>Virtues: Also 50 Ability xp from Well-Travelled, 5 from  buying a Supernatural virtue, and 25 from an Affinity.</p>
+<p>One year lab work to age 35: 2 seasons to gain a longevity ritual of 50 levels. One season to attune a Talisman, a harp, one to prepare it for initial enchantment (8 pawns of vis).</p>
+<p>Late addition: One year of Spell Mastery practice (30 xp) to age 36.</p>
 
 In play: 
-Spring 1200: Intellego summa 12
-Summer 1200: Mentem summa 11
-Autumn 1200: Magic Theory summa 13
-Winter 1200: Mentem summa 11
-Spring 1201: Intellego summa 12
-Summer 1201: Vis hunt 9xp; 1 Me, 6 In, 1 each Area Lore (Provencal Tribunal) and Folk Ken
+<p>Spring 1200: Intellego summa 12</p>
+<p>Summer 1200: Mentem summa 11</p>
+<p>Autumn 1200: Magic Theory summa 13</p>
+<p>Winter 1200: Mentem summa 11</p>
+<p>Spring 1201: Intellego summa 12</p>
+<p>Early Summer 1201: Vis hunt 9xp; 1 Me, 6 In, 1 each Area Lore (Provencal Tribunal) and Folk Ken</p>
 
 <!--EndFragment-->
 </body>
