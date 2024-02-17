@@ -1,6 +1,6 @@
 Characteristics : Int 0 Per -1 Pre 2 Com 2 Sta -1 Dex 0 Qui 2
 
-Personality Traits : Practical +2, Reliable +2, Temperate +3
+Personality Traits : Calm 3, Gentle 2, Kind 1
 
 Age : 22
 
@@ -40,6 +40,18 @@ Confidence : 1 (3)
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
-| Latin | Hermetic | 75 | - | 5 | - | - |
-| Artes Liberales | 05 | - | 1 | - | - |
+|Language Occitan | Provençal | 5 |
+| Latin | Read | 50 | - | 4 | - | - |
+| Gaelic | (Read) | 30 | - | 3 | - | - |
+| Artes Liberales | Latin, Ogham | 15 | - | 2 | - | - |
+| Charm 2 | | 15 | - | 2 | - | - |
+| Folk Ken 2 | | 15 | - | 2 | - | - |
+| Guile 2 | | 15 | - | 2 | - | - |  
+| Magic Lore | Spirit Powers | 30 | - | 3 + 2 | - | - |  
+| Cult of Diedne | Rituals | 30 | - | 3 | - | - |  
+| Profession chamberlain | | 15 | - | 2 | - | - |  
+| Leadership | Religious | 15 | - | 2 | - | - |
+| Medicine | Influenza | 30 | - | 3 | - | - |
+| Chirurgie | Birth | 30 | - | 3 | - | - |
+| Concentration | | 15 | - | 2 | - | - |
 | - | - | - | - | - | - | - |
