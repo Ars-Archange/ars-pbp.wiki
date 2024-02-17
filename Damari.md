@@ -11,28 +11,29 @@ Last Updated : Spring  1201
 Confidence : 1 (3)
 
 Virtues
-Minor General Herbalism
+*Minor General Herbalism
 
-Minor General Unaging
+*Minor General Unaging
 
-Minor Student of Magic
+*Minor Student of Magic
 
-Minor General Apt Student 
+*Minor General Apt Student 
 
-Major Supernatural Spiritual Pact (RoP:M 88)
+*Major Supernatural Spiritual Pact (RoP:M 88)
 
-Major Way of the River
+*Major Way of the River
 
 Flaws
-Minor Poor Eyesight ArM5 58
 
-Minor Obese ArM5 57
+*Minor Poor Eyesight ArM5 58
 
-Minor Infernal Stigma (Gr 83)
+*Minor Obese ArM5 57
 
-Minor Personality Driven help the Deidne mages recovering their lost secrets
+*Minor Infernal Stigma (Gr 83)
 
-Major Personality Optimistic 
+*Minor Personality Driven help the Deidne mages recovering their lost secrets
 
-Major Story Peagan (Diedne Druidic)
+*Major Personality Optimistic 
+
+*Major Story Peagan (Diedne Druidic)
 
