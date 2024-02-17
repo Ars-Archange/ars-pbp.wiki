@@ -10,7 +10,8 @@ Last Updated : Spring  1201
 
 Confidence : 1 (3)
 
-Virtues
+**Virtues**
+
 *Minor General Herbalism
 
 *Minor General Unaging
@@ -23,7 +24,7 @@ Virtues
 
 *Major Way of the River
 
-Flaws
+**Flaws**
 
 *Minor Poor Eyesight ArM5 58
 
@@ -37,3 +38,8 @@ Flaws
 
 *Major Story Peagan (Diedne Druidic)
 
+|Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
+|---|---|---|---|---|---|---|
+| Latin | Hermetic | 75 | - | 5 | - | - |
+| Artes Liberales | 05 | - | 1 | - | - |
+| - | - | - | - | - | - | - |
