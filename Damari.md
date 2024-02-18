@@ -1,8 +1,7 @@
 Background: 
 Damari was born 1179 as child from Dante Caesar. 
 She never got the gift like hear father but instead she got at very young years a connection with Damona.
-Later she learned under Camille to be one of the Diedne priest.
-https://github.com/Ars-Archange/ars-pbp/wiki/NPC-camille
+Later she learned under [Camille](https://github.com/Ars-Archange/ars-pbp/wiki/NPC-camille) to be one of the Diedne priest.
 While she got older the connection to Saint John the Baptist as Damona also is called strengten to the point where she even could use some of his powers. 
 
 Characteristics : Int 0 Per -1 Pre 2 Com 2 Sta -1 Dex 0 Qui 2
