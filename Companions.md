@@ -8,6 +8,8 @@ These are the companions for the Covenant
 
 * [[Mistral d'Azur|Mistral]] True Blue Dragon familiar to Savaric ex Flambeau
 
+* [[Damari]] Priest for Damona
+
 Notes and more below?
 
 * [[Garvan|Garvan Sheet]] Tortoiseshell familiar to Bartomeus (loke)
@@ -15,4 +17,4 @@ Notes and more below?
 ### Unfinished
 
 * [[Wise Owl]] A familiar for Lucas
-+ [[Damari]] Priest for Damona
+
