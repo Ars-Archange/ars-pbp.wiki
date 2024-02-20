@@ -50,7 +50,7 @@ Confidence : 1 (3)
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
-|Language Occitan | Provençal | 5 |
+|Language Occitan | Provençal | free | - | 5 | - | - |
 | Latin | Read | 50 | - | 4 | - | - |
 | Gaelic | (Read) | 30 | - | 3 | - | - |
 | Artes Liberales | Latin, Ogham | 15 | - | 2 | - | - |
