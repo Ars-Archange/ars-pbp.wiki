@@ -80,6 +80,7 @@
 | Creo | 60| |10 | - | - |
 | Rego | 140 (210) |  | 20 | - | - |
 | Animal | 6 |  | 3 | - | - |
+| Corpus | 62 |  | 10 | - | - |
 | Herbam | 15 |  | 5 | - | - |
 | Ignem | 15 |  | 5 | - | - |
 | Imaginem | 15 |  | 5 | - | - |
@@ -330,4 +331,4 @@ Age 47 season 5 Corpus 2 Ql 14 lvl 46
 
 Age 47 season 6 9 exp Music 5 exp Faerie Magic 4 Exp
 
-Age 47 season 7 Corpus 2 Ql 14 lvl 62
+Age 47 season 7 Corpus 3 Ql 14 lvl 62
