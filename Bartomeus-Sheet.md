@@ -6,7 +6,7 @@
 
 _Bartomeus in 1200_
 
-Current Year: Spring 1200
+Current Year: Winter 1201
 
 ### **From The Chronicles of Bartomeus DelBosc ex Bonisagus, Collected by Hildegard of Châteaurenard**
 
