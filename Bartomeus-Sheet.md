@@ -109,7 +109,7 @@ Penetration | Perdo | 2 | 15 |   |   | 5 | 10 |   |  
 Other Abilities |   |   |   |   |   |   |   |   |  
 Diedne Lore (General) | Sites | 1 | 5 |   |   |   | 5 |   |  
 Faerie Lore (Arcane) | Brownies | 1 | 5 |   | 5 |   |   |   |  
-Comprehend Magic (Supernatural) | Magical Beasts | 4 | 50 |   |   | 15 | 35 |   |  
+Comprehend Magic (Supernatural) | Magical Beasts | 4 | 59 |   |   | 15 | 35 | 9  |  
 Second Sight | Faerie | 2 | 15 |   |   |  | 15 |   |  
 
 
@@ -118,20 +118,20 @@ Second Sight | Faerie | 2 | 15 |   |   |  | 15 |   |  
 Hermetic   Arts | Score | XP Total | At Gauntlet | Post | Affinty XP | Game XP | Notes
 -- | -- | -- | -- | -- | -- | -- | --
 Creo | 7 | 28 | 15 |   |   | 13 |  
-Intellego | 14 | 111 | 83 | 6 | 9 | 13 | Affinity
+Intellego | 15 | 129 | 83 | 6 | 15 | 25 | Affinity
 Muto | 5 | 16 |   | 15 | 1 |   |  
 Perdo | 5 | 15 | 15 |   |   |   |  
 Rego | 5 | 15 | 15 |   |   |   |  
 Animal | 3 | 6 | 6 |   |   |   |  
-Auram | 3 | 8 |   | 6 |   | 2 |  
+Auram | 3 | 9 |   | 6 |   | 3 |  
 Aquam | 3 | 6 | 6 |   |   |   |  
-Corpus | 5 | 17 | 6 | 9 |   | 2 |  
+Corpus | 5 | 18 | 6 | 9 |   | 3 |  
 Herbam | 3 | 6 | 6 |   |   |   |  
-Ignem | 3 | 8 | 6 |   |   | 2 |  
+Ignem | 3 | 9 | 6 |   |   | 3 |  
 Imaginem | 5 | 15 |   | 15 |   |   |  
 Mentem | 5 | 15 | 6 | 9 |   |   |  
 Terram | 8 | 36 | 6 | 30 |   |   |  
-Vim | 11 | 67 | 50 |   |   | 17 | Affinity
+Vim | 11 | 68 | 50 |   |   | 18 | Affinity
   |   |   |   |   |   |   |  
   | Total | 369 | 220 | 90 |   |   |  
 
