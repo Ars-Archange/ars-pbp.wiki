@@ -73,6 +73,7 @@
 | Occitan | Provençal | native |---| 5 |---|---|
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|
 | Hermetic Code | Scrying | 11 | 0 | 1 | 11 |---|
+| Montpellier Lore | Intrigues | 7 | 0 | 1 | 7 |---|
 
 ###  Arts
 
@@ -193,4 +194,4 @@ Magushood:
 * 1198: The Deed of the Woodland Warden, Sourcing Longevity Ritual of 50, Inventing Handshake of Bonding in one season
 * 1199: Inventing Lunar Sustenance (25), Concentration 5
 * 1200: Adventure (1 Creo, 2 Intellego, 3 Guile), Reading "The Source of Life" (13 Creo), Reading "The Power of Knowledge" (12 Intellego), Reading "Alfredo le Vert's journey" (15 Muto)
-* 1201: Reading "Imperium" (15 Perdo), Reading "Collection of decisions of the great tribunal of 982" (11 Hermetic Code)
+* 1201: Reading "Imperium" (15 Perdo), Reading "Collection of decisions of the great tribunal of 982" (11 Hermetic Code), Learning more about Montpellier (7 Montpellier Lore)
