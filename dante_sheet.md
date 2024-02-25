@@ -324,8 +324,10 @@ Age 46 season 2 In Summa QL 12 lvl 26
 
 Age 46 season 3 In Summa QL 12 lvl 34
 
-Age 46 season 4 Corpus 1 Ql 13 lvl 30
+Age 46 season 4 Corpus 1 Ql 14 lvl 30
 
-Age 47 season 5 Corpus 2 Ql 13 lvl 60
+Age 47 season 5 Corpus 2 Ql 14 lvl 46
 
 Age 47 season 6 9 exp Music 5 exp Faerie Magic 4 Exp
+
+Age 47 season 7 Corpus 2 Ql 14 lvl 62
