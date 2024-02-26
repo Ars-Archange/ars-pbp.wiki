@@ -4,7 +4,7 @@
 
  Personality Traits : Compassionate +3, Animalistic +1, Reckless +2
 
- Age : 32  [Spring 1201]
+ Age : 32  [through Autumn 1201]
  Born : 1169
 
  Confidence : 1 (3)  
@@ -41,7 +41,7 @@
 | Area Lore: Massif Central | animals | 1 | 5 | - |
 | Area Lore: Montpellier | hiding places | 1 | 5 | - |
 | Artes Liberales | ceremonial magic | 1 | 5 | - |
-| Animal Ken | canines | 3 | 30 | - |
+| Animal Ken | canines | 3 | 35 | - |
 | Athletics | running | 2 | 15 | - |
 | Awareness | alertness | 2 | 15 | - |
 | Brawl | dodge! | 2 | 15 | - |
@@ -66,7 +66,7 @@
 | Muto | 12 | 89 | - |
 | Perdo | 3 | 7 | - |
 | Rego | 5 | 15 | - |
-| Animal | 14 | 105 | - |
+| Animal | 15 | 125 | - |
 | Aquam | 0 | 0 | - |
 | Auram | 0 | 0 | - |
 | Corpus | 15 | 126 | - |
@@ -116,4 +116,6 @@ When Rapax's parens sent him as a representative to a burgeoning covenant of the
 | 1200 Autumn | Read _Black heart of the silver tree_ | Herbam | 14 |
 | 1200 Winter | Read _From the dead to the living and vice versa_ | Corpus | 14/21 |
 | 1201 Spring | Read _Magus Sententia_ | Magic Theory | 13 |
+| 1201 Summer | Practice: Animal Spies | Animal Ken | 5 |
+| 1201 Autumn | Read _Mundane, Faerie and magic bestiaries_ | Animal | 20 |
 </details>
