@@ -14,6 +14,9 @@
 
  Confidence : 1 (4)
 
+###  Vis storage in the lab
+
+ 3 Mentem, 1 Faerie Imaginem vis 
 
 ###  Virtues and Flaws
 
