@@ -15,7 +15,7 @@ Current Year: Winter 1201
 
 **The Character Sheet**
 
-[[Bartomeus Seasonal Log]]
+[[Bartomeus Bookkeeping]]
 
 Characteristics : Int +3, Per +2, Com 0, Pre 0, Sta +1, Str -2, Dex 0, Qik 0
 
