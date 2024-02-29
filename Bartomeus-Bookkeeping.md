@@ -1,4 +1,4 @@
-# Bartomeus Seasonal Log
+# Bartomeus Bookkeeping
 
 Year | Season | Age | Activity | Source Quality | Notes | Sheet Change?
 -- | -- | -- | -- | -- | -- | --
