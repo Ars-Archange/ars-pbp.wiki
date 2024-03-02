@@ -7,7 +7,7 @@
 <p>Last Updated : Early Summer 1201</p>
 <p>Warping Points : 25 (11 years since gauntlet pre-play, 3 years under a longevity ritual)</p>
 <p>Warping Score : 2</p>
-<p>Confidence : 1 (3)</p>
+<p>Confidence : 2 (3)</p>
 
 <h3 id="user-content-virtues-and-flaws"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#virtues-and-flaws">Virtues and Flaws<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><ul>
 <li>Hermetic Magus (0)</li>
