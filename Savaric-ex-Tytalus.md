@@ -44,44 +44,45 @@
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
-| Occitan | Provençal | native |  | 5 | - | - |
-| Latin | Hermetic | 50 | - | 4 | - | - |
-| Awareness | alertness | 5 | - | 1 | - | - |
-| Parma Magica | Corpus | 30 | - | 3 | - | - |
-| Artes Liberales | ceremonial | 5 | - | 1 | - | - |
-| Philosophae | ceremonial | 5 | - | 1 | - | - |
-| Penetration | Rego | 15 | - | 2 | - | - |
+| Occitan | Provençal | native | - | 5 | 75 | - |
+| Latin | Hermetic | 50 | - | 4 | 50 | - |
+| Awareness | alertness | 5 | - | 1 | 5 | - |
+| Parma Magica | Corpus | 30 | - | 3 | 30 | - |
+| Artes Liberales | ceremonial | 5 | - | 1 | 5 | - |
+| Philosophae | ceremonial | 5 | - | 1 | 5 | - |
+| Penetration | Rego | 15 | - | 2 | 15 | - |
 | Finesse |  | - | - | - | - | - |
-| Concentration | spells | 5 | - | 1 | - | - |
-| Magic Theory | spells | 75 | - | 5 | - | - |
-| Ride | familiar | 5 | - | 1 | - | - |
-| Swim | underwater | 5 | - | 1 | - | - |
-| Diedne Lore | experimental scripts | 5 | - | 1 | - | - |
-| Guile | lying to autority | 15 | - | 2 | - | - |
-| Folk Ken | magi | 15 | - | 2 | - | - |
-| Code of Hermes | loopholes | 5 | - | 1 | - | - |
-| Magic Lore | spirits | 5 | - | 1 | - | - |
-| Teaching | familiar | 2 | - | 0 | - | - |
+| Concentration | spells | 5 | - | 1 | 5 | - |
+| Magic Theory | spells | 75 | - | 5 | 75 | - |
+| Ride | familiar | 5 | - | 1 | 5 | - |
+| Swim | underwater | 5 | - | 1 | 5 | - |
+| Diedne Lore | experimental scripts | 5 | - | 1 | 5 | - |
+| Guile | lying to autority | 15 | - | 2 | 15 | - |
+| Folk Ken | magi | 15 | - | 2 | 15 | - |
+| Code of Hermes | loopholes | 5 | - | 1 | 5 | - |
+| Magic Lore | spirits | 5 | - | 1 | 5 | - |
+| Teaching | familiar | 0 | 2 | 0 | 2 | - |
+| Charm | first impressions | 0 | 5 | 1 | 5 | - |
 
 ###  Arts
 
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
-| Creo | 78 | - | 12 | - | - |
-| Intellego | 19 | - | 5 | - | - |
+| Creo | 78 | - | 12 | 78 | - |
+| Intellego | 19 | 18 | 8 | 37 | - |
 | Muto | - | - | - | - | - |
 | Perdo | - | - | - | - | - |
-| Rego | 78 | - | 12 | - | - |
+| Rego | 78 | - | 12 | 78 | - |
 | Animal | - | - | - | - | - |
-| Aquam | 120 | - | 15 | - | 48 + 72 from Elemental Magic |
-| Auram | 120 | - | 15 | - | 48 + 72 from Elemental Magic |
-| Corpus | - | 32 | 7 | 32 | - |
+| Aquam | 120 | 2 | 15 | 122 | 48 + 74 from Elemental Magic |
+| Auram | 120 | 2 | 15 | 122 | 48 + 74 from Elemental Magic |
+| Corpus | - | 48 | 9 | 48 | - |
 | Herbam | - | - | - | - | - |
-| Ignem | 120 | - | 15 | - | 48 + 72 from Elemental Magic |
+| Ignem | 120 | 2 | 15 | 122 | 48 + 74 from Elemental Magic |
 | Imaginem | - | - | - | - | - |
 | Mentem | - | - | - | - | - |
-| Terram | 120 | - | 15 | - | 48 + 72 from Elemental Magic |
-| Vim | 21 | - | 6 | - | - |
+| Terram | 120 | 4 | 15 | 124 | 52 + 72 from Elemental Magic |
+| Vim | 21 | - | 6 | 21 | - |
 
 ###  Spells
 
