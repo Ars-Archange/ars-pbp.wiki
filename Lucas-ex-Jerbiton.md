@@ -4,7 +4,7 @@
 <p>Age : 37</p>
 <p>Apparent Age : 34</p> 
 <p>Born : 1164</p>
-<p>Last Updated : Early Summer 1201</p>
+<p>Last Updated : Winter 1201 (not yet aged)</p>
 <p>Warping Points : 25 (11 years since gauntlet pre-play, 3 years under a longevity ritual)</p>
 <p>Warping Score : 2</p>
 <p>Confidence : 2 (3)</p>
