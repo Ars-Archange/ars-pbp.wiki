@@ -16,7 +16,7 @@
 
 ###  Vis storage in the lab
 
- 3 Mentem, 1 Faerie Imaginem vis 
+ 4 Mentem
 
 ###  Virtues and Flaws
 
