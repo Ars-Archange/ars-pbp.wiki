@@ -90,6 +90,11 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Vim |  5 |  | 2 | - | - |
 
 
+### Personal Vis
+2 pawns Mentem
+2 pawns Imaginem (faerie)
+
+
 ### Talisman
 A harp, enchanted with eight pawns of vis, and attuned to him.
 
