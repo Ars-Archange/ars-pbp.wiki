@@ -77,7 +77,7 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Intellego | 15 | 30 | 9 |45 | - |
 | Muto |  15 |  | 5 | - | - |
 | Perdo |  10 |  | 4 | - | - |
-| Rego |  15 |  | 5 | - | - |
+| Rego |  15 | 15 | 7 | 30 | - |
 | Animal |  1 |  | 1 | - | - |
 | Aquam |  0 |  | 0 | - | - |
 | Auram |  10 |  | 4 | - | - |
@@ -87,7 +87,7 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Imaginem |  55 |  | 10 | - | - |
 | Mentem |  55 | 23 | 12 | 78 | - |
 | Terram |  2 |  | 1 | - | - |
-| Vim |  5 |  | 2 | - | - |
+| Vim |  5 | 10 | 5 | 15 | - |
 
 
 ### Personal Vis
@@ -134,7 +134,7 @@ A harp, attuned as a Talisman and opened with 8 pawns of vis.
 <h3 id="user-content-advancement-log"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#advancement-log">Advancement log<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
 
 Pre-play:
-<p>Early childhood, 5 years Later life, 15 years apprenticeship (120 xp in Abilities, 120 levels of spells, 120 xp in Arts).</p>
+<p>Early childhood, 5 years Later life, 15 years apprenticeship (120 xp in Abilities, 120 levels of spells, 120 xp in Arts). Gauntlet aged 25.</p>
 <p>Nine years post-gauntlet training to age 34: 270 xp, split as: 150 to Abilities, 70 to Arts, 50 to spells.</p>
 <p>Virtues: Also 50 Ability xp from Well-Travelled, 5 from  buying a Supernatural virtue, and 25 from an Affinity.</p>
 <p>One year lab work to age 35: 2 seasons to gain a longevity ritual of 50 levels. One season to attune a Talisman, a harp, one to prepare it for initial enchantment (8 pawns of vis).</p>
@@ -147,6 +147,8 @@ In play:
 <p>Winter 1200: Mentem summa 11</p>
 <p>Spring 1201: Intellego summa 12</p>
 <p>Early Summer 1201: Vis hunt 9xp; 1 Me, 6 In, 1 each Area Lore (Provencal Tribunal) and Folk Ken</p>
+<p>Autumn 1201: Rego summa 15</p>
+<p>Winter 1201: Vim summa 10</p>
 
 <!--EndFragment-->
 </body>
