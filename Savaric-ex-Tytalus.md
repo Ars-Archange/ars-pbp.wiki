@@ -9,7 +9,7 @@
 
  Born : 1168
 
- Last Updated : Fall 1200
+ Last Updated : Summer 1201
 
  Confidence : 2 (5)
 
@@ -69,7 +69,7 @@
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
 | Creo | 78 | - | 12 | 78 | - |
-| Intellego | 19 | 18 | 8 | 37 | - |
+| Intellego | 1 | 18 | 5 | 19 | - |
 | Muto | - | - | - | - | - |
 | Perdo | - | - | - | - | - |
 | Rego | 78 | - | 12 | 78 | - |
