@@ -1,20 +1,23 @@
 ### ARTICLE I: Cantus Arborum
-1. The headquarters of the Covenant is located in the valley of Arboras, iin the lands of Montpellier.
+1. The headquarters of the Covenant is located in the valley of Arboras, in the lands of Montpellier.
 1. The lands belonging to the Covenant will be referred to as "Territory" in this charter.
 1. This charter may be revised during a Council meeting by a majority vote of 4/5. The intention to revise the charter must have been announced to all Mage members of the Covenant at least one full season before the Council date.
 
 ### ARTICLE II: Covenant Members
 1. Any Mage adhering to the founding principles of the Covenant may, if they wish, request membership. Their request must be accompanied by a statement of faith honestly and straightforwardly expressing the reasons for their wish. Their acceptance into the fraternity is subject to a Council vote. All Mages thus accepted as members have one vote during the vote.
 1. Any Vulgar, sponsored by a Mage of the Covenant, may, if they wish, become a member of the Covenant, and the reception of this member is similar to that reserved for a Mage.
-1. A mage who have served in the covenant for more than 50 years becomes an inner member.
-1. One of the Mages of the Covenant is named Princeps. He represents the Covenant at official events such as tribunals.
+1. A mage who has served in the covenant for more than 50 years becomes an inner member.
+1. One of the Mages of the Covenant is named Princeps. He represents the Covenant at official events such as tribunals. Representation of the covenant shall not be understood as the right to prevent a magi from representing himself, unless the council concurs. 
 1. One of the Mages of the Covenant is named Procurator. He is responsible for the administration of the Covenant.
-1. The Princeps and the Procurator must be chosen from among the inner members of the Covenant unless none of them volunteer for the position. In this case, the role is offered to the oldest Mage member and then to the next until a Mage accepts the role.
-1. Any inner member can propose a vote of no confidence to designate a new Princeps or Procurator. If accepted, a new election is held within a maximum of 3 months. If rejected, the inner member will no longer have the right to propose a motion for 7 years.
+1. The Princeps and the Procurator must be chosen from among the Rectors of the Covenant unless none of them volunteer for the position. In this case, the role is offered to the oldest Mage member and then to the next until a Mage accepts the role.
+1. Any Rector can propose a vote of no confidence to designate a new Princeps or Procurator. If accepted, a new election is held within a maximum of 3 months. If rejected, the Rector will no longer have the right to propose such a vote for 7 years.
 1. Any Mage who has left the Covenant or been expelled from it loses the title of inner member, even if they rejoin the Covenant later.
 1. Some Mages of the Covenant are called Rectors.
 1. The Princeps, the Procurator, and the inner members of the Covenant are Rectors by default.
-1. Any Covenant Rector may propose that another member of the Covenant also becomes a Rector. In the case of refusal, the member in question cannot be proposed again for 7 years.
+1. A mage who has served in the covenant for more than 10 years without being sanctioned by the council becomes a Rector, unless a motion of non-confidence is passed in the council session where he becomes eligible to the position. 
+1. Any Covenant Rector may propose that another member of the Covenant also becomes a Rector prior to the normal delay. In case of a negative vote, the member in question cannot be proposed again for 2 years.
+1. If the Princeps or Procurator are absent from two successive normal council sessions, they are presumed to have stepped down, and a replacement must be voted. This replacement may be on a temporary basis, or on a permanent basis, as decided by the council. This clause will not be retroactively applied from the adoption of this charter. 
+1. Should the Princeps be absent from a Tribunal, he is presumed to have stepped down and the available magi must name a replacement on the spot.
 
 ### ARTICLE III: Rights of Covenant Mages
 1. Lodging and sustenance for themselves, their family, familiars, followers, and companions within the limits of Covenant facilities and finances.
@@ -23,10 +26,10 @@
 1. Access to all convenience buildings available within the Covenant.
 1. Call upon the talents and abilities of all people living and working in the Covenant, or who owe their time and services to it, if they need assistance for an expedition or any other help. People living and working within the Covenant under the direct tutelage of a Mage cannot be solicited without the consent of that Mage.
 1. Any Mage initiating the discovery of a Vis source declared as Covenant property can claim half (rounded up) of the first harvest.
-1. Rectors also have additionnal rights:
+1. Rectors also have additional rights:
 * Access to all works in the library's underground floor.
 * Attend Council meetings and speak at them. This right cannot be denied under any circumstances.
-
+1. Certamen between covenant members shall not be used to coerce votes, and the stakes of certamen on other subjects may be reviewed by the council. Covenant magi may request that disputes be settled by an arbiter, if they prefer.
 
 ### ARTICLE IV: Duties of Covenant Mages
 1. Regardless of any command, it is the duty of each of the Mages to ensure that the Covenant operates smoothly and remains strong and healthy.
@@ -63,10 +66,10 @@ On the second point, the Council may impose a penalty on the Mage whose invitati
 1. The Council consists of all the Rectors of the Covenant.
 1. Each Rector counts as one vote, and each inner Mage counts as two votes.
 1. It meets four times a year, at the end of each season.
-1. The Council can only meet if the majority of the inner Mages of the Covenant are present or represented by their seal.
+1. Any Rector may request that the Council meets at a different date, in the council preceding it, if the council allows it.
 1. Some Mages or Mundanes may be required to participate in the Council, but they have only a consultative or informative role.
 1. The Council can be convened at the request of any Rector outside the scheduled dates and if circumstances require it.
-1. Any Rector can entrust their Seal to another Covenant Rector, who can then vote on behalf of the Mage they represent.
+1. Any Rector can entrust their Seal to another Covenant Rector, who can then vote on behalf of the Mage they represent. A Rector entrusted with the Seal of the Princeps or Procurator is considered to be acting in their stead when voting. Such an acting period counts as a temporary replacement for the purpose of article 2.13, and cannot exceed one year without council approval.
 1. All decisions must be made by a majority plus one vote.
 
 ### ARTICLE VIII: Covenant Visitors
