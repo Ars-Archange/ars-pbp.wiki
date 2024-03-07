@@ -1,7 +1,7 @@
 ### ARTICLE I: Cantus Arborum
 1. The headquarters of the Covenant is located in the valley of Arboras, in the lands of Montpellier.
-1. The lands belonging to the Covenant will be referred to as "Territory" in this charter.
-1. This charter may be revised during a Council meeting by a majority vote of 4/5. The intention to revise the charter must have been announced to all Mage members of the Covenant at least one full season before the Council date.
+2. The lands belonging to the Covenant will be referred to as "Territory" in this charter.
+3. This charter may be revised during a Council meeting by a majority vote of 4/5. The intention to revise the charter must have been announced to all Mage members of the Covenant at least one full season before the Council date.
 
 ### ARTICLE II: Covenant Members
 1. Any Mage adhering to the founding principles of the Covenant may, if they wish, request membership. Their request must be accompanied by a statement of faith honestly and straightforwardly expressing the reasons for their wish. Their acceptance into the fraternity is subject to a Council vote. All Mages thus accepted as members have one vote during the vote.
