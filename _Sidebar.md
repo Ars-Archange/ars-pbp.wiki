@@ -5,3 +5,4 @@
 * [[Mages]]
 * [[Companions]]
 * [[Grogs]]
+* [[Experts | covenant NPCs]]
