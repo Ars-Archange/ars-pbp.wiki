@@ -3,7 +3,7 @@
 * [[Covenant]]
     * [[Covenant Library]] 
     * [[Spell Library|covenant-spell-library]]
-* [[cult-of-Diedne|Cult od Diedne]]
+* [[Cult of Diedne|cult-of-Diedne]]
 * Characters
     * [[Mages]]
     * [[Companions]]
