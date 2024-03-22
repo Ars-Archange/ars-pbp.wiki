@@ -43,7 +43,7 @@
 * Minor Personality Nocturnal
 * Major Story Faerie Heritage (RoP:F 114)
 * Major Hermetic Necessary Condition Singing
-* Minor 1st Initiation Supernatural A landmark in Arcadia is a permanent Arcane Connection to Dante Caesar
+* Minor 1st Initiation Supernatural A Cave in Arcadia is a permanent Arcane Connection to Dante Caesar
 * Minor 1st Initiation Personality Fear Arachnophobia
 * Minor 2nd Initiation Faerie Friend Drac  
 * Minor 2nd Initiation Prohibition never break his word 
