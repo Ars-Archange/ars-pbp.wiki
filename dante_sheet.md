@@ -10,7 +10,7 @@
 
  Born : 1155
 
- Last Updated : Autumn 1201
+ Last Updated : Winter 1201
 
  Confidence : 1 (5)
 
@@ -32,7 +32,7 @@
 * Minor Hermetic Diedne Magic
 * Major Supernatural Strong Faerie Blood Padfoot RoP:F 108  +1 Perception
 * Minor 1st Initiation Arcadian Travel
-* Major 2nd Initiation Major Animae Magic 
+* Major 2nd Initiation Animae Magic 
 
 ### Flaws
 
