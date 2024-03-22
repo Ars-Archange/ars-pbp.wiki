@@ -18,7 +18,7 @@
 
  4 Mentem
 
-###  Virtues and Flaws
+###  Virtues
 
 * Free Social Hermetic Magus (0)
 * Free Hermetic the Gift (0)
@@ -31,6 +31,10 @@
 * Minor Hermetic Skilled Parens +30 Spell + 60 Exp
 * Minor Hermetic Diedne Magic
 * Major Supernatural Strong Faerie Blood Padfoot RoP:F 108  +1 Perception
+* Minor 1st Initiation Arcadian Travel
+* Major 2nd Initiation Major Animae Magic 
+
+### Flaws
 
 * Free Story Dark Secret Diedne
 * Minor General Fragile Constitution ArM5 54 -3 on rolls to recover from wounds and diesases
@@ -39,7 +43,11 @@
 * Minor Personality Nocturnal
 * Major Story Faerie Heritage (RoP:F 114)
 * Major Hermetic Necessary Condition Singing
-
+* Minor 1st Initiation Supernatural A landmark in Arcadia is a permanent Arcane Connection to Dante Caesar
+* Minor 1st Initiation Personality Fear Arachnophobia
+* Minor 2nd Initiation Faerie Friend Drac  
+* Minor 2nd Initiation Prohibition never break his word 
+* Minor 2nd Initiation Supernatural Sacrificed all memory of his parents
 
 ###  Abilities
 
