@@ -90,7 +90,7 @@
 | Intelego | 27|  |6 | - | - |
 | Rego | 140 (210) |  | 20 | - | - |
 | Animal | 6 |  | 3 | - | - |
-| Corpus | 62 |  | 10 | - | - |
+| Corpus | 78 |  | 12 | - | - |
 | Herbam | 15 |  | 5 | - | - |
 | Ignem | 15 |  | 5 | - | - |
 | Imaginem | 15 |  | 5 | - | - |
@@ -337,8 +337,10 @@ Age 46 season 3 In Summa QL 12 lvl 34
 
 Age 46 season 4 Corpus 1 Ql 14 lvl 30
 
-Age 47 season 5 Corpus 2 Ql 14 lvl 46
+Age 47 season 1 Corpus 2 Ql 14 lvl 46
 
-Age 47 season 6 9 exp Music 5 exp Faerie Magic 4 Exp
+Age 47 season 2 9 exp Music 5 exp Faerie Magic 4 Exp
 
-Age 47 season 7 Corpus 3 Ql 14 lvl 62
+Age 47 season 3 Corpus 3 Ql 14 lvl 62
+
+Age 47 season 4 Corpus 4 Ql 14 lvl 78
