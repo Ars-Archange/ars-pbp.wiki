@@ -117,21 +117,21 @@ Second Sight | Faerie | 2 | 15 |   |   |  | 15 |   |  
 
 Hermetic   Arts | Score | XP Total | At Gauntlet | Post | Affinty XP | Game XP | Notes
 -- | -- | -- | -- | -- | -- | -- | --
-Creo | 7 | 28 | 15 |   |   | 13 |  
+Creo | 8 | 41 | 15 |   |   | 26 |  
 Intellego |18 | 171 | 83 | 6 | 30 | 51 | Affinity
 Muto | 5 | 16 |   | 15 | 1 |   |  
 Perdo | 5 | 15 | 15 |   |   |   |  
 Rego | 5 | 15 | 15 |   |   |   |  
-Animal | 3 | 6 | 6 |   |   |   |  
-Auram | 3 | 9 |   | 6 |   | 3 |  
-Aquam | 3 | 6 | 6 |   |   |   |  
-Corpus | 5 | 18 | 6 | 9 |   | 3 |  
-Herbam | 3 | 6 | 6 |   |   |   |  
-Ignem | 3 | 9 | 6 |   |   | 3 |  
+Animal | 3 | 7 | 6 |   |   | 1  |  
+Auram | 4 | 11 |   | 6 |   | 5 |  
+Aquam | 3 | 7 | 6 |   |   |  1 |  
+Corpus | 5 | 20 | 6 | 9 |   | 5 |  
+Herbam | 3 | 7 | 6 |   |   | 1  |  
+Ignem | 4 | 11 | 6 |   |   | 5 |  
 Imaginem | 5 | 15 |   | 15 |   |   |  
 Mentem | 5 | 15 | 6 | 9 |   |   |  
 Terram | 8 | 36 | 6 | 30 |   |   |  
-Vim | 11 | 68 | 50 |   |   | 18 | Affinity
+Vim | 11 | 71 | 50 |   |   | 20 | Affinity
   |   |   |   |   |   |   |  
   | Total | 369 | 220 | 90 |   |   |  
 
