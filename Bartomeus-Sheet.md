@@ -118,7 +118,7 @@ Second Sight | Faerie | 2 | 15 |   |   |  | 15 |   |  
 Hermetic   Arts | Score | XP Total | At Gauntlet | Post | Affinty XP | Game XP | Notes
 -- | -- | -- | -- | -- | -- | -- | --
 Creo | 7 | 28 | 15 |   |   | 13 |  
-Intellego | 15 | 129 | 83 | 6 | 15 | 25 | Affinity
+Intellego |18 | 171 | 83 | 6 | 30 | 51 | Affinity
 Muto | 5 | 16 |   | 15 | 1 |   |  
 Perdo | 5 | 15 | 15 |   |   |   |  
 Rego | 5 | 15 | 15 |   |   |   |  
