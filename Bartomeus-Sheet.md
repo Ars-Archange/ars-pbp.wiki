@@ -131,7 +131,7 @@ Ignem | 4 | 11 | 6 |   |   | 5 |  
 Imaginem | 5 | 15 |   | 15 |   |   |  
 Mentem | 5 | 15 | 6 | 9 |   |   |  
 Terram | 8 | 36 | 6 | 30 |   |   |  
-Vim | 11 | 71 | 50 |   |   | 20 | Affinity
+Vim | 11 | 71 | 50 |   |   | 21 | Affinity
   |   |   |   |   |   |   |  
   | Total | 369 | 220 | 90 |   |   |  
 
