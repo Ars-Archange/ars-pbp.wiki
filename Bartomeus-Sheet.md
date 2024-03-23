@@ -4,9 +4,9 @@
 
 <img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/99b5039c-50a6-4d8a-b20c-edea935c02d6" width="500" />
 
-_Bartomeus in 1200_
+_Bartomeus in 1202_
 
-Current Year: Winter 1201
+Current Year: Fall 1202
 
 ### **From The Chronicles of Bartomeus DelBosc ex Bonisagus, Collected by Hildegard of Châteaurenard**
 
@@ -92,7 +92,7 @@ Swim | Diving |   |  |   |   |   |  |   |  
 Survival | Forests | 1 | 5 | 5 |   |   |   |   |  
   |   |   | 0 |   |   |   |   |   |  
 Academic Abilities |   |   | 0 |   |   |   |   |   |  
-Artes   Liberales | Ritual Magic | 1 | 5 |   |   | 5 |   |   |  
+Artes   Liberales | Ritual Magic | 2 | 19 |   |   | 5 |   | 14  |  
 Latin | Hermetic Usage | 4 | 50 |   |   | 50 |   |   |  
 Philosophiae | Ritual Casting | 1 | 5 |   |   | 5 |   |   |  
   |   |   |   |   |   |   |   |   |  
