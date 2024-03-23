@@ -109,7 +109,7 @@ Penetration | Perdo | 2 | 15 |   |   | 5 | 10 |   |  
 Other Abilities |   |   |   |   |   |   |   |   |  
 Diedne Lore (General) | Sites | 1 | 5 |   |   |   | 5 |   |  
 Faerie Lore (Arcane) | Brownies | 1 | 5 |   | 5 |   |   |   |  
-Comprehend Magic (Supernatural) | Magical Beasts | 4 | 59 |   |   | 15 | 35 | 9  |  
+Comprehend Magic (Supernatural) | Magical Beasts | 4 | 54 |   |   | 15 | 35 | 4  |  
 Second Sight | Faerie | 2 | 15 |   |   |  | 15 |   |  
 
 
