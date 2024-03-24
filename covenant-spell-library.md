@@ -7,5 +7,7 @@
 |Book of images|CrIm|15|2|Touch|Ring|Circle|+1 moving images, +1 intricacy|
 |Separate the wheat from the chaff|In(Pe)Me|30|20|Touch|Mom|Ind|+1 (Pe) Allow to know if the Target is really motivated to devout her life to the cult. If not, the target just forget that the spell was casted|
 |Demon's eternal oblivion|PeVi|20|10|Voice|Mom|Ind|Demon loose 20 might|
-|Aegis of the Earth|ReVi|25|Spe|Touch|Year|Bound|Ritual|
+|Aegis of the Earth|ReVi|25|Spe|Touch|Year|Bound|Ritua ArM5 161|
+|Circular Ward against Demon|ReVi|15|Touch|Ring|Circle|ArM5 162 added autumn 1202 by Dante|
+|Maintain the demanding spell|ReVi|20|Touch|Diam|Ind|ArM5 162 added autumn 1202 by Dante|
 |Gather the essence of the Forest|ReVi|30|10|Touch|Mom|Group x 10|Like Gathering the essence of the beast, but for a whole forest|
