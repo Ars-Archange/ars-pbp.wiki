@@ -129,3 +129,21 @@ Lab seasons:
 Golden Cord +3, Silver Cord +2, Bronze Cord +2
 
 Familiar Enchantments: None for the time being
+
+### Laboratory
+The laboratory was erected using Conjuring the river tower
+Aura: 5
+Size: +7
+Installed Virtues: 1
+Occupied size: +1
+Refinement: 0
+General Quality: +2
+Upkeep: +1
+Safety: +4
+Warping: 0
+Health: -1
+Aesthetics: +5
+Major Virtues: None
+Minor Virtues: Spacious
+Free Virtues and Flaws: Idyllic Surroundings, Familiar, Natural Environment - River, Greater Feature - Lofty Ceiling, Dedicated Building, Elevated, Superior Construction, Poorly insulated, Spacious, Empty x3
+Specializations: Creo +2, Rego +1, Aquam +2, Auram +4
