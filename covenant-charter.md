@@ -5,7 +5,7 @@
 
 ### ARTICLE II: Covenant Members
 1. Any Mage adhering to the founding principles of the Covenant may, if they wish, request membership. Their request must be accompanied by a statement of faith honestly and straightforwardly expressing the reasons for their wish. Their acceptance into the fraternity is subject to a Council vote. All Mages thus accepted as members have one vote during the vote.
-2. Any Vulgar, sponsored by a Mage of the Covenant, may, if they wish, become a member of the Covenant, and the reception of this member is similar to that reserved for a Mage.
+2. Any Mundane, sponsored by a Mage of the Covenant, may, if they wish, become a member of the Covenant, and the reception of this member is similar to that reserved for a Mage.
 3. A mage who has served in the covenant for more than 50 years becomes an inner member.
 4. One of the Mages of the Covenant is named Princeps. He represents the Covenant at official events such as tribunals. Representation of the covenant shall not be understood as the right to prevent a magi from representing himself, unless the council concurs. 
 5. One of the Mages of the Covenant is named Procurator. He is responsible for the administration of the Covenant.
@@ -33,7 +33,7 @@
 
 ### ARTICLE IV: Duties of Covenant Mages
 1. Regardless of any command, it is the duty of each of the Mages to ensure that the Covenant operates smoothly and remains strong and healthy.
-2. Each Covenant Mage must, to the best of their ability, ensure and participate in the protection and tranquility of mundanes residing on the Territory. Mages must respect the lives, safety, and health of Vulgars. They have no rights of droit de cuissage or preemption in marriages.
+2. Each Covenant Mage must, to the best of their ability, ensure and participate in the protection and tranquility of mundanes residing on the Territory. Mages must respect the lives, safety, and health of Mundanes. They have no rights of droit de cuissage or preemption in marriages.
 3. Every Mage must donate to the Covenant the Vis harvested during an expedition, as well as money and any other material goods. The Covenant undertakes to reimburse its members for expenses incurred in Vis, money, and material goods for the success of such an expedition. In the case of an expedition organized by a Covenant member for their own purposes and with their own means, acquisitions related to that expedition cannot be subject to this rule.
 4. No Covenant Mage may invite a person or group of people to visit, join, or reside on Covenant Territory without submitting the matter to a Council vote. The guest will in all cases remain under the responsibility of the inviting Mage.
 *  In cases of necessity, any Rector may, exceptionally, escort a person to Covenant lands if circumstances prevent a prior vote.
