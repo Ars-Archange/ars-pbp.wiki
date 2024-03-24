@@ -5,11 +5,11 @@
 
  Personality Traits : Brave +3, Loyal (Mistral) +3, Loyal (Diedne cause) +2, Secretive +1, Likes to Challenge authority +1
 
- Age : 32
+ Age : 33
 
  Born : 1168
 
- Last Updated : Summer 1201
+ Last Updated : Summer 1202
 
  Confidence : 2 (5)
 
@@ -53,7 +53,7 @@
 | Penetration | Rego | 15 | - | 2 | 15 | - |
 | Finesse |  | - | - | - | - | - |
 | Concentration | spells | 5 | - | 1 | 5 | - |
-| Magic Theory | spells | 75 | - | 5 | 75 | - |
+| Magic Theory | spells | 75 | 4 | 5 | 81 | - |
 | Ride | familiar | 5 | - | 1 | 5 | - |
 | Swim | underwater | 5 | - | 1 | 5 | - |
 | Diedne Lore | experimental scripts | 5 | - | 1 | 5 | - |
@@ -80,7 +80,7 @@
 | Herbam | - | - | - | - | - |
 | Ignem | 120 | 2 | 15 | 122 | 48 + 74 from Elemental Magic |
 | Imaginem | - | - | - | - | - |
-| Mentem | - | - | - | - | - |
+| Mentem | - | 15 | 5 | 15 | - |
 | Terram | 120 | 4 | 15 | 124 | 52 + 72 from Elemental Magic |
 | Vim | 21 | - | 6 | 21 | - |
 
@@ -97,15 +97,24 @@
 | Pebbles of Power | ReVi | 25 | R:Sight, D:Mom, T:Ind | This spell moves the vis contained in the target into a pebble usually carried in a pouch by Savaric. (Base 10, +3 sight) |
 | Shriek of the Impending Shafts | InHe | 15 | R:Per, D:Sun, T:Hearing | - |
 | Foras Vim | ReTe | 15 | R:Voice, D:Mom, T:Group | - |
-| - | - | - | - | - |
+| Conjuring the river tower | CrTe | 20 | R: Touch, D: Mon, T: Ind, Ritual | A square tower formed from a single block of stone rises out of the ground. The tower is fifty foot high, 40 foot large on each side. Intended to be cast to create a tower allowing a natural river to flow by through the base floor of the tower, it has an opening at the base of walls to do so and some reinforced walls to protect from erosion. Prior to casting this spell, the caster is advised to determine what flooding levels of that particular river look like prior to casting the ritual. There is a single circular staircase moving between floors, each of which is 10' high running the full length of the tower but only half the width of the tower. As such, the air flows uninhibited, and the owner may see the river downwards from any floor. Each floor are supported by stone pillars, and there is a 4" wide x 4' high stone ledge at the edge of the floors preventing things and people from falling down from heights. The last floor and the roof of the tower, unlike the rest of the floor, are full floors. 
+If the multi-level open air space is used as a single lab, with a sanctum at the top level of the tower, as Savaric intends, rather than as a shared tower, this lab has the following virtues and flaws installed for free on creation:
+Size +7 (the available floor space is roughly 2683 sq. ft)
+Natural Environment (River) & Greater Feature - Lofty Ceiling (both Free, since the lab size avoids calculating the space they occupy)
+Dedicated Building (Free)
+Elevated (Free)
+Superior Construction (Free)
+Poorly insulated (Free)
+ 
+Doors and metal grates to fend off pests need to be installed separately. Unlike the Conjuring the Mystic Tower spell, this spell isn't intended to give control to the caster over the specific floor designs - he outlines where the tower will be located in the ritual, and has some control over how large of a hole he leaves to allow the river to go through, and that's it, the rest of the parameters are set at spell research. Casting this ritual in a place where the natural river width is larger than 20' will reduce the available floor space on the ground floor or even flood it (reducing effective lab size to +6 or +5).
+
+(Base 3, +1 touch, +3 size, +1 elaborate design) |
 | - | - | - | - | - |
 | - | - | - | - | - |
 | - | - | - | - | - |
 
 ### Equipment
-2 Mentem Vis
-2 Corpus Vis
-2 Perdo Vis
+
 
 ### Background Notes
 * Savaric was picked up as an apprentice by a member of House Tytalus relatively early on, and he grew up at the covenant and has had very little contact with the outside world. He doesn't have a love-hate relationship with his parents as is typical of many members of the House, globally feeling a bond with the local magis as a result of the covenant's Diedne background. He was raised, however, on a strange mix of Diedne pagan upbringing and calliclean ethics. However, he sees the strangehold on power that the elder magi of the covenant have as a result of the charter as a challenge to be overcome. He chooses his time of testing their limits, but fully intends to either force through change for the younger magi, or gain acceptance as an equal.
