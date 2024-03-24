@@ -97,7 +97,7 @@
 | Pebbles of Power | ReVi | 25 | R:Sight, D:Mom, T:Ind | This spell moves the vis contained in the target into a pebble usually carried in a pouch by Savaric. (Base 10, +3 sight) |
 | Shriek of the Impending Shafts | InHe | 15 | R:Per, D:Sun, T:Hearing | - |
 | Foras Vim | ReTe | 15 | R:Voice, D:Mom, T:Group | - |
-| Conjuring the river tower | CrTe | 20 | R: Touch, D: Mon, T: Ind, Ritual | https://discord.com/channels/1162701816346181682/1174031614142058618/1213915820288253995 |
+| Conjuring the river tower | CrTe | 20 | R: Touch, D: Mon, T: Ind, Ritual | [Discord link to description](https://discord.com/channels/1162701816346181682/1174031614142058618/1213915820288253995) |
 | - | - | - | - | - |
 | - | - | - | - | - |
 | - | - | - | - | - |
