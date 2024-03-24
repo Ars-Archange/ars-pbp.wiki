@@ -77,7 +77,8 @@
 | Magic Theory | Rego | 75 | - | 5 | - | - |
 | Parma Magica | Teram | 15 | - | 2 | - | - |
 | Penetration | Rego | 30 | - | 3 | - | - |
-| Second Sight | Illusory Disguses | 50 | - | 4 | - | - |
+| Prof: Scribe | ? | 2 | - | 0 | - | - |
+| Second Sight | Illusory Disguises | 50 | - | 4 | - | - |
 | Survival | Coast | 5 | - | 1 | - | - |
 | - | - | - | - | - | - | - |
 | Mastery Aegis of Heart Ritual | Penetration | 5 | - | 1 | - | - |
@@ -95,7 +96,7 @@
 | Ignem | 15 |  | 5 | - | - |
 | Imaginem | 15 |  | 5 | - | - |
 | Mentem | 15 |  | 5 | - | - |
-| Vim | 15 |  | 5 | - | - |
+| Vim | 31 |  | 7 | - | - |
 
 Sigil: Spring Ornaments
 
@@ -344,3 +345,7 @@ Age 47 season 2 9 exp Music 5 exp Faerie Magic 4 Exp
 Age 47 season 3 Corpus 3 Ql 14 lvl 62
 
 Age 47 season 4 Corpus 4 Ql 14 lvl 78
+
+Age 48 season 1 Vim 1 Ql Ql 10 lvl 16
+
+Age 48 season 2 Write lab Notes 2 exp toward Prof: Scribe 
