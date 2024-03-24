@@ -83,7 +83,7 @@
 | **Muto** | 1 | 15 | 5 | 16 |---|
 | **Intellego** | 1 | 14 | 5 | 15 |---|
 | **Perdo** | 1 | 12 | 4 | 13 |---|
-| **Rego** | 36 | 45 | 12 | 81 |---|
+| **Rego** | 36 | 44 | 11 | 77 |---|
 | _Animal_ | 0 |---|---|---|---|
 | _Aquam_ | 0 |---|---|---|---|
 | _Auram_ | 0 |---|---|---|---|
@@ -100,16 +100,16 @@
 In an Aura of +2 in a forest in the oak shape
 |---| **Creo** | **Muto** | **Intellego** | **Perdo** | **Rego** |
 |---|---|---|---|---|---|
-| _Mentem_ | 38 | 38 | 38 | 37 | 45 |
-| _Vim_ | 21 | 21 | 21 | 20 | 28 |
+| _Mentem_ | 38 | 38 | 38 | 37 | 44 |
+| _Vim_ | 21 | 21 | 21 | 20 | 27 |
 
 ### Lab Totals
 
 In an Aura of +5 at the covenant
 |---| **Creo** | **Muto** | **Intellego** | **Perdo** | **Rego** |
 |---|---|---|---|---|---|
-| _Mentem_ | 41 | 41 | 41 | 40 | 48 |
-| _Vim_ | 34 | 34 | 34 | 33 | 41 |
+| _Mentem_ | 41 | 41 | 41 | 40 | 47 |
+| _Vim_ | 34 | 34 | 34 | 33 | 40 |
 
 ###  Spells Invented
 * Lord of Itself: Lord of the Trees (ArM, p.139), but Personal and Diameter - ReHe 15
@@ -195,4 +195,4 @@ Magushood:
 * 1199: Inventing Lunar Sustenance (25), Concentration 5
 * 1200: Adventure (1 Creo, 2 Intellego, 3 Guile), Reading "The Source of Life" (13 Creo), Reading "The Power of Knowledge" (12 Intellego), Reading "Alfredo le Vert's journey" (15 Muto)
 * 1201: Reading "Magic Combat Techniqus" (12 Perdo), Reading "Collection of decisions of the great tribunal of 982" (11 Hermetic Code), Learning more about Montpellier (7 Montpellier Lore), Reading "Imperium" (15 Rego)
-* 1202: Reading "Imperium" (15 Rego), Reading "Imperium" (15 Rego)
+* 1202: Reading "Mercurian Magic" (11 Rego), Reading "Imperium" (15 Rego)
