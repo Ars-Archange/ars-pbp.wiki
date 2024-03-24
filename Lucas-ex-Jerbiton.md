@@ -1,10 +1,10 @@
 <html><body>
 <!--StartFragment--><h3 id="user-content-john-doe"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#john-doe">Lucas Vagofabulus ex Jerbiton<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><p>Characteristics : Int +3, Per 0, Com +3, Pre +1, Sta +2, Str -3, Dex +2, Qik -3</p>
 <p>Personality Traits : Focused +3, Temperate +2, Talkative +1</p>
-<p>Age : 37</p>
+<p>Age : 38</p>
 <p>Apparent Age : 34</p> 
 <p>Born : 1164</p>
-<p>Last Updated : Winter 1201 (not yet aged)</p>
+<p>Last Updated : Summer 1202</p>
 <p>Warping Points : 25 (11 years since gauntlet pre-play, 3 years under a longevity ritual)</p>
 <p>Warping Score : 2</p>
 <p>Confidence : 2 (3)</p>
@@ -77,7 +77,7 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Intellego | 15 | 30 | 9 |45 | - |
 | Muto |  15 |  | 5 | - | - |
 | Perdo |  10 |  | 4 | - | - |
-| Rego |  15 | 15 | 7 | 30 | - |
+| Rego |  15 | 30 | 9 | 45 | - |
 | Animal |  1 |  | 1 | - | - |
 | Aquam |  0 |  | 0 | - | - |
 | Auram |  10 |  | 4 | - | - |
@@ -87,7 +87,7 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Imaginem |  55 |  | 10 | - | - |
 | Mentem |  55 | 23 | 12 | 78 | - |
 | Terram |  2 |  | 1 | - | - |
-| Vim |  5 | 10 | 5 | 15 | - |
+| Vim |  5 | 20 | 6 | 25 | - |
 
 
 ### Personal Vis
