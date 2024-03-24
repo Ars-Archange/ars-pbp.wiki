@@ -104,6 +104,7 @@
 
 ### Equipment
 
+1 Perdo vis
 
 ### Background Notes
 * Savaric was picked up as an apprentice by a member of House Tytalus relatively early on, and he grew up at the covenant and has had very little contact with the outside world. He doesn't have a love-hate relationship with his parents as is typical of many members of the House, globally feeling a bond with the local magis as a result of the covenant's Diedne background. He was raised, however, on a strange mix of Diedne pagan upbringing and calliclean ethics. However, he sees the strangehold on power that the elder magi of the covenant have as a result of the charter as a challenge to be overcome. He chooses his time of testing their limits, but fully intends to either force through change for the younger magi, or gain acceptance as an equal.
