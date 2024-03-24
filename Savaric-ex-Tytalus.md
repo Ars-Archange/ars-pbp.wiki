@@ -97,18 +97,7 @@
 | Pebbles of Power | ReVi | 25 | R:Sight, D:Mom, T:Ind | This spell moves the vis contained in the target into a pebble usually carried in a pouch by Savaric. (Base 10, +3 sight) |
 | Shriek of the Impending Shafts | InHe | 15 | R:Per, D:Sun, T:Hearing | - |
 | Foras Vim | ReTe | 15 | R:Voice, D:Mom, T:Group | - |
-| Conjuring the river tower | CrTe | 20 | R: Touch, D: Mon, T: Ind, Ritual | A square tower formed from a single block of stone rises out of the ground. The tower is fifty foot high, 40 foot large on each side. Intended to be cast to create a tower allowing a natural river to flow by through the base floor of the tower, it has an opening at the base of walls to do so and some reinforced walls to protect from erosion. Prior to casting this spell, the caster is advised to determine what flooding levels of that particular river look like prior to casting the ritual. There is a single circular staircase moving between floors, each of which is 10' high running the full length of the tower but only half the width of the tower. As such, the air flows uninhibited, and the owner may see the river downwards from any floor. Each floor are supported by stone pillars, and there is a 4" wide x 4' high stone ledge at the edge of the floors preventing things and people from falling down from heights. The last floor and the roof of the tower, unlike the rest of the floor, are full floors. 
-If the multi-level open air space is used as a single lab, with a sanctum at the top level of the tower, as Savaric intends, rather than as a shared tower, this lab has the following virtues and flaws installed for free on creation:
-Size +7 (the available floor space is roughly 2683 sq. ft)
-Natural Environment (River) & Greater Feature - Lofty Ceiling (both Free, since the lab size avoids calculating the space they occupy)
-Dedicated Building (Free)
-Elevated (Free)
-Superior Construction (Free)
-Poorly insulated (Free)
- 
-Doors and metal grates to fend off pests need to be installed separately. Unlike the Conjuring the Mystic Tower spell, this spell isn't intended to give control to the caster over the specific floor designs - he outlines where the tower will be located in the ritual, and has some control over how large of a hole he leaves to allow the river to go through, and that's it, the rest of the parameters are set at spell research. Casting this ritual in a place where the natural river width is larger than 20' will reduce the available floor space on the ground floor or even flood it (reducing effective lab size to +6 or +5).
-
-(Base 3, +1 touch, +3 size, +1 elaborate design) |
+| Conjuring the river tower | CrTe | 20 | R: Touch, D: Mon, T: Ind, Ritual | https://discord.com/channels/1162701816346181682/1174031614142058618/1213915820288253995 |
 | - | - | - | - | - |
 | - | - | - | - | - |
 | - | - | - | - | - |
