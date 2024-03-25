@@ -6,7 +6,7 @@
 
  Personality Traits : Practical +2,  Reliable +2, Temperate +3
 
- Age : 46
+ Age : 47
 
  Born : 1155
 
