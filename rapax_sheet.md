@@ -4,7 +4,7 @@
 
  Personality Traits : Compassionate +3, Animalistic +1, Reckless +2
 
- Age : 32  [through Autumn 1201]
+ Age : 33  [through Spring 1202]
  Born : 1169
 
  Confidence : 1 (3)  
@@ -50,7 +50,7 @@
 | Language: Occitan | Provençal |  5 | 75 | Native |
 | Language: Latin | Hermetic | 4 | 50 | - |
 | Magic Lore | Beasts of Virtue | 1 | 5 | -|
-| Magic Theory | inventing spells | 4 | 63 | - |
+| Magic Theory | inventing spells | 5 | 89 | - |
 | Parma Magica | Mentem | 3 | 30 | - |
 | Shapeshifter | while wounded | 3 | 30 | - |
 | Stealth | natural areas | 2 | 15 | - |
@@ -118,4 +118,6 @@ When Rapax's parens sent him as a representative to a burgeoning covenant of the
 | 1201 Spring | Read _Magus Sententia_ | Magic Theory | 13 |
 | 1201 Summer | Practice: Animal Spies | Animal Ken | 5 |
 | 1201 Autumn | Read _Mundane, Faerie and magic bestiaries_ | Animal | 20 |
+| 1201 Winter | Read _Magus Sententia_ | Magic Theory | 13 |
+| 1202 Spring | Read _Magus Sententia_ | Magic Theory | 13 |
 </details>
