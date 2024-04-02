@@ -17,6 +17,7 @@
 ###  Vis storage in the lab
 
  4 Mentem
+ 1 Faerie Corpus
 
 ###  Virtues
 
