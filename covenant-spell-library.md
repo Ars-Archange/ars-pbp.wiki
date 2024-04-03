@@ -4,7 +4,7 @@
 |Restoration of the defiled body|CrCo|25|20|Touch|Mom|Ind|Ritual|
 |Intuition of the forest|InHe|10|1|Touch|Sun|Group||
 |Converse with plant and tree|InHe|25|15|Touch|Conc|Ind||
-|Circular Ward against Flame|ReIg|15|4|Touch|Ring|Circle|Cov 104 temp. added end of summer 1202 by Dante|
+|Ward against Flame|ReIg|15|4|Touch|Ring|Circle|Cov 104 temp. added end of summer 1202 by Dante|
 |Book of images|CrIm|15|2|Touch|Ring|Circle|+1 moving images, +1 intricacy|
 |Aura of Rightful Authority|ReMe|20|5|Eye|Sun|Ind|ArM5 151 temp. added end of summer 1202 by Dante|
 |Separate the wheat from the chaff|In(Pe)Me|30|20|Touch|Mom|Ind|+1 (Pe) Allow to know if the Target is really motivated to devout her life to the cult. If not, the target just forget that the spell was casted|
