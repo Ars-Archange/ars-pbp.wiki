@@ -64,4 +64,4 @@ Confidence : 1 (3)
 | Medicine | Influenza | 30 | - | 3 | - | - |
 | Chirurgie | Birth | 30 | - | 3 | - | - |
 | Concentration | Powers | 15 | - | 2 | - | - |
-| Teaching | small groups | 15 | - | 2 | - | - |
+| Teaching | believer of Druid religion | 15 | - | 2 | - | - |
