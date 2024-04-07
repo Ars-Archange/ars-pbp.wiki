@@ -10,7 +10,7 @@
 
  Born : 1155
 
- Last Updated : Summer 1202
+ Last Updated : Winter 1202
 
  Confidence : 1 (5)
 
@@ -97,7 +97,7 @@
 | Ignem | 15 |  | 5 | - | - |
 | Imaginem | 15 |  | 5 | - | - |
 | Mentem | 15 |  | 5 | - | - |
-| Vim | 31 |  | 7 | - | - |
+| Vim | 35 |  | 7 | - | - |
 
 Sigil: Spring Ornaments
 
