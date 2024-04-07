@@ -4,7 +4,7 @@
 
  Personality Traits : Compassionate +3, Animalistic +1, Reckless +2
 
- Age : 33  [through Spring 1202]
+ Age : 33  [through Summer 1202]
  Born : 1169
 
  Confidence : 1 (3)  
@@ -50,7 +50,7 @@
 | Language: Occitan | Provençal |  5 | 75 | Native |
 | Language: Latin | Hermetic | 4 | 50 | - |
 | Magic Lore | Beasts of Virtue | 1 | 5 | -|
-| Magic Theory | inventing spells | 5 | 89 | - |
+| Magic Theory | inventing spells | 5 | 103 | - |
 | Parma Magica | Mentem | 3 | 30 | - |
 | Shapeshifter | while wounded | 3 | 30 | - |
 | Stealth | natural areas | 2 | 15 | - |
@@ -66,10 +66,10 @@
 | Muto | 12 | 89 | - |
 | Perdo | 3 | 7 | - |
 | Rego | 5 | 15 | - |
-| Animal | 15 | 125 | - |
+| Animal | 15 | 125 | Affinity |
 | Aquam | 0 | 0 | - |
 | Auram | 0 | 0 | - |
-| Corpus | 15 | 126 | - |
+| Corpus | 15 | 126 | Affinity |
 | Herbam | 7 | 29 | - |
 | Ignem | 0 | 0 | - |
 | Imaginem | 0 | 0 | - |
@@ -91,7 +91,7 @@
 | Clothe the Naked Form | Creo Herbam | 10 | Magi of Hermes p 58 |
 
 ### Equipment
-Woolen and fur robes, a nice set of fur robe, survival supplies, various animal hides for shapechanging
+Woolen and fur robes, a nice set of fur robe, survival supplies, various animal hides and parts for shapechanging
 
 <details>
 
@@ -120,4 +120,5 @@ When Rapax's parens sent him as a representative to a burgeoning covenant of the
 | 1201 Autumn | Read _Mundane, Faerie and magic bestiaries_ | Animal | 20 |
 | 1201 Winter | Read _Magus Sententia_ | Magic Theory | 13 |
 | 1202 Spring | Read _Magus Sententia_ | Magic Theory | 13 |
+| 1202 Summer | Read _Magus Sententia_ | Magic Theory | 13 |
 </details>
