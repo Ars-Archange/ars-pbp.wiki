@@ -10,11 +10,11 @@ While she got older the connection to Saint John the Baptist as Damona also is c
 
 **Personality Traits :** Calm 3, Gentle 2, Kind 1
 
-Age : 22
+Age : 24
 
 Born :  1179
 
-Last Updated : Spring  1201
+Last Updated : Spring  1203
 
 Confidence : 1 (3)
 
@@ -52,16 +52,16 @@ Confidence : 1 (3)
 |---|---|---|---|---|---|---|
 |Language Occitan | Provençal | free | - | 5 | - | - |
 | Latin | Read | 50 | - | 4 | - | - |
-| Gaelic | (Read) | 30 | - | 3 | - | - |
+| Gaelic | (Read) | 45 | - | 3 | - | - |
 | Artes Liberales | Latin, Ogham | 15 | - | 2 | - | - |
-| Charm 2 | | 15 | - | 2 | - | - |
-| Folk Ken 2 | | 15 | - | 2 | - | - |
-| Guile 2 | | 15 | - | 2 | - | - |  
+| Charm | opposite gender | 15 | - | 2 | - | - |
+| Folk Ken | believer of Druid religion | 15 | - | 2 | - | - |
+| Guile | sustained lies | 15 | - | 2 | - | - |  
 | Magic Lore | Spirit Powers | 30 | - | 3 + 2 | - | - |  
 | Cult of Diedne | Rituals | 30 | - | 3 | - | - |  
-| Profession chamberlain | | 15 | - | 2 | - | - |  
+| Profession chamberlain | etiquette | 15 | - | 2 | - | - |  
 | Leadership | Religious | 15 | - | 2 | - | - |
 | Medicine | Influenza | 30 | - | 3 | - | - |
 | Chirurgie | Birth | 30 | - | 3 | - | - |
-| Concentration | | 15 | - | 2 | - | - |
-| - | - | - | - | - | - | - |
+| Concentration | Powers | 15 | - | 2 | - | - |
+| Teaching | small groups | 15 | - | 2 | - | - |
