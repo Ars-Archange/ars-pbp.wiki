@@ -83,7 +83,7 @@
 | **Muto** | 1 | 15 | 5 | 16 |---|
 | **Intellego** | 1 | 14 | 5 | 15 |---|
 | **Perdo** | 1 | 12 | 4 | 13 |---|
-| **Rego** | 36 | 44 | 11 | 77 |---|
+| **Rego** | 36 | 59 | 13 | 92 |---|
 | _Animal_ | 0 |---|---|---|---|
 | _Aquam_ | 0 |---|---|---|---|
 | _Auram_ | 0 |---|---|---|---|
@@ -122,12 +122,16 @@ In an laboratory at the covenant: Intelligence +2, Magic Theory +6 (Inventing Sp
 * Lunar Possession: Enslave the Mortal Mind (ArM, p.152), but Touch and Moon - ReMe 45
 * Handshake of Bonding: as Minute of Reckoning (HP, p.80), but Touch and Group and allows spells up to 15-th level - ReVi 10
 * Lunar Sustenance: as Maintaining the Demanding Spell (ArM, p.162), but Moon - ReVi 25
+* Room of Napping: as "Call to Slumber", but Touch, Room, Sun, which means that no one in the room can wake up while the spell is in effect - ReMe 25
 
 ### Spells That Are Cast Easily
 * Chamber of Connections: as Minute of Reckoning (HP, p.80), but Touch and Room and allows spells up to 15-th level - ReVi 10
 * Wider Pathway: as Minute of Reckoning (HP, p.80), but Touch and allows spells up to 30-th level - ReVi 15
 * Cursory Understanding: Thoughts Within Babble (ArM, p.149), but Touch, Individual, Concentration so that it allows Crataegus to understand what target of the spell is hearing - InMe 15
 * Borrow the Sense of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Concentration; and for the desired sense - InMe 15
+
+### Items of Note
+* Ring of Elderly Demise: ReVi B5 "Control a target’s mental state", Touch +1, Room +2, Diameter +1; is a simple band of metal, worn as a ring; command word is "Payback", uttered by the wearer; Every person in the room is put to sleep for a Diameter and cannot be woken up during this time; 34 points of Lab Total were dedicated towards Penetration; Effect level: 20, Penetration 68.
 
 ### Heartbeast
 * Oak: Int +2, Per -2, Com -3, Pre -3, Str +8, Sta +5, Dex -1, Qik -5
@@ -195,4 +199,8 @@ Magushood:
 * 1199: Inventing Lunar Sustenance (25), Concentration 5
 * 1200: Adventure (1 Creo, 2 Intellego, 3 Guile), Reading "The Source of Life" (13 Creo), Reading "The Power of Knowledge" (12 Intellego), Reading "Alfredo le Vert's journey" (15 Muto)
 * 1201: Reading "Magic Combat Techniqus" (12 Perdo), Reading "Collection of decisions of the great tribunal of 982" (11 Hermetic Code), Learning more about Montpellier (7 Montpellier Lore), Reading "Imperium" (15 Rego)
-* 1202: Reading "Mercurian Magic" (11 Rego), Reading "Imperium" (15 Rego)
+* 1202: Reading "Mercurian Magic" (11 Rego), Reading "Imperium" (15 Rego), Inventing "Room of Napping", Creating Charged item "Ring of Elderly Demise"
+Lab totals:
+"Room of Napping": Rego 11, Mentem 23, Intelligence +2, Magic Theory (Inventing Spells) +7, Aura +5, Ways +3; Total +50
+"Ring of Elderly Demise": Rego 11, Mentem 23, Intelligence +2, Magic Theory +6, Aura +5, Ways +3, Similar Spell (Room of Napping) +5; Total +54
+* 1203: Reading "Imperium" (15 Rego)
