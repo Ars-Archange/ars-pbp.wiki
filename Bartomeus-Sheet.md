@@ -4,9 +4,9 @@
 
 <img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/99b5039c-50a6-4d8a-b20c-edea935c02d6" width="500" />
 
-_Bartomeus in 1202_
+_Bartomeus in 1203_
 
-Current Year: Fall 1202
+Current Year: End of Winter 1202
 
 ### **From The Chronicles of Bartomeus DelBosc ex Bonisagus, Collected by Hildegard of Châteaurenard**
 
@@ -92,7 +92,7 @@ Swim | Diving |   |  |   |   |   |  |   |  
 Survival | Forests | 1 | 5 | 5 |   |   |   |   |  
   |   |   | 0 |   |   |   |   |   |  
 Academic Abilities |   |   | 0 |   |   |   |   |   |  
-Artes   Liberales | Ritual Magic | 2 | 19 |   |   | 5 |   | 14  |  
+Artes   Liberales | Ritual Magic | 2 | 18 |   |   | 5 |   | 13  |  
 Latin | Hermetic Usage | 4 | 50 |   |   | 50 |   |   |  
 Philosophiae | Ritual Casting | 1 | 5 |   |   | 5 |   |   |  
   |   |   |   |   |   |   |   |   |  
@@ -115,25 +115,25 @@ Second Sight | Faerie | 2 | 15 |   |   |  | 15 |   |  
 
 ###  Arts
 
-Hermetic   Arts | Score | XP Total | At Gauntlet | Post | Affinty XP | Game XP | Notes
+Hermetic   Arts | Score | XP Total | At Gauntlet | Post | Affinity XP | Game XP | Notes
 -- | -- | -- | -- | -- | -- | -- | --
-Creo | 8 | 41 | 15 |   |   | 26 |  
-Intellego |18 | 171 | 83 | 6 | 30 | 51 | Affinity
+Creo | 10 | 55 | 15 |   |   | 40 |  
+Intellego |18 | 172 | 83 | 6 | 30 | 53 | Affinity
 Muto | 5 | 16 |   | 15 | 1 |   |  
 Perdo | 5 | 15 | 15 |   |   |   |  
 Rego | 5 | 15 | 15 |   |   |   |  
 Animal | 3 | 7 | 6 |   |   | 1  |  
-Auram | 4 | 11 |   | 6 |   | 5 |  
-Aquam | 3 | 7 | 6 |   |   |  1 |  
-Corpus | 5 | 20 | 6 | 9 |   | 5 |  
+Auram | 4 | 12 |   | 6 |   | 6 |  
+Aquam | 6 | 21 | 6 |   |   |  15 |  
+Corpus | 6 | 21 | 6 | 9 |   | 6 |  
 Herbam | 3 | 7 | 6 |   |   | 1  |  
-Ignem | 4 | 11 | 6 |   |   | 5 |  
+Ignem | 4 | 12 | 6 |   |   | 6 |  
 Imaginem | 5 | 15 |   | 15 |   |   |  
 Mentem | 5 | 15 | 6 | 9 |   |   |  
 Terram | 8 | 36 | 6 | 30 |   |   |  
-Vim | 11 | 71 | 50 |   |   | 21 | Affinity
+Vim | 11 | 72 | 50 |   |   | 22 | Affinity
   |   |   |   |   |   |   |  
-  | Total | 369 | 220 | 90 |   |   |  
+  | Total | 491 | 220 | 90 | 31  | 150  |  
 
 
 ###  Spells
