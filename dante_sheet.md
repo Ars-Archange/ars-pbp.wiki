@@ -6,11 +6,11 @@
 
  Personality Traits : Practical +2,  Reliable +2, Temperate +3
 
- Age : 47
+ Age : 49
 
  Born : 1155
 
- Last Updated : Winter 1202
+ Last Updated : Spring 1204
 
  Confidence : 1 (5)
 
@@ -74,7 +74,7 @@
 | Guile | Body Language | 5 | - | 1 | - | - |
 | House of Merineta Lore | Path of Arcadia | 30 | - | 3 | - | - |
 | Leadership | Covefolk | 15 | - | 2 | - | - |
-| Music | Singing | 10 | - | 1 | - | - |
+| Music | Singing | 23 | - | 2 | - | - |
 | Magic Theory | Rego | 75 | - | 5 | - | - |
 | Parma Magica | Teram | 15 | - | 2 | - | - |
 | Penetration | Rego | 30 | - | 3 | - | - |
@@ -350,3 +350,7 @@ Age 47 season 4 Corpus 4 Ql 14 lvl 78
 Age 48 season 1 Vim 1 Ql Ql 10 lvl 16
 
 Age 48 season 2 Write lab Notes 2 exp toward Prof: Scribe 
+
+Age 48 season 3 Vim 2 Ql Ql 10 lvl 16
+
+Age 48 season 4 Renat teach Music source 13.
