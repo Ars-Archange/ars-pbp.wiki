@@ -62,6 +62,7 @@ Finesse | Imagonem | 30 | -- | 3 | -- | --
 Magic Theory | Spells | 50 | 13 | 4 | 63 | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
 Penetration | Mentem | 5 | -- | 1 | -- | --
+Gaelic | Welsh | -- | 10 | 1 | 10 | --
 Mastery (The Evil Eye) | Still | 5 | -- | 1 | -- | Still
 Mastery (Maintaining the Demanding Spell) | Still | 5 | -- | 1 | -- | Still
 Mastery (Wizard’s Leap) | Fast | 5 | -- | 1 | -- | Fast
