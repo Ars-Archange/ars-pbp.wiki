@@ -154,6 +154,7 @@ In play:
 <p>Summer 1202: Vim summa 10</p>
 <p>Autumn 1202: Perdo summa 12</p>
 <p>Winter 1202: Rego summa 15</p>
+<p>Spring 1203: Learning Gaelic (Welsh) from Damari</p>
 
 <!--EndFragment-->
 </body>
