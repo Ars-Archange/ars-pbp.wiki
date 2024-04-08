@@ -4,7 +4,7 @@
 
  Personality Traits : Ambitious Dreamer +5, Romantic +2, Content -3
 
- Age : 28  
+ Age : 31 (Advanced through Winter 1202)  
  Born : 1172
 
  Confidence : 1 (4)  
@@ -33,9 +33,10 @@
 
 |Ability|Speciality|Score|XP|Comment|
 |---|---|---|---|---|
+| Area Lore: Cantus Arboretum | Personages | 1 | 7 | - |
 | Area Lore: Montpellier | nobles | 2 | 15 | - |
 | Athletics | dancing | 2 | 15 | - |
-| Artes Liberales | musical theory | 2 | 15 | - |
+| Artes Liberales | musical theory | 2 | 29 | - |
 | Awareness | eavesdropping | 3 | 15 | - |
 | Bargain| lodgings | 2 | 15 | - |
 | Brawl | dodge | 1 | - | - |
@@ -49,12 +50,13 @@
 | Intrigue | gossip! | 2 | 15 | - |
 | Language: Occitan | Provencal | 5 | 75 | Native |
 | Language: Latin | clergy | 2 | 15 | - |
-| Music | composing | 5 | 75 | - |
-| Profession: Troubador | what songs to sing | 4 | 50 | - |
+| Music | composing | 5 | 81 | - |
+| Profession: Troubador | what songs to sing | 4 | 56 | - |
 | Second Sight | disguises | 2 | 15 | Faerie |
 | Single Weapon | short sword | 2 | 15 | - |
-| Stealth | in crowds | 1 | 5 | - |
+| Stealth | in crowds | 1 | 5 | - |14
 | Survival | roadside camps | 3 | 30 | - |
+| Teaching | Children | 1 | 5 | - |
 | Theology | heresy | 1 | 5 | - |
 | Wilderness Sense | resources | 3 | 30 | Faerie |
 
@@ -73,3 +75,16 @@ Ivona is a tall and willowy woman, with slender and delicate curves.  She keeps 
 Renat is a man of slight build and beautiful features.  His hair is a dirty blonde (in fact, actually dirty to hide the blue) and usually tied back with blue ribbons out of his face.  He catches quite a lot of eyes with his fair and delicate appearance and sweet voice, from both men and women, and though Renat loves songs of romance and teasing, he seems adverse to ever trying to recreate any of those love songs himself.  He is known to dislike horses, claiming they remind him too much of his mother, and avoids riding and wagons - and travelling on foot leads to more inspiration for stories.  
 
 ###  Advancement log
+| Season | Source | Topic | XP |
+|1200 Spring | Lifestyle/Exposure | Music | 2 |
+|1200 Summer | Lifestyle/Exposure | Prof: Troubadour | 2 |
+|1200 Autumn |  Practice: Area Lore | Area Lore: Cantus Arboretum | 7 |
+|1200 Winter | Practice: Teaching Covenant Children | Teaching | 4 |
+|1201 Spring | Lifestyle/Exposure | Music | 2 |
+|1201 Summer | Lifestyle/Exposure | Profession: Troubadour | 2 |
+|1201 Autumn | Read "_De las basas de las arts liberalas_" | Artes Liberales | 14 |
+|1201 Winter | Practice: Teaching Covenant Children | Teaching | 4 |
+|1202 Spring | Lifestyle/Exposure | Music | 2 |
+|1202 Summer | Lifestyle/Exposure | Profession: Troubadour | 2 |
+|1202 Autumn | Practice: Teaching Covenant Children | Teaching | 4 |
+|1202 Winter | Exposure as educator | Teaching | 2 |
