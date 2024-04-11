@@ -14,7 +14,7 @@ Age : 24
 
 Born :  1179
 
-Last Updated : Spring  1203
+Last Updated : end of Spring  1203
 
 Confidence : 1 (3)
 
@@ -52,7 +52,7 @@ Confidence : 1 (3)
 |---|---|---|---|---|---|---|
 |Language Occitan | Provençal | free | - | 5 | - | - |
 | Latin | Read | 50 | - | 4 | - | - |
-| Gaelic | (Read) | 45 | - | 3 | - | - |
+| Gaelic | Read | 42 | - | 3 | - | - |
 | Artes Liberales | Latin, Ogham | 15 | - | 2 | - | - |
 | Charm | opposite gender | 15 | - | 2 | - | - |
 | Folk Ken | believer of Druid religion | 15 | - | 2 | - | - |
@@ -65,3 +65,4 @@ Confidence : 1 (3)
 | Chirurgie | Birth | 30 | - | 3 | - | - |
 | Concentration | Powers | 15 | - | 2 | - | - |
 | Teaching | small group (3-6) | 15 | - | 2 | - | - |
+| Riding | horse | 5 | - | 1 | - | - |
