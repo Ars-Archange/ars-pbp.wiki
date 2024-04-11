@@ -16,7 +16,7 @@ Born :  1179
 
 Last Updated : end of Spring  1203
 
-Confidence : 1 (3)
+Confidence : 1 (2)
 
 **Virtues**
 
