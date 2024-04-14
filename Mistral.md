@@ -93,18 +93,20 @@ Susceptible to Deprivation
 
 ## Abilities
 
+
 Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 -- | -- | -- | -- | -- | -- | --
-Total |   |   | 710 | 415 | 0 |  
+Total |   |   | 804 | 415 | 0 |  
 General Abilities |   |   |   |   |   |  
 Area Lore (Occitan) | Legends | 2 | 15 | 15 |   |  
 Area Lore (Local Area) | Magical Places | 2 | 15 | 15 |   |  
-Athletics | Flying | 6 | 105 | 30 |   | Starts 5 Accomplished Flyer
+Athletics | Flying | 6 | 121 | 30 | 16 | Starts 5 Accomplished Flyer
 Awareness | Smell | 5 | 75 | 25 |   | Starts 4
 Brawl | Claws | 6 | 105 | 90 |   | Starts 2
+Charm | First Impressions | 2 | 17 |   | 17 |  
 Concentration | Spells | 4 | 50 | 50 |   |  
 Etiquette | Order | 2 | 15 | 15 |   |  
-Folk Ken | Peasants | 2 | 15 | 15 |   |  
+Folk Ken | peasants | 2 | 15 | 15 |   |  
 Guile | Fast Talk | 2 | 15 | 15 |   |  
 Hunt | Predators | 4+2 | 50 |   |   | Pursuit Predator + Keen Smell
 Intrigue | Dragonkind | 2 | 15 | 15 |   |  
@@ -113,11 +115,13 @@ Stealth | Stalking | 2 | 15 | 15 |   |  
 Swim | Diving | 2 | 15 | 15 |   |  
 Survival | Forests | 5 | 75 |   |   | Survival 5
   |   |   |   |   |   |  
+Academic Abilities |   |   |   |   |   |  
+Artes Liberales | Music | 2 | 22 |   | 22 |  
   |   |   |   |   |   |  
 Arcane   Abilities |   |   |   |   |   |  
 Faerie Lore | Regiones | 2 | 15 | 15 |   |  
 Magic Lore | Regiones | 2 | 15 | 15 |   |  
-Magic Theory |   |   | 0 |   |   |  
+Magic Theory |   | 3 | 39 |   | 39 |  
 Finesse | Aurum | 1 | 10 | 10 |   |  
 Penetration | Aurum | 3 | 30 | 30 |   |  
   |   |   |   |   |   |  
@@ -127,6 +131,7 @@ Second Sight | Magical Beasts | 3 | 30 | 30 |   |  
 Languages |   |   |   |   |   |  
 Living Language: Occitan | Poetry | 5 |   |   |   | Fam. Bond
 Dead Language: Latin | Academic | 4 |   |   |   | Fam. Bond
+
 
 ## Powers
 
