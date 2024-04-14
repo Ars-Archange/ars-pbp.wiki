@@ -53,7 +53,7 @@ Survival | Forests | 5 | -- | 1 | -- | --
 Profession (Troubadour) | Heroic Tales | 75 | -- | 5 | -- | --
 Enchanting Music | Inspiration | 50 | -- | 4 | -- | Puissant +2
 Diedne Lore | -- | 5 | -- | 1 | -- | --
-Artes Liberales| Music | 5 | -- | 1 | -- | --
+Artes Liberales| Music | 5 | 14 | 2 | 19 | --
 Latin | Hermetic | 50 | - | 4 | - | -
 Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
 Faerie Lore | Montpellier | 5 | -- | 1 | -- | --
@@ -63,6 +63,7 @@ Magic Theory | Spells | 50 | 13 | 4 | 63 | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
 Penetration | Mentem | 5 | -- | 1 | -- | --
 Gaelic | Welsh | -- | 10 | 1 | 10 | --
+Ogham | Welsh | -- | 10 | 1 | 10 | --
 Mastery (The Evil Eye) | Still | 5 | -- | 1 | -- | Still
 Mastery (Maintaining the Demanding Spell) | Still | 5 | -- | 1 | -- | Still
 Mastery (Wizard’s Leap) | Fast | 5 | -- | 1 | -- | Fast
@@ -77,7 +78,7 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Creo |  2 | - | 1 | - | - |
 | Intellego | 15 | 30 | 9 |45 | - |
 | Muto |  15 | - | 5 | - | - |
-| Perdo |  10 | 12 | 6 | 22 | - |
+| Perdo |  10 | — | 4 | — | - |
 | Rego |  15 | 45 | 10 | 60 | - |
 | Animal |  1 |  | 1 | - | - |
 | Aquam |  0 |  | 0 | - | - |
@@ -152,9 +153,10 @@ In play:
 <p>Winter 1201: Vim summa 10</p>
 <p>Spring 1202: Rego summa 15</p>
 <p>Summer 1202: Vim summa 10</p>
-<p>Autumn 1202: Perdo summa 12</p>
+<p>Autumn 1202: Artes Liberales summa 14</p>
 <p>Winter 1202: Rego summa 15</p>
-<p>Spring 1203: Learning Gaelic (Welsh) from Damari</p>
+<p>Spring 1203: Learning Gaelic (Welsh) and Ogham (Welsh) from Damari</p>
+<p>Summer 1203: Adventure: Welsh Quest</p>
 
 <!--EndFragment-->
 </body>
