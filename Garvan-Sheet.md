@@ -12,7 +12,7 @@ Lineage
 : Tortoiseshell Cat
 
 Player
-: George
+: George (Barto and Archange for now)
 
 Magic Might
 : 18 (Animal) (base 15 + 3 for negative base size)
@@ -88,26 +88,36 @@ Vis
 
 # Abilities
 
-| Ability            | Spec.           | Start | XP | Score | xp | Remark |
-|--------------------|-----------------| :-    |----|----|----|----|
-| Latin      | Hermetic Usage | N/A |  | 4 | - | bonding |
-| Occitan    | Gascon         | N/A |  | 5 | - | bonding |
-| Athletics  | jumping      | 30 | 3 | - | - |
-| Awareness  | at night     | 50 | 4+2 | - | Puissant |
-| Brawl      | claws        | 30 | 3   |   |  | 
-| Hunt       | mice         | 50 | 4   |   |  |
-| Stealth    | stalking     | 50 | 4   |   |  |
-| Leadership | Intimidation | 50 | 4   |
-| Guile      | Bragging     | 15 | 2   |
-| Penetration| Mentem       | 15 | 2   |
-| Area Lore  | Local Forest | 15 | 2   |
-| Area Lore  | Montpellier  | 15 | 2   |
-| Premonitions| woodlands   | 10 | 2   |
-| Second Sight| ghosts      | 25 | 3   |
-| Shapeshifter|             |  - | 1   |
-| Finesse     | Terram      |  5 | 1   |
+Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
+-- | -- | -- | -- | -- | -- | --
+Total |   |   | 423 | 370 | 0 |  
+General Abilities |   |   |   |   |   |  
+Area Lore (Occitan) | Montpelier | 2 | 15 | 15 |   |  
+Area Lore (Local Area) | Local Forest | 2 | 19 | 15 | 4 |  
+Athletics | Jumping | 3 | 30 | 30 |   |  
+Awareness | At Night | 4+2 | 50 | 50 |   |  
+Brawl | Claws | 4 | 50 | 30 | 20 |  
+Guile | Bragging | 2 | 15 | 15 |   |  
+Hunt | Mice | 4 | 50 | 50 |   |  
+Leadership | Intimidation | 4 | 50 | 50 |   |  
+Stealth | Stalking | 4 | 58 | 50 | 8 |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+Arcane   Abilities |   |   |   |   |   |  
+Faerie Lore |   |   | 0 |   |   |  
+Magic Lore |   |   | 0 |   |   |  
+Magic Theory |   |   | 0 |   |   |  
+Finesse | Terram | 1 | 5 | 5 |   |  
+Penetration | Mentem | 2 | 15 | 15 |   |  
+  |   |   |   |   |   |  
+Supernatural Abilities |   |   |   |   |   |  
+Premonitions | Woodlands | 2 | 15 | 15 |   |  
+Second Sight | Ghosts | 4 | 51 | 30 | 21 |  
+  |   |   |   |   |   |  
+Languages |   |   |   |   |   |  
+Living Language: Occitan | Gascon | 5 |   |   |   | Fam. Bond
+Dead Language: Latin | Hermetic Usage | 4 |   |   |   | Fam. Bond
 
-**Total** 355/360
 
 # Backstory
 
