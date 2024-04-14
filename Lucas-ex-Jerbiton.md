@@ -53,7 +53,7 @@ Survival | Forests | 5 | -- | 1 | -- | --
 Profession (Troubadour) | Heroic Tales | 75 | -- | 5 | -- | --
 Enchanting Music | Inspiration | 50 | -- | 4 | -- | Puissant +2
 Diedne Lore | -- | 5 | -- | 1 | -- | --
-Artes Liberales| Music | 5 | 14 | 2 | 19 | --
+Artes Liberales| Music | 5 | 14 | 2 | 19 | Alphabets: Latin, Ogham
 Latin | Hermetic | 50 | - | 4 | - | -
 Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
 Faerie Lore | Montpellier | 5 | -- | 1 | -- | --
@@ -62,8 +62,7 @@ Finesse | Imagonem | 30 | -- | 3 | -- | --
 Magic Theory | Spells | 50 | 13 | 4 | 63 | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
 Penetration | Mentem | 5 | -- | 1 | -- | --
-Gaelic | Welsh | -- | 10 | 1 | 10 | --
-Ogham | Welsh | -- | 10 | 1 | 10 | --
+Gaelic | Welsh | -- | 10 | 1 | 10 | Ogham Alphabet
 Mastery (The Evil Eye) | Still | 5 | -- | 1 | -- | Still
 Mastery (Maintaining the Demanding Spell) | Still | 5 | -- | 1 | -- | Still
 Mastery (Wizard’s Leap) | Fast | 5 | -- | 1 | -- | Fast
