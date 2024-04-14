@@ -69,16 +69,16 @@ Vis
 + 2x Greater Power (+6)
     + Aura of Rightful Authority (20 levels)
     + Whispers Through the Black Gate (15 levels)
-    + Viper’s Gaze (15 levels)
+    + Viper’s Gaze (15 levels) 
     + Prying Eyes (5 levels)
-    + Pass the Unyielding Portal (5 levels)
-    + Feline Lullaby (10 points)
-    + Moving Objects with the Mind (30 levels) 2pt 
+    + Pass the Unyielding Portal (5 levels) (
+    + Feline Lullaby (10 points) (Call to Slumber)
+    + Moving Objects with the Mind (30 levels) 2pt (Unseen Arm, Sight Range)
       (spent one mastery point left over from personal powers)
 + 2x Personal Power (+2) 
-    + Cat Like a Shadow (15 levels) 2pt
-    + Puffed Up and Hissing (10 levels) 1pt
-    + Unmarked Passage (20 levels) 2pt
+    + Cat Like a Shadow (15 levels) 2pt (Veil of Invisibility)
+    + Puffed Up and Hissing (10 levels) 1pt (Beast of Outlandish Size)
+    + Unmarked Passage (20 levels) 2pt (Trackless Step)
 + Premonitions (+1)
 + Second Sight (+1)
 + 2x Improved Characteristics (+2)
