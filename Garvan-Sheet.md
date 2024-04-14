@@ -47,7 +47,7 @@ Vis
 + Sharp Ears (+1) [mundane cat]
 + Nocturnal (Minor Personality) [mundane cat]
 + Proud (Major Personality) 
-+ Visions (-1; Story)
++ Premonitions (-1; Story)
 + Small Frame (-1). Gigantic (+3)
 
 **Total +7/-7**
