@@ -40,6 +40,9 @@ Warping: 2 (18)
 * The Silver Cord: +1 (5 pts)
 * The Bronze Cord: +3 (30 pts)
 
+* Empowered Bond: Mental Communication
+
+
 **Wizard's Sigil**:  Faint Threads of light manifest coming from random directions to weave into orderly patterns of complexity based on the magnitude of the spell. These patterns then fade away from one's peripheral vision. 
 
 
