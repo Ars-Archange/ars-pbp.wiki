@@ -35,6 +35,10 @@ Personality Traits
 Vis
 : 4 pawns, Animal, in eyes. 
 
+## Empowered Bond
++ Mental Communication
+
+
 # Virtues/Qualities and Flaws/Inferiorities
 
 ## Virtues and Flaws
