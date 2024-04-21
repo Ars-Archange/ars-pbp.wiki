@@ -9,7 +9,7 @@
 
  Born : 1168
 
- Last Updated : Summer 1202
+ Last Updated : Autumn 1202
 
  Confidence : 2 (6)
 
@@ -74,14 +74,14 @@
 | Perdo | - | - | - | - | - |
 | Rego | 78 | - | 12 | 78 | - |
 | Animal | - | - | - | - | - |
-| Aquam | 120 | 2 | 15 | 122 | 48 + 74 from Elemental Magic |
-| Auram | 120 | 2 | 15 | 122 | 48 + 74 from Elemental Magic |
+| Aquam | 120 | 2 | 15 | 123 | 48 + 75 from Elemental Magic |
+| Auram | 120 | 2 | 15 | 124 | 50 + 74 from Elemental Magic |
 | Corpus | - | 48 | 9 | 48 | - |
 | Herbam | - | - | - | - | - |
-| Ignem | 120 | 2 | 15 | 122 | 48 + 74 from Elemental Magic |
+| Ignem | 120 | 2 | 15 | 123 | 48 + 75 from Elemental Magic |
 | Imaginem | - | - | - | - | - |
 | Mentem | - | 15 | 5 | 15 | - |
-| Terram | 120 | 4 | 15 | 124 | 52 + 72 from Elemental Magic |
+| Terram | 120 | 4 | 15 | 125 | 52 + 73 from Elemental Magic |
 | Vim | 21 | - | 6 | 21 | - |
 
 ###  Spells
@@ -98,13 +98,13 @@
 | Shriek of the Impending Shafts | InHe | 15 | R:Per, D:Sun, T:Hearing | - |
 | Foras Vim | ReTe | 15 | R:Voice, D:Mom, T:Group | - |
 | Conjuring the river tower | CrTe | 20 | R: Touch, D: Mon, T: Ind, Ritual | [Discord link to description](https://discord.com/channels/1162701816346181682/1174031614142058618/1213915820288253995) |
-| - | - | - | - | - |
+| Wings of the Soaring Wind | Cr(Re)Au | 30 | R:Touch, D:Conc, T:Ind | Major Side Effect: All within voice range feel cold. This doesn't actually change the temperature. |
 | - | - | - | - | - |
 | - | - | - | - | - |
 
 ### Equipment
 
-1 Perdo vis
+2 Perdo vis
 
 ### Background Notes
 * Savaric was picked up as an apprentice by a member of House Tytalus relatively early on, and he grew up at the covenant and has had very little contact with the outside world. He doesn't have a love-hate relationship with his parents as is typical of many members of the House, globally feeling a bond with the local magis as a result of the covenant's Diedne background. He was raised, however, on a strange mix of Diedne pagan upbringing and calliclean ethics. However, he sees the strangehold on power that the elder magi of the covenant have as a result of the charter as a challenge to be overcome. He chooses his time of testing their limits, but fully intends to either force through change for the younger magi, or gain acceptance as an equal.
