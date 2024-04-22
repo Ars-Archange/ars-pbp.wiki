@@ -52,7 +52,7 @@
 | Magic Lore | Beasts of Virtue | 1 | 5 | -|
 | Magic Theory | inventing spells | 5 | 103 | - |
 | Parma Magica | Mentem | 3 | 30 | - |
-| Shapeshifter | while wounded | 3 | 30 | - |
+| Shapeshifter | while wounded | 3 | 30 | [Menagerie of Forms](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_menagerie) |
 | Stealth | natural areas | 2 | 15 | - |
 | Survival | highlands | 2 | 15 | - |
 | Swim | rivers | 1 | 5 | - |
