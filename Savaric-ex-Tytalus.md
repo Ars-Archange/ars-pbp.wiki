@@ -9,7 +9,7 @@
 
  Born : 1168
 
- Last Updated : Autumn 1202
+ Last Updated : Winter 1202
 
  Confidence : 2 (6)
 
@@ -51,9 +51,9 @@
 | Artes Liberales | ceremonial | 5 | - | 1 | 5 | - |
 | Philosophae | ceremonial | 5 | - | 1 | 5 | - |
 | Penetration | Rego | 15 | - | 2 | 15 | - |
-| Finesse |  | - | - | - | - | - |
+| Finesse | precision | - | 15 | 2 | 15 | - |
 | Concentration | spells | 5 | - | 1 | 5 | - |
-| Magic Theory | spells | 75 | 4 | 5 | 81 | - |
+| Magic Theory | spells | 75 | 19 | 5 | 96 | - |
 | Ride | familiar | 5 | - | 1 | 5 | - |
 | Swim | underwater | 5 | - | 1 | 5 | - |
 | Diedne Lore | experimental scripts | 5 | - | 1 | 5 | - |
@@ -74,14 +74,14 @@
 | Perdo | - | - | - | - | - |
 | Rego | 78 | - | 12 | 78 | - |
 | Animal | - | - | - | - | - |
-| Aquam | 120 | 2 | 15 | 123 | 48 + 75 from Elemental Magic |
-| Auram | 120 | 2 | 15 | 124 | 50 + 74 from Elemental Magic |
+| Aquam | 120 | 3 | 15 | 124 | 48 + 76 from Elemental Magic |
+| Auram | 120 | 6 | 15 | 126 | 52 + 74 from Elemental Magic |
 | Corpus | - | 48 | 9 | 48 | - |
 | Herbam | - | - | - | - | - |
-| Ignem | 120 | 2 | 15 | 123 | 48 + 75 from Elemental Magic |
+| Ignem | 120 | 3 | 15 | 124 | 48 + 76 from Elemental Magic |
 | Imaginem | - | - | - | - | - |
 | Mentem | - | 15 | 5 | 15 | - |
-| Terram | 120 | 4 | 15 | 125 | 52 + 73 from Elemental Magic |
+| Terram | 120 | 4 | 15 | 126 | 52 + 74 from Elemental Magic |
 | Vim | 21 | - | 6 | 21 | - |
 
 ###  Spells
