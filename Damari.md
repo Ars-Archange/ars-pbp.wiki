@@ -67,6 +67,6 @@ Confidence : 1 (2)
 | Teaching | small group (3-6) | 15 | - | 2 | - | - |
 | Riding | horse | 5 | - | 1 | - | - |
 
-Power Poll 15
+Might Poll (30) 15
 
 Damona's power: Purifying water on a river, making it grow more fish and any Aq effect of le et 10 or less.
