@@ -69,4 +69,4 @@ Confidence : 1 (2)
 
 Might Poll (30) 15
 
-Damona's power: Purifying water on a river, making it grow more fish and any Aq effect of le et 10 or less.
+Damona's power: Purifying water on a river, making it grow more fish and any Aq effect of 10 or less.
