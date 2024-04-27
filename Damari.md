@@ -14,7 +14,7 @@ Age : 24
 
 Born :  1179
 
-Last Updated : end of Spring  1203
+Last Updated : end of Autumn  1203
 
 Confidence : 1 (3)
 
