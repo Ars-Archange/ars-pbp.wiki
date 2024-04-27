@@ -16,7 +16,7 @@ Born :  1179
 
 Last Updated : end of Spring  1203
 
-Confidence : 1 (2)
+Confidence : 1 (3)
 
 **Virtues**
 
@@ -58,7 +58,7 @@ Confidence : 1 (2)
 | Folk Ken | believer of Druid religion | 15 | - | 2 | - | - |
 | Guile | sustained lies | 15 | - | 2 | - | - |  
 | Magic Lore | Spirit Powers | 30 | - | 3 + 2 | - | - |  
-| Cult of Diedne | Rituals | 30 | - | 3 | - | - |  
+| Cult of Diedne | Rituals | 36 | - | 3 | - | - |  
 | Profession chamberlain | etiquette | 15 | - | 2 | - | - |  
 | Leadership | Religious | 15 | - | 2 | - | - |
 | Medicine | Influenza | 30 | - | 3 | - | - |
@@ -66,7 +66,13 @@ Confidence : 1 (2)
 | Concentration | Powers | 15 | - | 2 | - | - |
 | Teaching | small group (3-6) | 15 | - | 2 | - | - |
 | Riding | horse | 5 | - | 1 | - | - |
+| Survival | River | 5 | - | 1 | - | - |
+| Hermetic Order | history | 5 | - | 1 | - | - |
 
-Might Poll (30) 15
+Might Poll (30) 10
 
 Damona's power: Purifying water on a river, making it grow more fish and any Aq effect of 10 or less.
+
+Exp 
+1203/2 7 exp Adventure (2 xp Hermetic Order / 5 exp Survival River)
+1203/3 Teaching from Spirit 6 exp Cult of Diedne 3 exp Hermetic Order 
