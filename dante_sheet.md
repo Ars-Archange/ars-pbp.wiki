@@ -56,6 +56,7 @@
 |---|---|---|---|---|---|---|
 | Occitan | Auvergnat| native |  | 5 | - | - |
 | Latin | Hermetic | 75 | - | 5 | - | - |
+| Classical Greek | Attic | 32 | - | 3 | - | - |
 | Athletics | Jumping | 5 | - | 1 | - | - |
 | Area Lore Occitania | Covenants | 30 | - | 3 | - | - |
 | Artes Liberales | Ritual Magic | 05 | - | 1 | - | Latin |
@@ -97,7 +98,7 @@
 | Ignem | 15 |  | 5 | - | - |
 | Imaginem | 15 |  | 5 | - | - |
 | Mentem | 15 |  | 5 | - | - |
-| Vim | 35 |  | 7 | - | - |
+| Vim | 45 |  | 9 | - | - |
 
 Sigil: Spring Ornaments
 
@@ -354,3 +355,9 @@ Age 48 season 2 Write lab Notes 2 exp toward Prof: Scribe
 Age 48 season 3 Vim 2 Ql Ql 10 lvl 16
 
 Age 48 season 4 Renat teach Music source 13.
+
+Age 49 Season 1 Vim 3 Ql Ql 10 lvl 16
+
+Age 49 Season 2 Classical Greek 16 exp
+
+Age 49 Season 3 Classical Greek 16 exp
