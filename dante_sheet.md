@@ -10,7 +10,7 @@
 
  Born : 1155
 
- Last Updated : Spring 1204
+ Last Updated : end of Autumn 1204
 
  Confidence : 1 (5)
 
