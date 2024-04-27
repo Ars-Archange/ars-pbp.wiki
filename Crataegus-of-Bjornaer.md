@@ -56,7 +56,7 @@
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
 | Magic Theory | Inventing Spells | 50 | 0 | 4+2 | 50 | Puissant |
-| Parma Magica | Herbam | 30 | 0 | 3 | 30 |---|
+| Parma Magica | Herbam | 30 | 5 | 3 | 35 |---|
 | Penetration | Vim | 5 | 0 | 1 | 5 |---|
 | Concentration | Trees | 5 | 0 | 1 | 5 |---|
 | Gothic | Initiations | 5 | 0 | 1 | 5 |---|
@@ -69,11 +69,12 @@
 | Charm | Pleas | 30 | 0 | 3 | 30 |---|
 | Intrigue | Rumours | 30 | 0 | 3 | 30 |---|
 | Folk Ken | Violence | 30 | 0 | 3 | 30 |---|
-| Guile | Blatant lies | 0 | 3 | 0 | 3 |---|
+| Guile | Blatant lies | 0 | 5 | 0 | 5 |---|
 | Occitan | Provençal | native |---| 5 |---|---|
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|
 | Hermetic Code | Scrying | 11 | 0 | 1 | 11 |---|
-| Montpellier Lore | Intrigues | 7 | 0 | 1 | 7 |---|
+| Montpellier Lore | Intrigues | 0 | 7 | 1 | 7 |---|
+| Lunar Possession | --- | 0 | 5 | 1 | 5 | Is a Mastery of the spell with the following Abilities: Penetration |
 
 ###  Arts
 
@@ -119,7 +120,7 @@ In an laboratory at the covenant: Intelligence +2, Magic Theory +6 (Inventing Sp
 * Borrow the Eyes of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Sun - InMe 20
 * Borrow the Ears of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Sun, and targeting hearing - InMe 20
 * Wide Causeway: Minute of Reckoning, but Touch and allows spells up to 45-th level - ReVi 30
-* Lunar Possession: Enslave the Mortal Mind (ArM, p.152), but Touch and Moon - ReMe 45
+* Lunar Possession: Enslave the Mortal Mind (ArM, p.152), but Touch and Moon - ReMe 45; Mastery 1 : Penetration
 * Handshake of Bonding: as Minute of Reckoning (HP, p.80), but Touch and Group and allows spells up to 15-th level - ReVi 10
 * Lunar Sustenance: as Maintaining the Demanding Spell (ArM, p.162), but Moon - ReVi 25
 * Room of Napping: as "Call to Slumber", but Touch, Room, Sun, which means that no one in the room can wake up while the spell is in effect - ReMe 25
@@ -203,4 +204,4 @@ Magushood:
 Lab totals:
 "Room of Napping": Rego 11, Mentem 23, Intelligence +2, Magic Theory (Inventing Spells) +7, Aura +5, Ways +3; Total +50
 "Ring of Elderly Demise": Rego 11, Mentem 23, Intelligence +2, Magic Theory +6, Aura +5, Ways +3, Similar Spell (Room of Napping) +5; Total +54
-* 1203: Reading "Imperium" (15 Rego)
+* 1203: Reading "Imperium" (15 Rego), Helping Bartomeus (5 Parma, 2 Guile), Establishing a proper Puppet in Bordeaux (5 Lunar Possession)
