@@ -76,5 +76,6 @@ Damona's power: Purifying water on a river, making it grow more fish and any Aq 
 
 |Date|Exp|
 |---|---|
-|1203/2 |7 exp Adventure (1xp Gaelic / 1 xp Hermetic Order / 5 exp Survival River)|
+|1203/1 |2 Exp for teaching Gaelic|
+|1203/2 |7 exp Adventure (1 exp Gaelic / 1 exp Hermetic Order / 5 exp Survival River)|
 |1203/3 |Teaching from Spirit 6+4 exp Cult of Diedne 3+1 exp Hermetic Order| 
