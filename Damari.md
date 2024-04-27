@@ -74,5 +74,6 @@ Might Poll (30) 10
 Damona's power: Purifying water on a river, making it grow more fish and any Aq effect of 10 or less.
 
 Exp 
-1203/2 7 exp Adventure (2 xp Hermetic Order / 5 exp Survival River)
-1203/3 Teaching from Spirit 6 exp Cult of Diedne 3 exp Hermetic Order 
+|Date|Exp|
+|1203/2 |7 exp Adventure (2 xp Hermetic Order / 5 exp Survival River)|
+|1203/3 |Teaching from Spirit 6 exp Cult of Diedne 3 exp Hermetic Order| 
