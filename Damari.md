@@ -52,13 +52,13 @@ Confidence : 1 (3)
 |---|---|---|---|---|---|---|
 |Language Occitan | Provençal | free | - | 5 | - | - |
 | Latin | Read | 50 | - | 4 | - | - |
-| Gaelic | Read | 42 | - | 3 | - | - |
+| Gaelic | Read | 43 | - | 3 | - | - |
 | Artes Liberales | Latin, Ogham | 15 | - | 2 | - | - |
 | Charm | opposite gender | 15 | - | 2 | - | - |
 | Folk Ken | believer of Druid religion | 15 | - | 2 | - | - |
 | Guile | sustained lies | 15 | - | 2 | - | - |  
 | Magic Lore | Spirit Powers | 30 | - | 3 + 2 | - | - |  
-| Cult of Diedne | Rituals | 36 | - | 3 | - | - |  
+| Cult of Diedne | Rituals | 40 | - | 3 | - | - |  
 | Profession chamberlain | etiquette | 15 | - | 2 | - | - |  
 | Leadership | Religious | 15 | - | 2 | - | - |
 | Medicine | Influenza | 30 | - | 3 | - | - |
@@ -76,5 +76,5 @@ Damona's power: Purifying water on a river, making it grow more fish and any Aq 
 
 |Date|Exp|
 |---|---|
-|1203/2 |7 exp Adventure (2 xp Hermetic Order / 5 exp Survival River)|
-|1203/3 |Teaching from Spirit 6 exp Cult of Diedne 3 exp Hermetic Order| 
+|1203/2 |7 exp Adventure (1xp Gaelic / 1 xp Hermetic Order / 5 exp Survival River)|
+|1203/3 |Teaching from Spirit 6+4 exp Cult of Diedne 3+1 exp Hermetic Order| 
