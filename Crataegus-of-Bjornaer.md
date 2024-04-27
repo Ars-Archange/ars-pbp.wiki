@@ -74,7 +74,7 @@
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|
 | Hermetic Code | Scrying | 11 | 0 | 1 | 11 |---|
 | Montpellier Lore | Intrigues | 0 | 7 | 1 | 7 |---|
-| Lunar Possession | --- | 0 | 5 | 1 | 5 | Is a Mastery of the spell with the following Abilities: Penetration |
+| Lunar Possession | --- | 0 | 5 | 1 | 5 | Penetration |
 
 ###  Arts
 
