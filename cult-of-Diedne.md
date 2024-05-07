@@ -37,6 +37,6 @@ Saint Peter (**Arawn**), king of Annwvyn. God of the afterlife.
 There are also two protector spirits of the Arboras valley.
 
 Saint John the Baptist (**Damona**), protector of sources. Each year, in April, a ceremony is held at the source of the valley's river, and the most beautiful calf of the herd is sacrificed to her, ensuring that the river will provide healthy water and plenty of fish.
-<spoiler>test</spoiler>
+Damona is a lvl 30 Spirit that have a Bond with [[Damari]].Its Powers are: _Purifying water on a river, making it grow more fish and any Aq effect of 10 or less._
 
 Saint Hubert (**Cernunnos**), the protector of forests. Each year, just after the autumn harvests, a ceremony is held in a secret sacred grove where a potion is brewed in a sacred cauldron. A torque is placed inside the cauldron during the full process. At the end, the potion is brought back to the village, where the whole community drinks some of it and will be protected by the forest. The main druid will keep the torque and gain a special link with the forest.
