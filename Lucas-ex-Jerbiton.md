@@ -56,8 +56,8 @@ Diedne Lore | -- | 5 | -- | 1 | -- | --
 Artes Liberales| Music | 5 | 14 | 2 | 19 | Alphabets: Latin, Ogham
 Latin | Hermetic | 50 | - | 4 | - | -
 Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
-Faerie Lore | Montpellier | 5 | -- | 1 | -- | --
-Magic Lore | Tales & Legends | 5 | 5 | 1 | 10 | --
+Faerie Lore | Montpellier | 5 | 2 | 1 | 7 | --
+Magic Lore | Tales & Legends | 5 | 2 | 1 | 7 | --
 Finesse | Imagonem | 30 | -- | 3 | -- | --
 Magic Theory | Spells | 50 | 13 | 4 | 63 | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
@@ -68,7 +68,7 @@ Mastery (The Evil Eye) | Still | 5 | -- | 1 | -- | Still
 Mastery (Maintaining the Demanding Spell) | Still | 5 | -- | 1 | -- | Still
 Mastery (Wizard’s Leap) | Fast | 5 | -- | 1 | -- | Fast
 Mastery (Veil of Invisibility) | Quiet | 5 | -- | 1 | -- | Quiet
-Mastery (Posing the Silent Question)| Quiet | 5 | -- | 1 | -- | Quiet
+Mastery (Posing the Silent Question)| Quiet | 5 | 1 | 1 | 6 | Quiet
 Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 
 ###  Arts
