@@ -4,7 +4,7 @@
 <p>Age : 39</p>
 <p>Apparent Age : 34</p> 
 <p>Born : 1164</p>
-<p>Last Updated : Winter 1202</p>
+<p>Last Updated : Autumn 1203</p>
 <p>Warping Points : 27 (11 years since gauntlet pre-play, 5 years under a longevity ritual)</p>
 <p>Warping Score : 2</p>
 <p>Confidence : 2 (3)</p>
@@ -57,12 +57,13 @@ Artes Liberales| Music | 5 | 14 | 2 | 19 | Alphabets: Latin, Ogham
 Latin | Hermetic | 50 | - | 4 | - | -
 Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
 Faerie Lore | Montpellier | 5 | -- | 1 | -- | --
-Magic Lore | Tales & Legends | 5 | -- | 1 | -- | --
+Magic Lore | Tales & Legends | 5 | 5 | 1 | 10 | --
 Finesse | Imagonem | 30 | -- | 3 | -- | --
 Magic Theory | Spells | 50 | 13 | 4 | 63 | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
 Penetration | Mentem | 5 | -- | 1 | -- | --
-Gaelic | Welsh | -- | 10 | 1 | 10 | Ogham Alphabet
+Gaelic | Welsh | -- | 18 | 2 | 18 | --
+Area Lore (Wales) | Villages | -- | 5 | 1 | 5 | --
 Mastery (The Evil Eye) | Still | 5 | -- | 1 | -- | Still
 Mastery (Maintaining the Demanding Spell) | Still | 5 | -- | 1 | -- | Still
 Mastery (Wizard’s Leap) | Fast | 5 | -- | 1 | -- | Fast
