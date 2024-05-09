@@ -22,6 +22,7 @@ Shapeshifting 3 - Wolf, Otter, Eagle
 > Characteristics: Int +2, Per +1, Pre -3, Com -5, Str -5, Sta +2, Qik +3, Dex +2  
 > Size: -3  
 > Virtues and Flaws: Ferocity (against water creatures), Puissant Swim; Carefree.  
+> _Virtues and Flaws from Human: Animal Ken, Puissant Brawl, Shapeshifter, Tough_  
 > Qualities: Amphibious, Pursuit Predator  
 
 > Combat:  
@@ -31,28 +32,27 @@ Shapeshifting 3 - Wolf, Otter, Eagle
 > Wound Penalties: -1 (1–2), –3 (3–4), –5 (5–6), Incapacitated (7–8), Dead (9+)  
 > Abilities: Atheltics 3 (running), Brawl 3+2 (natural weapon), Survival 3 (home terrain), Awareness 3 (food), Swim 4+2 (home terrain), Hunt 4 (prey)
 
-TEMPORARY
-Falcon (Falco)
-Characteristics: Cun –1, Per +3, Pre –1,
-Com 0, Str –6, Sta +2, Dex +1, Qik +6
-Size: –3
-Confidence Score: 1 (3)
-Virtues and Flaws: Ferocity (swooping at-
-tack), Keen Vision, Fragile Constitution
-Qualities: Accomplished Flier, Fast Flier,
-Keen Eyesight, Pursuit Predator, Extra
-Natural Weapons
-Personality Traits: Fierce +3
-Reputations: None
-Combat:
-Talons: Init +5, Attack +6, Defense +12,
-Damage –4
-Beak: Init +6, Atk +6, Defense +9, Damage –5
-Soak: -2
-Fatigue Levels: OK, 0/0, –1, –3, –5,
-Unconscious
-Wound Penalties: –1 (1–2), –3 (3–4), –5
-(5–6), Incapacitated (7–8), Dead (9+)
-Abilities: Athletics 5 (swift flight), Awareness
-4 (spotting prey), Brawl 2 (talons), Hunt 4
-(game birds), Survival 3 (cold climates)
+TEMPORARY Eagle (TC&TC) (Need to apply Rapax stats)
+
+Characteristics: Cun -1, Per +3, Pre -1, Com 0, Str -4, Sta +2, Dex +1, Qik +5 
+Size: -2 
+Confidence Score: 1 (3) 
+
+Virtues and Flaws: Ferocity (swooping attack), Keen Vision, Fragile Constitution 
+> _Virtues and Flaws from Human: Animal Ken, Puissant Brawl, Shapeshifter, Tough_  
+Qualities: Accomplished Flier, Fast Flier, Keen Eyesight, Pursuit Predator, Extra Natural Weapons, Grapple, Imposing Appearance x2 
+
+Personality Traits: Eagle +3, Fierce +3 
+Reputations: None 
+
+Combat: 
+Talons: Init +4, Attack +6, Defense +11, Damage -2 
+Beak: Init +5, Atk +6, Defense +8, Damage -3 
+Soak: -2 
+Fatigue Levels: OK, 0/0, -1, -3, -5, Unconscious 
+Wound Penalties: -1 (1-3), -3 (4-6), -5 (7-9), Incapacitated (10-
+12), Dead (13+) 
+Abilities: Athletics 5 (swift flight), Awareness 4 (spotting prey), Brawl 2 (talons), Hunt 4 (game birds), Survival 3 (cold climates) Natural 
+
+Weapons: The weapon statistics for a falcon&#39;s talons are Init -1, Atk +2, Def +3, Dam +2. The statistics for its beak are Init 0,
+Atk +3, Def +1, Dam +1. 
