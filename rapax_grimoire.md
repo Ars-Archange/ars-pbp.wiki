@@ -43,3 +43,10 @@
 > Draping a wolf-skull mask over the target's head as part of the casting, they gain the beastial head of a wolf.  For the duration, they can bite as a wolf(Teeth: Init 0, Atk +3, Def +1, Dam +1), and gain the wolf's Keen Sense of Smell and Sharp Ears.  Speech is usually impossible without additional spells.  
 > Base 10, +2 Sun, +1 Part  
 
+##Spells from other books
+
+###Clothe the Naked Form 
+CrHe 10 
+R: Touch, D: Sun, T: Ind 
+Creates an individual garment made of linen or cotton, most commonly undergarments such as the chainse or braies  Finesse roll determines the quality of the clothes; an Ease Factor of 6 results in a garment of standard quality. If an Ease Factor of 9 is achieved then the caster can specify the brightness of the dye and any regional variations in style. Julia uses this spell rather than The Tailor’s Craft Done in an Instant when she has no cloth at hand. 
+(Base 1, +1 Touch, +2 Sun, +2 treated and processed)
