@@ -15,9 +15,9 @@
 
 ###  storage in the lab
 
- 1 Mentem Vis
- 5 Faerie Corpus Vis
- Leap Of Homecoming lab note
+ * 1 Mentem Vis
+ * 5 Faerie Corpus Vis
+ * Leap Of Homecoming lab note
 
 ###  Virtues
 
