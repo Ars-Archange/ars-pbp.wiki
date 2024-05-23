@@ -13,10 +13,11 @@
  Last Updated : end of Autumn 1203
  Confidence : 1 (5)
 
-###  Vis storage in the lab
+###  storage in the lab
 
- 4 Mentem
- 1 Faerie Corpus
+ 1 Mentem Vis
+ 5 Faerie Corpus Vis
+ Leap Of Homecoming lab note
 
 ###  Virtues
 
