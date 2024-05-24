@@ -131,3 +131,5 @@ human families in the city, but finding city life rather boring,
 he kept walking out on them, and started roaming the country side
 and the forest.  It took a few years before he finally found the 
 covenant and adopted Bartomeus.
+
+# Seasons
