@@ -52,7 +52,7 @@
 | Magic Lore | Beasts of Virtue | 1 | 5 | -|
 | Magic Theory | inventing spells | 5 | 103 | - |
 | Parma Magica | Mentem | 3 | 30 | - |
-| Shapeshifter | while wounded | 3 | 30 | [Menagerie of Forms](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_menagerie) |
+| Shapeshifter | while wounded | 3 | 35 | [Menagerie of Forms](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_menagerie) |
 | Stealth | natural areas | 2 | 15 | - |
 | Survival | highlands | 2 | 15 | - |
 | Swim | rivers | 1 | 5 | - |
@@ -66,7 +66,7 @@
 | Muto | 15 | 130 | - |
 | Perdo | 3 | 7 | - |
 | Rego | 5 | 15 | - |
-| Animal | 15 | 125 | Affinity |
+| Animal | 15 | 130 | Affinity |
 | Aquam | 0 | 0 | - |
 | Auram | 0 | 0 | - |
 | Corpus | 15 | 126 | Affinity |
@@ -88,6 +88,7 @@
 | [Gift of the Leo](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_grimoire#gift-of-the-leo) | Muto Corpus | 20 | Req: Animal |
 | [Hekate's Dark Gift](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_grimoire#hekates-dark-gift) | Muto Corpus | 25 | Req: Animal |
 | Cloak of Black Feathers | Muto Corpus | 30 | Req: Animal. ArM5 p131 |
+| Hunger of the Sea Wolf | Muto Corpus | 30 | Req: Animal. |
 | Clothe the Naked Form | Creo Herbam | 10 | Magi of Hermes p 58 |
 
 ### Equipment
@@ -124,4 +125,7 @@ When Rapax's parens sent him as a representative to a burgeoning covenant of the
 | 1202 Autumn | Read _Alfredo le vert's journey_ | Muto | 15 |
 | 1202 Winter | Read _Alfredo le vert's journey_ | Muto | 15 |
 | 1203 Spring | Read _Alfredo le vert's journey_ | Muto | 15 |
+| 1203 Summer| Adventure into the watery regio | Shapeshifter + Animal | 5 + 1(2) |
+| 1203 Autumn | Lab Work: _Turn to Shark_ | Animal | 2(3) |
+
 </details>
