@@ -4,7 +4,7 @@
 
  Personality Traits : Compassionate +3, Animalistic +1, Reckless +2
 
- Age : 33  [through Summer 1202]
+ Age : 34  [through Spring 1203]
  Born : 1169
 
  Confidence : 1 (3)  
@@ -63,7 +63,7 @@
 |---|---|---|---|
 | Creo | 6 | 21 | - |
 | Intellego | 0 | 0 | - |
-| Muto | 12 | 89 | - |
+| Muto | 15 | 130 | - |
 | Perdo | 3 | 7 | - |
 | Rego | 5 | 15 | - |
 | Animal | 15 | 125 | Affinity |
@@ -111,8 +111,8 @@ When Rapax's parens sent him as a representative to a burgeoning covenant of the
 
 | Season | Source | Topic | XP |
 |---|---|---|---|
-| 1200 Sping | Read _Alfredo le vert's journey_ | Muto | 17 |
-| 1200 Summer | Read _Alfredo le vert's journey_ | Muto | 17 |
+| 1200 Sping | Read _Alfredo le vert's journey_ | Muto | 15 |
+| 1200 Summer | Read _Alfredo le vert's journey_ | Muto | 15 |
 | 1200 Autumn | Read _Black heart of the silver tree_ | Herbam | 14 |
 | 1200 Winter | Read _From the dead to the living and vice versa_ | Corpus | 14/21 |
 | 1201 Spring | Read _Magus Sententia_ | Magic Theory | 13 |
@@ -121,4 +121,7 @@ When Rapax's parens sent him as a representative to a burgeoning covenant of the
 | 1201 Winter | Read _Magus Sententia_ | Magic Theory | 13 |
 | 1202 Spring | Read _Magus Sententia_ | Magic Theory | 13 |
 | 1202 Summer | Read _Magus Sententia_ | Magic Theory | 13 |
+| 1202 Autumn | Read _Alfredo le vert's journey_ | Muto | 15 |
+| 1202 Winter | Read _Alfredo le vert's journey_ | Muto | 15 |
+| 1203 Spring | Read _Alfredo le vert's journey_ | Muto | 15 |
 </details>
