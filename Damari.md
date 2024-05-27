@@ -26,8 +26,6 @@ Confidence : 1 (3)
 
 *Minor General Unaging
 
-*Minor Student of Magic
-
 *Minor General Apt Student 
 
 *Major Supernatural Spiritual Pact (RoP:M 88)
