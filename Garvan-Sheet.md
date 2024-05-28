@@ -102,7 +102,7 @@ Athletics | Jumping | 3 | 30 | 30 |   |  
 Awareness | At Night | 4+2 | 50 | 50 |   |  
 Brawl | Claws | 4 | 50 | 30 | 20 |  
 Guile | Bragging | 2 | 15 | 15 |   |  
-Hunt | Mice | 4 | 50 | 50 |   |  
+Hunt | Mice | 4 | 50 | 50 | 10 |  
 Leadership | Intimidation | 4 | 50 | 50 |   |  
 Stealth | Stalking | 4 | 58 | 50 | 8 |  
   |   |   |   |   |   |  
@@ -131,5 +131,3 @@ human families in the city, but finding city life rather boring,
 he kept walking out on them, and started roaming the country side
 and the forest.  It took a few years before he finally found the 
 covenant and adopted Bartomeus.
-
-# Seasons
