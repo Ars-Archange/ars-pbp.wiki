@@ -1,12 +1,12 @@
 Placeholder page for the apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]]
 
-### John Doe
+### Alessandra
 
- Characteristics : Int +2, Per +1, Com +1, Pre +1, Sta +3, Str -1, Dex -1, Qik -2
+ Characteristics : Int 0, Per 0, Com 0, Pre 0, Sta 0, Str 0, Dex 0, Qik 0
 
- Personality Traits : Compassionate +6, Pious +3, Adventurous +2
+ Personality Traits : 
 
- Age : 23  
+ Age :  
 
  Born : 1177  
 
@@ -17,26 +17,50 @@ Placeholder page for the apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]
 
 ###  Virtues and Flaws
 
-* Hermetic Magus (0)
+* Apprentice (0)
 * the Gift (0)
-* Faerie Magic (0)
-* Pagan (-3)
-* Diedne Magic (+1)
-* Dark Secret (free major flaw)
+* Future house virtue - Puissant Magic Theory - Progress 0 / 10 seasons with parens 
+* Mutantum Magic (+1)
+* Covenant Upbringing (-1)
 
 
 ###  Abilities
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
-| Occitan | Provençal | native |  | 5 | - | - |
 | Latin | Hermetic | 50 | - | 4 | - | - |
+|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 
 ###  Arts
 
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
-| Creo |  15 |  | 5 | - | - |
+| Creo | 0 | 0 | 0 | 0 | - |
+| Intellego | 0 | 0 | 0 | 0 | - |
+| Muto | 0 | 0 | 0 | 0 | - |
+| Perdo | 0 | 0 | 0 | 0 | - |
+| Rego | 0 | 0 | 0 | 0 | - |
+| Animal | 0 | 0 | 0 | 0 | - |
+| Aquam | 0 | 0 | 0 | 0 | - |
+| Auram | 0 | 0 | 0 | 0 | - |
+| Corpus | 0 | 0 | 0 | 0 | - |
+| Herbam | 0 | 0 | 0 | 0 | - |
+| Ignem | 0 | 0 | 0 | 0 | - |
+| Imaginem | 0 | 0 | 0 | 0 | - |
+| Mentem | 0 | 0 | 0 | 0 | - |
+| Terram | 0 | 0 | 0 | 0 | - |
+| Vim | 0 | 0 | 0 | 0 | - |
 
 ###  Spells
 
