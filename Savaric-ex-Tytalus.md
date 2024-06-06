@@ -60,7 +60,7 @@
 | Guile | lying to autority | 15 | - | 2 | 15 | - |
 | Folk Ken | magi | 15 | - | 2 | 15 | - |
 | Code of Hermes | loopholes | 5 | - | 1 | 5 | - |
-| Magic Lore | spirits | 5 | - | 1 | 5 | - |
+| Magic Lore | spirits | 5 | 11 | 2 | 16 | - |
 | Teaching | familiar | 0 | 2 | 0 | 2 | - |
 | Charm | first impressions | 0 | 5 | 1 | 5 | - |
 
