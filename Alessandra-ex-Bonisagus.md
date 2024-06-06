@@ -1,7 +1,7 @@
 ### Alessandra
 Apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]]
 
-![](https://ibb.co/PYDVr7X)
+![](https://i.ibb.co/thL1H7j/Alessandra.jpg)
 
  Characteristics : Int 0, Per 0, Com 0, Pre 0, Sta 0, Str 0, Dex 0, Qik 0
 
