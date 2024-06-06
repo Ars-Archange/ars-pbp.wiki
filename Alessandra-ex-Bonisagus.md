@@ -8,7 +8,7 @@ Placeholder page for the apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]
 
  Age :  
 
- Born : 1177  
+ Born :   
 
  Last Updated : Under Construction
 
