@@ -3,17 +3,19 @@ Apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]]
 
 ![](https://i.ibb.co/thL1H7j/Alessandra.jpg)
 
- Characteristics : Int 0, Per 0, Com 0, Pre 0, Sta 0, Str 0, Dex 0, Qik 0
+Characteristics : Int 0 (-4), Per 0 (-4), Com 0 (-4), Pre 0 (-4), Sta 0 (-4), Str 0 (-4), Dex 0 (-4), Qik 0 (-4)
 
- Personality Traits : 
+Personality Traits : 
 
- Age : 6
+Age : 6
 
- Born : 1198  
+Born : 1198  
 
- Last Updated : Under Construction
+Last Updated : Under Construction
 
- Confidence : 1 (3)  
+Confidence : 1 (3)  
+
+Size: -2
 
 ###  Virtues and Flaws
 
