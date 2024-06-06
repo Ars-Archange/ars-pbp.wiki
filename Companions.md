@@ -14,7 +14,7 @@ Notes and more below?
 
 * [[Garvan|Garvan Sheet]] Tortoiseshell familiar to Bartomeus (loke)
 
-### Unfinished
+### Finished but not yet in the game
 
 * [[Wise Owl]] A familiar for Lucas
 
