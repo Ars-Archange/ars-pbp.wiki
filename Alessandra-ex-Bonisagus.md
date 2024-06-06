@@ -10,7 +10,7 @@ Placeholder page for the apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]
 
  Born : 1177  
 
- Last Updated : Spring 1200  
+ Last Updated : Under Construction
 
  Confidence : 1 (3)  
 
