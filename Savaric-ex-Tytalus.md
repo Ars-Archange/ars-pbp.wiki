@@ -9,7 +9,7 @@
 
  Born : 1168
 
- Last Updated : Spring 1202
+ Last Updated : Fall 1203
 
  Confidence : 2 (6)
 
@@ -74,14 +74,14 @@
 | Perdo | - | - | - | - | - |
 | Rego | 78 | - | 12 | 78 | - |
 | Animal | - | - | - | - | - |
-| Aquam | 120 | 3 | 15 | 124 | 48 + 76 from Elemental Magic |
-| Auram | 120 | 6 | 15 | 126 | 52 + 74 from Elemental Magic |
+| Aquam | 120 | 4 | 15 | 125 | 48 + 77 from Elemental Magic |
+| Auram | 120 | 7 | 15 | 127 | 52 + 75 from Elemental Magic |
 | Corpus | - | 48 | 9 | 48 | - |
 | Herbam | - | - | - | - | - |
-| Ignem | 120 | 3 | 15 | 124 | 48 + 76 from Elemental Magic |
+| Ignem | 120 | 4 | 15 | 125 | 48 + 77 from Elemental Magic |
 | Imaginem | - | - | - | - | - |
 | Mentem | - | 15 | 5 | 15 | - |
-| Terram | 120 | 4 | 15 | 126 | 52 + 74 from Elemental Magic |
+| Terram | 120 | 6 | 15 | 128 | 54 + 74 from Elemental Magic |
 | Vim | 21 | - | 6 | 21 | - |
 
 ###  Spells
