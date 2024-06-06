@@ -18,3 +18,6 @@ Notes and more below?
 
 * [[Wise Owl]] A familiar for Lucas
 
+### Under construction
+
+* [[Alessandra ex Bonisagus]] - apprentice for Bartomeus
