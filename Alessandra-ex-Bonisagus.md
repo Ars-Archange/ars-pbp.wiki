@@ -6,14 +6,13 @@ Apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]]
 
  Personality Traits : 
 
- Age :  
+ Age : 6
 
- Born :   
+ Born : 1198  
 
  Last Updated : Under Construction
 
  Confidence : 1 (3)  
-
 
 ###  Virtues and Flaws
 
@@ -22,7 +21,6 @@ Apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]]
 * Future house virtue - Puissant Magic Theory - Progress 0 / 10 seasons with parens 
 * Mutantum Magic (+1)
 * Covenant Upbringing (-1)
-
 
 ###  Abilities
 
