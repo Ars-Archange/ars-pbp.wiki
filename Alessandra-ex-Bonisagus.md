@@ -1,1 +1,1 @@
-Placeholder page for the apprentice of Bartomeus
+Placeholder page for the apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]]
