@@ -6,7 +6,7 @@ Familiar to [[Savaric ex Tytalus]]
 
 Player: Bartomeus
 
-Updated (12/12/23)
+Current through Autumn 1203
 
 **Magic Might**: 22 (Animal)
 
@@ -121,7 +121,7 @@ Artes Liberales | Music | 2 | 22 |   | 22 |  
 Arcane   Abilities |   |   |   |   |   |  
 Faerie Lore | Regiones | 2 | 15 | 15 |   |  
 Magic Lore | Regiones | 2 | 15 | 15 |   |  
-Magic Theory |   | 3 | 39 |   | 39 |  
+Magic Theory |   | 4 | 65 |   | 65 |  
 Finesse | Aurum | 1 | 10 | 10 |   |  
 Penetration | Aurum | 3 | 30 | 30 |   |  
   |   |   |   |   |   |  
