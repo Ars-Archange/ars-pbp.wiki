@@ -6,6 +6,8 @@ Vis Stores:
 * Herbam: 1
 * Intellego: 2
 * Mentem: 3
+* Perdo: 1
+
 
 
 
