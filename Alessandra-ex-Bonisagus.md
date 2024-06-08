@@ -3,7 +3,7 @@ Apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]]
 
 ![](https://i.ibb.co/thL1H7j/Alessandra.jpg)
 
-Characteristics : Int 0 (-4), Per 0 (-4), Com 0 (-4), Pre 0 (-4), Sta 0 (-4), Str 0 (-4), Dex 0 (-4), Qik 0 (-4)
+Characteristics : Int +2 (-4), Per +1 (-4), Com -1 (-4), Pre +1 (-4), Sta 0 (-4), Str 0 (-4), Dex +2 (-4), Qik 0 (-4)
 
 Personality Traits : 
 
