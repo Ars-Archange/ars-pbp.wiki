@@ -9,7 +9,7 @@ Personality Traits :
 
 Age : 6
 
-Born : 1198  
+Born : 1197
 
 Last Updated : Under Construction
 
