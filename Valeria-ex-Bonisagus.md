@@ -1,4 +1,4 @@
-### Alessandra
+### Valeria, née Alessandra
 Apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]]
 
 ![](https://i.ibb.co/thL1H7j/Alessandra.jpg)
