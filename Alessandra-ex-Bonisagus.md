@@ -5,13 +5,13 @@ Apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]]
 
 Characteristics : Int +2 (-4), Per +1 (-4), Com -1 (-4), Pre +1 (-4), Sta 0 (-4), Str 0 (-4), Dex +2 (-4), Qik 0 (-4)
 
-Personality Traits : 
+Personality Traits : Curious +2, Brave +2
 
 Age : 6
 
 Born : 1197
 
-Last Updated : Under Construction
+Last Updated : Spring 1203
 
 Confidence : 1 (3)  
 
@@ -22,19 +22,31 @@ Size: -2
 * Apprentice (0)
 * the Gift (0)
 * Future house virtue - Puissant Magic Theory - Progress 0 / 10 seasons with parens 
+* Flawless Magic (+3)
 * Mutantum Magic (+1)
+* Apt Student (+1)
+* Imbued with the Spirit of Corpus (+1)
+* Minor Magical Focus - Wounds (+1)
+* Special Circumstances - Wooden Shafts (+1)
+* Latent - Essential virtue: Good aim +3 (+1) - discovered when relevant
+* Latent - Venus' Blessings (+1) - arround 15-16 years old
+* "Latent" - Major Personality Flaw (-3) - may be influenced by roleplay and apprenticeship
+* Pagan (-3) - currently tied to roman gods, can be swayed over time
 * Covenant Upbringing (-1)
+* Bound Magic (-1)
+* Fettered Magic (-1)
+* Weak Enchanter (-1)
 
 ###  Abilities
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
-| Latin | Hermetic | 50 | - | 4 | - | - |
-|---|---|---|---|---|---|---|
-|---|---|---|---|---|---|---|
-|---|---|---|---|---|---|---|
-|---|---|---|---|---|---|---|
-|---|---|---|---|---|---|---|
+| Athletics | climbing | 15 | - | 2 | 15 |---|
+| Awareness | alertness | 5| ---| 1 | 5 |---|
+| Etiquette | magi | 5 | - | 1 | 5 |---|
+| Guile | lying to authority | 5 | - | 1 | 5 |---|
+| Latin | Hermetic | 75 | - | 5 | 75 | - |
+| Stealth | sneaking out | 15 | - | 2 | 15|---|
 |---|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
