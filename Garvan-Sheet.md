@@ -102,10 +102,9 @@ Athletics | Jumping | 3 | 30 | 30 |   |  
 Awareness | At Night | 4+2 | 50 | 50 |   |  
 Brawl | Claws | 4 | 50 | 30 | 20 |  
 Guile | Bragging | 2 | 15 | 15 |   |  
-Hunt | Mice | 4 | 50 | 50 | 10 |  
+Hunt | Mice | 4 | 55 | 50 | 5 |   |  
 Leadership | Intimidation | 4 | 50 | 50 |   |  
-Stealth | Stalking | 4 | 58 | 50 | 8 |  
-  |   |   |   |   |   |  
+Stealth | Stalking | 4 | 58 | 50 | 8 |
   |   |   |   |   |   |  
 Arcane   Abilities |   |   |   |   |   |  
 Faerie Lore |   |   | 0 |   |   |  
@@ -113,6 +112,9 @@ Magic Lore |   |   | 0 |   |   |  
 Magic Theory |   |   | 0 |   |   |  
 Finesse | Terram | 1 | 5 | 5 |   |  
 Penetration | Mentem | 2 | 15 | 15 |   |  
+  |   |   |   |   |   |  
+Academic  Abilities |   |   |   |   |   |
+Artes Liberales | Reading | 1 | 11 | 0 | 11 |  |
   |   |   |   |   |   |  
 Supernatural Abilities |   |   |   |   |   |  
 Premonitions | Woodlands | 2 | 15 | 15 |   |  
