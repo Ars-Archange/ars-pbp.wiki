@@ -11,7 +11,7 @@ Age : 6
 
 Born : 1197
 
-Last Updated : Spring 1203
+Last Updated : Fall 1203
 
 Confidence : 1 (3)  
 
@@ -47,8 +47,8 @@ Size: -2
 | Guile | lying to authority | 5 | - | 1 | 5 |---|
 | Latin | Hermetic | 75 | - | 5 | 75 | - |
 | Stealth | sneaking out | 15 | - | 2 | 15|---|
-|---|---|---|---|---|---|---|
-|---|---|---|---|---|---|---|
+| Artes Liberales | ceremonial magic | 0 | 16 | 2 | 16 |---|
+| Magic Theory | not yet | 0 | 2 | 0 | 2 |---|
 |---|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
