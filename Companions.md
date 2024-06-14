@@ -20,4 +20,4 @@ Notes and more below?
 
 ### Under construction
 
-* [[Alessandra ex Bonisagus]] - apprentice for Bartomeus
+* [[Valeria ex Bonisagus]] - apprentice for Bartomeus
