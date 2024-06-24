@@ -110,7 +110,7 @@ Parma Magica | Mentem | 3 | 30 |   |   | 15 | 15 |   |  
 Penetration | Perdo | 2 | 15 |   |   | 5 | 10 |   |  
   |   |   |   |   |   |   |   |   |  
 Other Abilities |   |   |   |   |   |   |   |   |  
-Diedne Lore (General) | Sites | 1 | 5 |   |   |   | 5 |   |  
+Diedne Lore (General) | Sites | 2 | 16 |   |   |   | 16 |   |  
 Faerie Lore (Arcane) | Brownies | 1 | 5 |   | 5 |   |   |   |  
 Comprehend Magic (Supernatural) | Magical Beasts | 4 | 54 |   |   | 15 | 35 | 4  |  
 Second Sight | Faerie | 2 | 15 |   |   |  | 15 |   |  
