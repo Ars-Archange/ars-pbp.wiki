@@ -4,7 +4,7 @@
 
  Personality Traits : Compassionate +3, Animalistic +1, Reckless +2
 
- Age : 34  [through Spring 1203]
+ Age : 35  [through Summer 1204]
  Born : 1169
 
  Confidence : 1 (3)  
@@ -70,7 +70,7 @@
 | Aquam | 0 | 0 | - |
 | Auram | 0 | 0 | - |
 | Corpus | 15 | 126 | Affinity |
-| Herbam | 7 | 29 | - |
+| Herbam | 10 | 57 | - |
 | Ignem | 0 | 0 | - |
 | Imaginem | 0 | 0 | - |
 | Mentem | 0 | 0 | - |
@@ -127,5 +127,8 @@ When Rapax's parens sent him as a representative to a burgeoning covenant of the
 | 1203 Spring | Read _Alfredo le vert's journey_ | Muto | 15 |
 | 1203 Summer| Adventure into the watery regio | Shapeshifter + Animal | 5 + 1(2) |
 | 1203 Autumn | Lab Work: _Turn to Shark_ | Animal | 2(3) |
+| 1203 Winter | Read _Black Heart of the Silver Tree_ | Herbam | 14 | 
+| 1204 Spring | Scribe Spells | ? | ? | 
+| 1204 Summer | Read _Black Heart of the Silver Tree_ | Herbam | 14 | 
 
 </details>
