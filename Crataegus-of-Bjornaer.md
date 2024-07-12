@@ -7,7 +7,7 @@
 
 * Decrepitude: 0 (1)
 
-* Warping: 3 (34)
+* Warping: 3 (36)
 
 * Confidence : 1 (0)
 
@@ -15,7 +15,7 @@
 
 * Sigil : Robustness
 
-* Age : 38
+* Age : 43
 
 * Born : 1161
 
@@ -23,7 +23,7 @@
 
 * Gauntleted : 1185
 
-* Last Updated : Spring 1200
+* Last Updated : Winter 1204
 
 ###  Virtues and Flaws
 
@@ -89,7 +89,7 @@
 | _Aquam_ | 0 |---|---|---|---|
 | _Auram_ | 0 |---|---|---|---|
 | _Corpus_ | 0 |---|---|---|---|
-| _Herbam_ | 0 |---|---|---|---|
+| _Herbam_ | 0 | 4 | 2 |---|---|
 | _Ignem_ | 0 |---|---|---|---|
 | _Imaginem_ | 0 |---|---|---|---|
 | _Mentem_ | 214 |---| 20+3 | 214 | Affinity, Puissant |
@@ -102,6 +102,7 @@ In the forest around the covenant: Stamina +5, Aura +2, Ways +3, Voice +1, Gestu
 |---| **Creo** | **Muto** | **Intellego** | **Perdo** | **Rego** |
 |---|---|---|---|---|---|
 | _Mentem_ | 40 | 40 | 40 | 39 | 46 |
+| _Herbam_ | 19 | 19 | 19 | 18 | 25 |
 | _Vim_ | 23 | 23 | 23 | 22 | 29 |
 
 ### Lab Totals
@@ -110,6 +111,7 @@ In an laboratory at the covenant: Intelligence +2, Magic Theory +6 (Inventing Sp
 |---| **Creo** | **Muto** | **Intellego** | **Perdo** | **Rego** |
 |---|---|---|---|---|---|
 | _Mentem_ | 44 | 44 | 44 | 43 | 50 |
+| _Herbam_ | 23 | 23 | 23 | 22 | 30 |
 | _Vim_ | 27 | 27 | 27 | 26 | 34 |
 
 ###  Spells Invented
