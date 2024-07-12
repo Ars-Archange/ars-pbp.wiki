@@ -69,7 +69,7 @@
 | Charm | Pleas | 30 | 0 | 3 | 30 |---|
 | Intrigue | Rumours | 30 | 0 | 3 | 30 |---|
 | Folk Ken | Violence | 30 | 0 | 3 | 30 |---|
-| Guile | Blatant lies | 0 | 5 | 0 | 5 |---|
+| Guile | Blatant lies | 0 | 9 | 0 | 5 |---|
 | Occitan | Provençal | native |---| 5 |---|---|
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|
 | Hermetic Code | Scrying | 11 | 0 | 1 | 11 |---|
@@ -94,7 +94,7 @@
 | _Imaginem_ | 0 |---|---|---|---|
 | _Mentem_ | 214 |---| 20+3 | 214 | Affinity, Puissant |
 | _Terram_ | 0 |---|---|---|---|
-| _Vim_ | 21 |---| 6 | 21 |---|
+| _Vim_ | 21 | 2 | 6 | 21 |---|
 
 ### Casting Totals
 
