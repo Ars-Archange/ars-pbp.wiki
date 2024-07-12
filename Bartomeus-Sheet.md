@@ -6,7 +6,7 @@
 
 _Bartomeus in 1203_
 
-Current Year: End of Winter 1202
+Current Year: End of Winter 1204
 
 ### **From The Chronicles of Bartomeus DelBosc ex Bonisagus, Collected by Hildegard of Châteaurenard**
 
@@ -110,7 +110,7 @@ Parma Magica | Mentem | 3 | 30 |   |   | 15 | 15 |   |  
 Penetration | Perdo | 2 | 15 |   |   | 5 | 10 |   |  
   |   |   |   |   |   |   |   |   |  
 Other Abilities |   |   |   |   |   |   |   |   |  
-Diedne Lore (General) | Sites | 2 | 16 |   |   |   | 16 |   |  
+Diedne Lore (General) | Sites | 2 | 16 |   |   |   | 22 |   |  
 Faerie Lore (Arcane) | Brownies | 1 | 5 |   | 5 |   |   |   |  
 Comprehend Magic (Supernatural) | Magical Beasts | 4 | 54 |   |   | 15 | 35 | 4  |  
 Second Sight | Faerie | 2 | 15 |   |   |  | 15 |   |  
@@ -121,15 +121,15 @@ Second Sight | Faerie | 2 | 15 |   |   |  | 15 |   |  
 Hermetic   Arts | Score | XP Total | At Gauntlet | Post | Affinity XP | Game XP | Notes
 -- | -- | -- | -- | -- | -- | -- | --
 Creo | 10 | 55 | 15 |   |   | 40 |  
-Intellego |18 | 172 | 83 | 6 | 30 | 53 | Affinity
+Intellego |18 | 173 | 83 | 6 | 30 | 54 | Affinity
 Muto | 5 | 16 |   | 15 | 1 |   |  
 Perdo | 5 | 15 | 15 |   |   |   |  
-Rego | 5 | 15 | 15 |   |   |   |  
+Rego | 5 | 16 | 15 |   |   |  1 |  
 Animal | 3 | 7 | 6 |   |   | 1  |  
 Auram | 4 | 12 |   | 6 |   | 6 |  
 Aquam | 6 | 21 | 6 |   |   |  15 |  
 Corpus | 6 | 21 | 6 | 9 |   | 6 |  
-Herbam | 3 | 7 | 6 |   |   | 1  |  
+Herbam | 6 | 21 | 6 |   |   | 15  |  
 Ignem | 4 | 12 | 6 |   |   | 6 |  
 Imaginem | 5 | 15 |   | 15 |   |   |  
 Mentem | 5 | 15 | 6 | 9 |   |   |  
