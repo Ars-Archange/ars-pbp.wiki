@@ -48,7 +48,7 @@ Size: -2
 | Latin | Hermetic | 75 | - | 5 | 75 | - |
 | Stealth | sneaking out | 15 | - | 2 | 15|---|
 | Artes Liberales | ceremonial magic | 0 | 29 | 2 | 29 |---|
-| Magic Theory | not yet | 0 | 2 | 0 | 2 |---|
+| Magic Theory | spells | 0 | 15 | 2 | 15 |---|
 |---|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
