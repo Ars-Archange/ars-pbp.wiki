@@ -119,6 +119,7 @@ In an laboratory at the covenant: Intelligence +2, Magic Theory +6 (Inventing Sp
 * Lunar Connection: Master's Message (HP, p.80), allows spells up to 20-th level - ReVi 15
 * Borrow the Eyes of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Sun - InMe 20
 * Borrow the Ears of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Sun, and targeting hearing - InMe 20
+* Wider Pathway: as Minute of Reckoning (HP, p.80), but Touch and allows spells up to 30-th level - ReVi 15
 * Wide Causeway: Minute of Reckoning, but Touch and allows spells up to 45-th level - ReVi 30
 * Lunar Possession: Enslave the Mortal Mind (ArM, p.152), but Touch and Moon - ReMe 45; Mastery 1 : Penetration
 * Handshake of Bonding: as Minute of Reckoning (HP, p.80), but Touch and Group and allows spells up to 15-th level - ReVi 10
@@ -127,7 +128,6 @@ In an laboratory at the covenant: Intelligence +2, Magic Theory +6 (Inventing Sp
 
 ### Spells That Are Cast Easily
 * Chamber of Connections: as Minute of Reckoning (HP, p.80), but Touch and Room and allows spells up to 15-th level - ReVi 10
-* Wider Pathway: as Minute of Reckoning (HP, p.80), but Touch and allows spells up to 30-th level - ReVi 15
 * Cursory Understanding: Thoughts Within Babble (ArM, p.149), but Touch, Individual, Concentration so that it allows Crataegus to understand what target of the spell is hearing - InMe 15
 * Borrow the Sense of Another: Borrow the Eyes of Another (A&A, p.33), but Touch and Concentration; and for the desired sense - InMe 15
 
