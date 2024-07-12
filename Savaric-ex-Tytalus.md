@@ -9,9 +9,9 @@
 
  Born : 1168
 
- Last Updated : Winter 1203
+ Last Updated : Spring 1204
 
- Confidence : 2 (6)
+ Confidence : 2 (8)
 
  Warping : 2 (24.25)
 
@@ -53,7 +53,7 @@
 | Penetration | Rego | 15 | - | 2 | 15 | - |
 | Finesse | precision | - | 15 | 2 | 15 | - |
 | Concentration | spells | 5 | - | 1 | 5 | - |
-| Magic Theory | spells | 75 | 23 | 5 | 98 | - |
+| Magic Theory | spells | 75 | 25 | 5 | 100 | - |
 | Ride | familiar | 5 | - | 1 | 5 | - |
 | Swim | underwater | 5 | - | 1 | 5 | - |
 | Diedne Lore | experimental scripts | 5 | - | 1 | 5 | - |
@@ -135,16 +135,16 @@ Familiar Enchantments: None for the time being
 The laboratory was erected using Conjuring the river tower
 Aura: 5
 Size: +7
-Installed Virtues: 1
-Occupied size: +1
+Installed Virtues: 2
+Occupied size: +2
 Refinement: 0
 General Quality: +2
 Upkeep: +1
-Safety: +4
+Safety: +5
 Warping: 0
-Health: -1
-Aesthetics: +5
+Health: 0
+Aesthetics: +6
 Major Virtues: None
 Minor Virtues: Spacious
-Free Virtues and Flaws: Idyllic Surroundings, Familiar, Natural Environment - River, Greater Feature - Lofty Ceiling, Dedicated Building, Elevated, Superior Construction, Poorly insulated, Spacious, Empty x3
-Specializations: Creo +2, Rego +1, Aquam +2, Auram +4
+Free Virtues and Flaws: Idyllic Surroundings, Familiar, Natural Environment - River, Greater Feature - Lofty Ceiling, Dedicated Building, Elevated, Superior Construction, Poorly insulated, Spacious, Mobile, Extensive Stores, Empty x2
+Specializations: Creo +2, Rego +1, Aquam +2, Auram +4, Experimentation +1
