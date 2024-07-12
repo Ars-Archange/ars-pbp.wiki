@@ -5,11 +5,11 @@
 
  Personality Traits : Brave +3, Loyal (Mistral) +3, Loyal (Diedne cause) +2, Secretive +1, Likes to Challenge authority +1
 
- Age : 33
+ Age : 35
 
  Born : 1168
 
- Last Updated : Fall 1203
+ Last Updated : Winter 1203
 
  Confidence : 2 (6)
 
@@ -63,6 +63,7 @@
 | Magic Lore | spirits | 5 | 11 | 2 | 16 | - |
 | Teaching | familiar | 0 | 2 | 0 | 2 | - |
 | Charm | first impressions | 0 | 5 | 1 | 5 | - |
+| Area Lore - Provence | - | 0 | 3 | 0 | 3 | - |
 
 ###  Arts
 
@@ -74,14 +75,14 @@
 | Perdo | - | - | - | - | - |
 | Rego | 78 | - | 12 | 78 | - |
 | Animal | - | - | - | - | - |
-| Aquam | 120 | 4 | 15 | 125 | 48 + 77 from Elemental Magic |
-| Auram | 120 | 7 | 15 | 127 | 52 + 75 from Elemental Magic |
+| Aquam | 120 | 9 | 15 | 129 | Elemental Magic |
+| Auram | 120 | 9 | 15 | 129 | Elemental Magic |
 | Corpus | - | 48 | 9 | 48 | - |
 | Herbam | - | - | - | - | - |
-| Ignem | 120 | 4 | 15 | 125 | 48 + 77 from Elemental Magic |
+| Ignem | 120 | 7 | 15 | 127 | Elemental Magic |
 | Imaginem | - | - | - | - | - |
 | Mentem | - | 15 | 5 | 15 | - |
-| Terram | 120 | 6 | 15 | 128 | 54 + 74 from Elemental Magic |
+| Terram | 120 | 10 | 15 | 130 | Elemental Magic |
 | Vim | 21 | - | 6 | 21 | - |
 
 ###  Spells
