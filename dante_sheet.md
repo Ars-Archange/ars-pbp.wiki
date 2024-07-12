@@ -75,7 +75,7 @@
 | Guile | Body Language | 5 | - | 1 | - | - |
 | House of Merineta Lore | Path of Arcadia | 30 | - | 3 | - | - |
 | Leadership | Covefolk | 15 | - | 2 | - | - |
-| Music | Singing | 23 | - | 2 | - | - |
+| Music | Singing | 37 | - | 3 | - | - |
 | Magic Theory | Rego | 75 | - | 5 | - | - |
 | Parma Magica | Teram | 15 | - | 2 | - | - |
 | Penetration | Rego | 30 | - | 3 | - | - |
@@ -361,3 +361,5 @@ Age 49 Season 1 Vim 3 Ql Ql 10 lvl 16
 Age 49 Season 2 Classical Greek 16 exp
 
 Age 49 Season 3 Classical Greek 16 exp
+
+Age 49 Season 4 Renat teach Music source 14
