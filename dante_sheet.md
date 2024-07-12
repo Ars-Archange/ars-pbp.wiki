@@ -6,7 +6,7 @@
 
  Personality Traits : Practical +2,  Reliable +2, Temperate +3
 
- Age : 49
+ Age : 51 apparent 50
 
  Born : 1155
 
@@ -56,10 +56,10 @@
 |---|---|---|---|---|---|---|
 | Occitan | Auvergnat| native |  | 5 | - | - |
 | Latin | Hermetic | 75 | - | 5 | - | - |
-| Classical Greek | Attic | 32 | - | 3 | - | - |
+| Classical Greek | Attic | 64 | - | 4 | - | - |
 | Athletics | Jumping | 5 | - | 1 | - | - |
 | Area Lore Occitania | Covenants | 30 | - | 3 | - | - |
-| Artes Liberales | Ritual Magic | 05 | - | 1 | - | Latin |
+| Artes Liberales | Ritual Magic | 19 | - | 2 | - | Latin, Greek |
 | Awarness | Alertness | 50 | - | 4 | - | - |
 | Bargain | Fearie | 30 | - | 3 | - | - |
 | Brawl | Dodge | 5 | - | 1 | - | - |
@@ -75,7 +75,7 @@
 | Guile | Body Language | 5 | - | 1 | - | - |
 | House of Merineta Lore | Path of Arcadia | 30 | - | 3 | - | - |
 | Leadership | Covefolk | 15 | - | 2 | - | - |
-| Music | Singing | 37 | - | 3 | - | - |
+| Music | Singing | 51 | - | 4 | - | - |
 | Magic Theory | Rego | 75 | - | 5 | - | - |
 | Parma Magica | Teram | 15 | - | 2 | - | - |
 | Penetration | Rego | 30 | - | 3 | - | - |
@@ -363,3 +363,13 @@ Age 49 Season 2 Classical Greek 16 exp
 Age 49 Season 3 Classical Greek 16 exp
 
 Age 49 Season 4 Renat teach Music source 14
+
+Age 50 Season 1 Artes Liberales QL14 lvl 3 Age roll 5
+
+Age 50 Season 2 Classical Greek 16 exp
+
+Age 50 Season 3 Classical Greek 16 exp
+
+Age 50 Season 4 Renat teach Music source 14 
+
+Age 51 Age roll 1
