@@ -127,7 +127,7 @@ Lab seasons:
 ### Familiar
 [[Mistral]]
 
-Golden Cord +3, Silver Cord +2, Bronze Cord +2
+Golden Cord +3, Silver Cord +2, Bronze Cord +2 (Rego Auram lab total)
 
 Familiar Enchantments: None for the time being
 
