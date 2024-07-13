@@ -1,11 +1,11 @@
 <html><body>
 <!--StartFragment--><h3 id="user-content-john-doe"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#john-doe">Lucas Vagofabulus ex Jerbiton<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><p>Characteristics : Int +3, Per 0, Com +3, Pre +1, Sta +2, Str -3, Dex +2, Qik -3</p>
 <p>Personality Traits : Focused +3, Temperate +2, Talkative +1</p>
-<p>Age : 39</p>
+<p>Age : 41</p>
 <p>Apparent Age : 34</p> 
 <p>Born : 1164</p>
-<p>Last Updated : Autumn 1203</p>
-<p>Warping Points : 27 (11 years since gauntlet pre-play, 5 years under a longevity ritual)</p>
+<p>Last Updated : Winter 1204</p>
+<p>Warping Points : 29 (11 years since gauntlet pre-play, 7 years under a longevity ritual)</p>
 <p>Warping Score : 2</p>
 <p>Confidence : 2 (3)</p>
 
@@ -59,10 +59,11 @@ Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
 Faerie Lore | Montpellier | 5 | 2 | 1 | 7 | --
 Magic Lore | Tales & Legends | 5 | 2 | 1 | 7 | --
 Finesse | Imagonem | 30 | -- | 3 | -- | --
-Magic Theory | Spells | 50 | 13 | 4 | 63 | --
+Magic Theory | Spells | 50 | 26 | 5 | 76 | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
 Penetration | Mentem | 5 | -- | 1 | -- | --
-Gaelic | Welsh | -- | 18 | 2 | 18 | --
+Gaelic | Druidic | -- | 14 | 1 | 14 | --
+Brythonic | Welsh | -- | 13 | 2 | 13 | --
 Area Lore (Wales) | Villages | -- | 5 | 1 | 5 | --
 Mastery (The Evil Eye) | Still | 5 | -- | 1 | -- | Still
 Mastery (Maintaining the Demanding Spell) | Still | 5 | -- | 1 | -- | Still
@@ -79,11 +80,11 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Intellego | 15 | 30 | 9 |45 | - |
 | Muto |  15 | - | 5 | - | - |
 | Perdo |  10 | — | 4 | — | - |
-| Rego |  15 | 45 | 10 | 60 | - |
+| Rego |  15 | 60 | 11 | 75 | - |
 | Animal |  1 |  | 1 | - | - |
 | Aquam |  0 |  | 0 | - | - |
 | Auram |  10 |  | 4 | - | - |
-| Corpus |  1 |  | 1 | - | - |
+| Corpus |  1 | 42 | 8 | 43 | - |
 | Herbam |  1 |  | 1 | - | - |
 | Ignem |  3 |  | 2 | - | - |
 | Imaginem |  55 |  | 10 | - | - |
@@ -155,8 +156,15 @@ In play:
 <p>Summer 1202: Vim summa 10</p>
 <p>Autumn 1202: Artes Liberales summa 14</p>
 <p>Winter 1202: Rego summa 15</p>
-<p>Spring 1203: Learning Gaelic (Welsh) and Ogham (Welsh) from Damari</p>
+<p>Spring 1203: Learning Gaelic (?) and Ogham (Welsh) from Damari</p>
 <p>Summer 1203: Adventure: Welsh Quest</p>
+<p>Autumn 1203: Adventure: Welsh Quest</p>
+<p>Winter 1203: Corpus summa 14</p>
+<p>Spring 1204: Corpus summa 14</p>
+<p>Summer 1204: Magic Theory summa 13</p>
+<p>Autumn 1204: Rego summa 15</p>
+<p>Winter 1204: Corpus summa 14</p>
+<p>Spring 1205: Corpus summa…</p>
 
 <!--EndFragment-->
 </body>
