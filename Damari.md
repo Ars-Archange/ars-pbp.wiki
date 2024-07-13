@@ -10,11 +10,11 @@ While she got older the connection to Saint John the Baptist as Damona also is c
 
 **Personality Traits :** Calm 3, Gentle 2, Kind 1
 
-Age : 24
+Age : 26
 
 Born :  1179
 
-Last Updated : end of Autumn  1203
+Last Updated : end of winter 1204 
 
 Confidence : 1 (3)
 
@@ -22,7 +22,7 @@ Confidence : 1 (3)
 
 *Minor Social Social Custos ArM5 41 
 
-*Minor General Herbalism
+*Minor General Medicus 
 
 *Minor General Unaging
 
@@ -55,14 +55,15 @@ Confidence : 1 (3)
 | Charm | opposite gender | 15 | - | 2 | - | - |
 | Folk Ken | believer of Druid religion | 15 | - | 2 | - | - |
 | Guile | sustained lies | 15 | - | 2 | - | - |  
-| Magic Lore | Spirit Powers | 30 | - | 3 + 2 | - | - |  
-| Cult of Diedne | Rituals | 40 | - | 3 | - | - |  
+| Magic Lore | Spirit Powers | 52 | - | 4 + 2 | - | - |  
+| Cult of Diedne | Rituals | 42 | - | 3 | - | - |  
 | Profession chamberlain | etiquette | 15 | - | 2 | - | - |  
 | Leadership | Religious | 15 | - | 2 | - | - |
 | Medicine | Influenza | 30 | - | 3 | - | - |
+| Civil and Canon Law | heretic | 11 | - | 1 | - | - |
 | Chirurgie | Birth | 30 | - | 3 | - | - |
 | Concentration | Powers | 15 | - | 2 | - | - |
-| Teaching | small group (3-6) | 15 | - | 2 | - | - |
+| Teaching | small group (3-6) | 17 | - | 2 | - | - |
 | Riding | horse | 5 | - | 1 | - | - |
 | Survival | River | 5 | - | 1 | - | - |
 | Hermetic Order | history | 5 | - | 1 | - | - |
@@ -76,4 +77,11 @@ Damona's power: Purifying water on a river, making it grow more fish and any Aq 
 |---|---|
 |1203/1 |2 Exp for teaching Gaelic|
 |1203/2 |7 exp Adventure (1 exp Gaelic / 1 exp Hermetic Order / 5 exp Survival River)|
-|1203/3 |Teaching from Spirit 6+4 exp Cult of Diedne 3+1 exp Hermetic Order| 
+|1203/3 |Teaching from Spirit 6+4 exp Cult of Diedne 3+1 exp Hermetic Order| ^
+|1203/4 |Elemental Creatures +11 exp max 5 to Magic Lore
+|---|---|
+|1204/1 |Teaching Children basic of Latin and Artes Liberals +2 Teaching  
+|1204/2 |Religious Service +2 Cult of Diedne
+|1204/3 |Elemental Creatures +11 exp max 5 to Magic Lore
+|1204/4 |Traité de droit avancé +11 exp max 5 to Civil and Canon Law
+|---|---|
