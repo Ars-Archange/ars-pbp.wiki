@@ -28,6 +28,7 @@
 <tr><td>Magic lore</td><td>Elemental Creatures</td><td>Summa</td><td>11</td><td>5</td><td>Latin</td></tr>
 <tr><td>Order of Hermes Lore</td><td>Life of the founders</td><td>Tractatus</td><td>9</td><td></td><td>Latin</td></tr>
 <tr><td>Philosophiae</td><td>De Consolatio Philosophiae</td><td>Tractatus</td><td>11</td><td></td><td>Latin</td></tr>
+<tr><td>Civil & Cannon Law</td><td>Traité de droit avancé</td><td>Summa</td><td>11</td><td>5</td><td>Latin</td></tr>
 </tbody></table>
 
 </body>
