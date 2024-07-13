@@ -90,6 +90,7 @@ Folk Ken | Townsfolk | 1 | 5 | 5 |   |   |   |   |  
 Guile | Fast Talk | 1 | 5 | 5 |   |   |   |   |  
 Intrigue | Gossip | 1 | 5 |   | 5 |   |   |   |  
 Native Language: Occitan (Gascon) | TBD | 5 | 0 |   |   |   |   |   |  
+Language: Gaelic | TBD | 1 | 0 |   |   |   | 13  |   |  
 Stealth | Hiding | 1 | 5 | 5 |   |   |   |   |  
 Swim | Diving |   |  |   |   |   |  |   |  
 Survival | Forests | 1 | 5 | 5 |   |   |   |   |  
