@@ -6,7 +6,7 @@
 
 _Bartomeus in 1203_
 
-Current Year: End of Winter 1204
+Current Year: Spring 1205
 
 ### **From The Chronicles of Bartomeus DelBosc ex Bonisagus, Collected by Hildegard of Châteaurenard**
 
@@ -94,7 +94,7 @@ Language: Gaelic | TBD | 1 | 0 |   |   |   | 13  |   |  
 Stealth | Hiding | 1 | 5 | 5 |   |   |   |   |  
 Swim | Diving |   |  |   |   |   |  |   |  
 Survival | Forests | 1 | 5 | 5 |   |   |   |   |  
-  |   |   | 0 |   |   |   |   |   |  
+Teaching  |   |   | 0 | 2  |   |   | 2  |   |  
 Academic Abilities |   |   | 0 |   |   |   |   |   |  
 Artes   Liberales | Ritual Magic | 2 | 18 |   |   | 5 |   | 13  |  
 Latin | Hermetic Usage | 4 | 50 |   |   | 50 |   |   |  
