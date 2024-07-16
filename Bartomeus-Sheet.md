@@ -95,6 +95,7 @@ Stealth | Hiding | 1 | 5 | 5 |   |   |   |   |  
 Swim | Diving |   |  |   |   |   |  |   |  
 Survival | Forests | 1 | 5 | 5 |   |   |   |   |  
 Teaching  |   |   | 0 | 2  |   |   | 2  |   |  
+  |   |   |   |   |   |   |   |   |  
 Academic Abilities |   |   | 0 |   |   |   |   |   |  
 Artes   Liberales | Ritual Magic | 2 | 18 |   |   | 5 |   | 13  |  
 Latin | Hermetic Usage | 4 | 50 |   |   | 50 |   |   |  
