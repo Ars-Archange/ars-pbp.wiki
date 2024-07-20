@@ -53,7 +53,7 @@
 | Penetration | Rego | 15 | - | 2 | 15 | - |
 | Finesse | precision | - | 15 | 2 | 15 | - |
 | Concentration | spells | 5 | - | 1 | 5 | - |
-| Magic Theory | spells | 75 | 25 | 5 | 100 | - |
+| Magic Theory | spells | 75 | 29 | 5 | 104 | - |
 | Ride | familiar | 5 | - | 1 | 5 | - |
 | Swim | underwater | 5 | - | 1 | 5 | - |
 | Diedne Lore | experimental scripts | 5 | - | 1 | 5 | - |
@@ -101,6 +101,11 @@
 | Conjuring the river tower | CrTe | 20 | R: Touch, D: Mon, T: Ind, Ritual | [Discord link to description](https://discord.com/channels/1162701816346181682/1174031614142058618/1213915820288253995) |
 | Wings of the Soaring Wind | Cr(Re)Au | 30 | R:Touch, D:Conc, T:Ind | Major Side Effect: All within voice range feel cold. This doesn't actually change the temperature. |
 | Separating the salt from the sea | ReAq(Te) | 35 | R: Touch, D: Mom, T: Part | Extracts the salt from a base individual of water and teleports it at arcane connection range. How much salt is produced will depend on the water the caster touches. Off the coast of Provence, a typical individual of sea water contains about 1,4 ton of salt (which is worth 120 MP per ton). This spell may require a Finesse check for the quantity / dryness of the salt. (Base 25, +1 touch, +1 part, free requisite) |
+| A Flying Tower | ReTe | 35 | R: Touch, D: Sun, T: Str | [Discord link to description] (https://discord.com/channels/1162701816346181682/1174031614142058618/1247584601321246750) |
+| - | - | - | - | - |
+| - | - | - | - | - |
+| - | - | - | - | - |
+| - | - | - | - | - |
 | - | - | - | - | - |
 
 ### Equipment
@@ -138,13 +143,13 @@ Size: +7
 Installed Virtues: 2
 Occupied size: +2
 Refinement: 0
-General Quality: +2
+General Quality: +1
 Upkeep: +1
 Safety: +5
 Warping: 0
 Health: 0
-Aesthetics: +6
+Aesthetics: +7
 Major Virtues: None
 Minor Virtues: Spacious
-Free Virtues and Flaws: Idyllic Surroundings, Familiar, Natural Environment - River, Greater Feature - Lofty Ceiling, Dedicated Building, Elevated, Superior Construction, Poorly insulated, Spacious, Mobile, Extensive Stores, Empty x2
-Specializations: Creo +2, Rego +1, Aquam +2, Auram +4, Experimentation +1
+Free Virtues and Flaws: Idyllic Surroundings, Familiar, Natural Environment - River, Greater Feature - Lofty Ceiling, Dedicated Building, Elevated, Superior Construction, Poorly insulated, Spacious, Mobile, Extensive Stores, Lesser Feature & Lesser Focus - Antechamber, Empty x2
+Specializations: Creo +2, Rego +1, Aquam +2, Auram +4, Experimentation +4
