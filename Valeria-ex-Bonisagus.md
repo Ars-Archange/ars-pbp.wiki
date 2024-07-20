@@ -3,15 +3,15 @@ Apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]]
 
 ![](https://i.ibb.co/thL1H7j/Alessandra.jpg)
 
-Characteristics : Int +2 (-4), Per +1 (-4), Com -1 (-4), Pre +1 (-4), Sta 0 (-4), Str 0 (-4), Dex +2 (-4), Qik 0 (-4)
+Characteristics : Int +2 (-3), Per +1 (-3), Com -1 (-3), Pre +1 (-3), Sta 0 (-3), Str 0 (-3), Dex +2 (-3), Qik 0 (-3)
 
 Personality Traits : Curious +2, Brave +2
 
-Age : 6
+Age : 8
 
 Born : 1197
 
-Last Updated : Winter 1203
+Last Updated : Spring 1205
 
 Confidence : 1 (3)  
 
@@ -21,7 +21,7 @@ Size: -2
 
 * Apprentice (0)
 * the Gift (0)
-* Future house virtue - Puissant Magic Theory - Progress 0 / 10 seasons with parens 
+* Future house virtue - Puissant Magic Theory - Progress 2 / 10 seasons with parens 
 * Flawless Magic (+3)
 * Mutantum Magic (+1)
 * Apt Student (+1)
@@ -48,7 +48,7 @@ Size: -2
 | Latin | Hermetic | 75 | - | 5 | 75 | - |
 | Stealth | sneaking out | 15 | - | 2 | 15|---|
 | Artes Liberales | ceremonial magic | 0 | 29 | 2 | 29 |---|
-| Magic Theory | spells | 0 | 15 | 2 | 15 |---|
+| Magic Theory | spells | 0 | 17 | 2 | 17 |---|
 |---|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
@@ -60,7 +60,7 @@ Size: -2
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
 | Creo | 0 | 0 | 0 | 0 | - |
-| Intellego | 0 | 0 | 0 | 0 | - |
+| Intellego | 0 | 14 | 4 | 14 | - |
 | Muto | 0 | 0 | 0 | 0 | - |
 | Perdo | 0 | 0 | 0 | 0 | - |
 | Rego | 0 | 0 | 0 | 0 | - |
@@ -71,9 +71,9 @@ Size: -2
 | Herbam | 0 | 0 | 0 | 0 | - |
 | Ignem | 0 | 0 | 0 | 0 | - |
 | Imaginem | 0 | 0 | 0 | 0 | - |
-| Mentem | 0 | 0 | 0 | 0 | - |
-| Terram | 0 | 0 | 0 | 0 | - |
-| Vim | 0 | 0 | 0 | 0 | - |
+| Mentem | 0 | 11 | 4 | 11 | - |
+| Terram | 0 | 13 | 4 | 13 | - |
+| Vim | 0 | 14 | 4 | 14 | - |
 
 ###  Spells
 
