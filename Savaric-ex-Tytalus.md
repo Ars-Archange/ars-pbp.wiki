@@ -5,11 +5,11 @@
 
  Personality Traits : Brave +3, Loyal (Mistral) +3, Loyal (Diedne cause) +2, Secretive +1, Likes to Challenge authority +1
 
- Age : 35
+ Age : 36 (apparent 35) - longevity ritual -12
 
  Born : 1168
 
- Last Updated : Spring 1204
+ Last Updated : Winter 1204
 
  Confidence : 2 (9)
 
@@ -53,7 +53,7 @@
 | Penetration | Rego | 15 | - | 2 | 15 | - |
 | Finesse | precision | - | 15 | 2 | 15 | - |
 | Concentration | spells | 5 | - | 1 | 5 | - |
-| Magic Theory | spells | 75 | 29 | 5 | 104 | - |
+| Magic Theory | spells | 75 | 31 | 6 | 106 | - |
 | Ride | familiar | 5 | - | 1 | 5 | - |
 | Swim | underwater | 5 | - | 1 | 5 | - |
 | Diedne Lore | experimental scripts | 5 | - | 1 | 5 | - |
