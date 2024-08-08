@@ -1,6 +1,6 @@
 Inner members of the covenant:
 
-+ [[Lacerta of Bjornaer|NPC-lacerta]], Princeps of the covenant
++ [[Lacerta of Bjornaer|NPC-lacerta]], Princeps of the covenant, Death spring 1205
 + [[Falca Ex Miscellanea|NPC-falca]], Rector
 + [[Irenicus of Tytalus|NPC-irenicus]], Rector
 
