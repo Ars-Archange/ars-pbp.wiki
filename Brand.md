@@ -2,7 +2,7 @@
 
 Player: Archange
 
-**Magic Might**: 22 (Animal)
+**Magic Might**: 27 (Animal)
 
 **Characteristics**: Int +2, Per +2, Str +6, Sta +2, Pre +3, Com +2, Dex +1, Qik +0
 
@@ -15,22 +15,19 @@ Player: Archange
 **Virtues**:
 
 * Magical Animal (+0)
-* TBD (+1)
-* TBD (+1)
-* Improved Characteristics (3x) (+3)
-* TBD (+2)
-* Tough (+1)
-* Lightning Reflexes (+1)
+* Greater immunity (Cold) (+3)
+* Entrancement (+3)
+* Puissant Guile & Cautious with Guile (+2)
+* Puissant Entrancement(+1)
+* Gossip (+1)
 
 **Flaws**:
 
-* Overconfident (+1)
-* TBD (+3)
-* Magical Air (+1)
-* TBD (+1)
+* Driven (+3)
+* Ennemy(+3)
+* Pagan (+3)
+* Outlaw Leader (+1)
 * No Hands (+0)
-* TBD (+0)
-* TBD (+3) 
 
 ## Basic Qualities
 
@@ -51,21 +48,21 @@ Player: Archange
 
 Power | Cost
 -- | --
-Fatigue Mastery | 3
 Focus Power | 3
-Greater Power x2 | 6
+Greater Power  | 3
 Gift of Speech | 1
-Personal Power x2 | 2
-Improved Powers x2 | 2
+Personal Power | 1
 Improved Attack | 1
 Improved Defense | 1
 Improved Damage | 1
 Improved Soak x2 | 2
+Second Sight | 1
+Improved abilities x 4 | 4
 
 ## Magical Inferiorities
 Susceptible to Deprivation
 
-**Personality Traits**: Avaricious +6, Curious +3, Mistrusting +2, Loyal (Savaric) +3
+**Personality Traits**: Driven +6, Liar +3, Protective +2 
 
 **Reputations**: TBD
 
@@ -85,81 +82,61 @@ Susceptible to Deprivation
 ## Abilities
 
 
-Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
+Abilities | Specialty | Score | XP | Game XP | Comments
 -- | -- | -- | -- | -- | -- | --
 Total |   |   | 804 | 415 | 0 |  
-General Abilities |   |   |   |   |   |  
-Area Lore (Eire) | Legends | 0 | 0 | 0 |   |  
-Athletics | Flying | 5 | 75 | 0 | 0 | Starts 5 Accomplished Flyer
-Awareness | Smell | 4 | 50 | 0 |   | Starts 4
-Brawl | Claws | 2 | 15 | 0 |   | Starts 2
-Concentration | Spells | 0 | 0 | 0 |   |  
-Folk Ken | peasants | 2 | 15 |  |   |  
-Guile | Fast Talk | 2 | 15 | 15 |   |  
-Hunt | Predators | 4+2 | 50 |   |   | Pursuit Predator + Keen Smell
-Intrigue | Dragonkind | 2 | 15 | 15 |   |  
-Music | Vocal | 3 | 30 |   |   | Start 3
-Stealth | Stalking | 2 | 15 | 15 |   |  
-Swim | Diving | 2 | 15 | 15 |   |  
-Survival | Forests | 5 | 75 |   |   | Survival 5
-  |   |   |   |   |   |  
-Academic Abilities |   |   |   |   |   |  
-Artes Liberales | Music | 2 | 22 |   | 22 |  
-  |   |   |   |   |   |  
-Arcane   Abilities |   |   |   |   |   |  
-Faerie Lore | Regiones | 2 | 15 | 15 |   |  
-Magic Lore | Regiones | 2 | 15 | 15 |   |  
-Magic Theory |   | 3 | 39 |   | 39 |  
-Finesse | Aurum | 1 | 10 | 10 |   |  
-Penetration | Aurum | 3 | 30 | 30 |   |  
-  |   |   |   |   |   |  
-Supernatural Abilities |   |   |   |   |   |  
-Second Sight | Magical Beasts | 3 | 30 | 30 |   |  
-  |   |   |   |   |   |  
-Languages |   |   |   |   |   |  
-Living Language: Occitan | Poetry | 5 |   |   |   | Fam. Bond
-Dead Language: Latin | Academic | 4 |   |   |   | Fam. Bond
-
+Eire Lore*	|	Geography	|	4	|	50	|		|		|
+Athletics	|	Flying	|	5	|	75	|		|		| Starts 5 Accomplished Flyer
+Awareness	|	Alertness	|	4	|	50	|		|		| Starts 4
+Bargain	|	Services	|	3	|	30	|		|		| Starts 2
+Brawl	|	Claws	|	5	|	75	|		|		|
+Charm	|	First impression	|	2	|	15	|		|		|
+Folk Ken	|	Townfolk	|	4	|	50	|		|		|
+Guile	|	Playing a role	|	5+2	|	75	|		|		|
+Hunt	|	Tracking	|	4	|	50	|		|		| Pursuit Predator + Keen Smell
+Intrigue	|	Gossips	|	3	|	30	|		|		|
+Leadership	|	Intimidation	|	3	|	30	|		|		|
+Music	|	Voice	|	3	|	30	|		|		|
+Native Language	|	Irish	|	5	|	75	|		|		|
+Survival	|	Snow	|	5	|	75	|		|		| Starts 5
+Swim	|	Diving	|	2	|	15	|		|		|
+Faerie Lore*	|	Pagan gods	|	3	|	30	|		|		|
+Magic Lore*	|	Dragons	|	4	|	50	|		|		|
+Entrancement*	|	Invisibility	|	6+2	|	105	|		|		|
+Second Sight*	|	"Ignore me"	|	3	|	30	|		|		|
 
 ## Powers
 
 **Focus Power**
 
-_Crafter of Auram_ (1-5 point MP), Init (Qik - Magnitude+2).  Mistral can spontaneously conjure any non-ritual Creo or Rego Auram effects of 5th magnitude or lower.  Improved Power: 1 pt to raise to 5th magnitude spells. 2 pts to Quick 2 (+2 init)
+_The Master of shapes	
+MuAn(Co) 25	Init Quick-5  Cost 1 to 5
+Brand can shapeshift himself into anything he likes, human, animal, or non living item…	
+
 
 **Greater Powers**
 
-_The Incantation of Lightning (0 MP)_: CrAu 35, -2 MP (from leftover Greater Power Levels), Improved Power: -2 MP, Multicasting 1, Pen 1, Magic Resistance 1
+_Abyssal breath		(Conjuration of the indubitable cold with duration diam)	
+PreIg 30	Init Quick-3	Cost 2 (mastery 1)	Base 4 +2Voice/+1Diam/+1 Part (size +2)
+Cools the air within 10 paces of a target, Living people loose 1 fatigue level per turn in the zone			
 
-_Scent of the Active Magics (1 MP)_: InVi 30, -2 MP (from Improved Power)
 
-_True Sight of Air (0 MP)_ : InAu 15, -2 MP (from leftover Greater Power Levels)
+_Imprint			
+CrVi 10	Init Quick-1	Cost 0 (mastery 1)	Base3 + Touch 1 + sun 2
+When touching someone, Brand can get an imprint of the person.			
+This work like an arcane connection that can only be used by his Doppleganger power			
+
 
 
 **Personal Powers**
 
-_Human Shape (1 MP)_: MuAn 20, -1 MP
+_Doppelganger			
+MuAn(Co) 20	Init Quick-2	Cost 1 (mastery 1)	Base10 +2sun
+Brand can take the appearance of anyone he has imprinted			
 
-_Hands of the Magical Animal (0 MP)_: ReTe 15, -2 MP
 
-
-**Vis**: 4 Aurum in Wings
+**Vis**: 6 Muto in heart
 
 ### Background
 
-Mistral d'Azur is a young true dragon hatched during a particularly strong and violent Mistral windstorm that rushed through southern France toward the Gulf of Lion in the northern Mediterranean. 
-
-Mistral in Human Form:
-<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/d4c4ecd4-7f50-40cd-93b1-a45d0d178760" width="500" />
-
-
-
-
-
-<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/acd947a7-927e-427f-bd63-46f86f60c98b" width="500" />
-
-<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/fe446406-b9cb-4b9d-bb0b-3079969c9861" width="500" />
-
-<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/84d264c2-5ce7-4203-a61c-abe39bb888e2" width="500" />
-
-<img src="https://github.com/Ars-Archange/ars-pbp/assets/148808780/a04e609d-6318-4176-a529-5a1171791589" width="500" />
+Secret...
