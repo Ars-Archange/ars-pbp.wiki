@@ -87,9 +87,6 @@ Abilities | Specialty | Score | XP | Game XP | Comments
 Eire Lore* | Geography | 4 | 50 | |		
 Athletics | Flying | 5 | 75 | | Starts 5 Accomplished Flyer
 Awareness | Alertness | 4 | 50 | | Starts 4
-
-
-
 Bargain	|	Services	|	3	|	30	|		|		 Starts 2
 Brawl	|	Claws	|	5	|	75	|		|		
 Charm	|	First impression	|	2	|	15	|		|		
