@@ -83,27 +83,25 @@ Susceptible to Deprivation
 
 
 Abilities | Specialty | Score | XP | Game XP | Comments
--- | -- | -- | -- | -- | -- | --
-Total |   |   | 804 | 415 | 0 |  
-Eire Lore*	|	Geography	|	4	|	50	|		|		|
-Athletics	|	Flying	|	5	|	75	|		|		| Starts 5 Accomplished Flyer
-Awareness	|	Alertness	|	4	|	50	|		|		| Starts 4
-Bargain	|	Services	|	3	|	30	|		|		| Starts 2
-Brawl	|	Claws	|	5	|	75	|		|		|
-Charm	|	First impression	|	2	|	15	|		|		|
-Folk Ken	|	Townfolk	|	4	|	50	|		|		|
-Guile	|	Playing a role	|	5+2	|	75	|		|		|
-Hunt	|	Tracking	|	4	|	50	|		|		| Pursuit Predator + Keen Smell
-Intrigue	|	Gossips	|	3	|	30	|		|		|
-Leadership	|	Intimidation	|	3	|	30	|		|		|
-Music	|	Voice	|	3	|	30	|		|		|
-Native Language	|	Irish	|	5	|	75	|		|		|
-Survival	|	Snow	|	5	|	75	|		|		| Starts 5
-Swim	|	Diving	|	2	|	15	|		|		|
-Faerie Lore*	|	Pagan gods	|	3	|	30	|		|		|
-Magic Lore*	|	Dragons	|	4	|	50	|		|		|
-Entrancement*	|	Invisibility	|	6+2	|	105	|		|		|
-Second Sight*	|	"Ignore me"	|	3	|	30	|		|		|
+Eire Lore*	|	Geography	|	4	|	50	|		|		
+Athletics	|	Flying	|	5	|	75	|		|		 Starts 5 Accomplished Flyer
+Awareness	|	Alertness	|	4	|	50	|		|		 Starts 4
+Bargain	|	Services	|	3	|	30	|		|		 Starts 2
+Brawl	|	Claws	|	5	|	75	|		|		
+Charm	|	First impression	|	2	|	15	|		|		
+Folk Ken	|	Townfolk	|	4	|	50	|		|		
+Guile	|	Playing a role	|	5+2	|	75	|		|		
+Hunt	|	Tracking	|	4	|	50	|		|		 Pursuit Predator + Keen Smell
+Intrigue	|	Gossips	|	3	|	30	|		|		
+Leadership	|	Intimidation	|	3	|	30	|		|	|
+Music	|	Voice	|	3	|	30	|		|		
+Native Language	|	Irish	|	5	|	75	|		|		
+Survival	|	Snow	|	5	|	75	|		|		 Starts 5
+Swim	|	Diving	|	2	|	15	|		|		
+Faerie Lore*	|	Pagan gods	|	3	|	30	|		|	
+Magic Lore*	|	Dragons	|	4	|	50	|		|		
+Entrancement*	|	Invisibility	|	6+2	|	105	|		|		
+Second Sight*	|	"Ignore me"	|	3	|	30	|		|		
 
 ## Powers
 
