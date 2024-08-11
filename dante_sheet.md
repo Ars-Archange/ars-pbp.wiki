@@ -46,7 +46,7 @@
 * Major Hermetic Necessary Condition Singing
 * Minor 1st Initiation Supernatural A Cave in Arcadia is a permanent Arcane Connection to Dante Caesar
 * Minor 1st Initiation Personality Fear Arachnophobia
-* Minor 2nd Initiation Faerie Friend Drac  
+* Minor 2nd Initiation Faerie Friend female Drac called Ondine
 * Minor 2nd Initiation Prohibition never break his word 
 * Minor 2nd Initiation Supernatural Sacrificed all memory of his parents
 
