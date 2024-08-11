@@ -11,7 +11,7 @@
  Born : 1155
 
  Last Updated : end of Autumn 1203
- Confidence : 1 (3)
+ Confidence : 1 (2)
 
 ###  storage in the lab
 
