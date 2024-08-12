@@ -56,14 +56,14 @@ Confidence : 1 (3)
 | Folk Ken | believer of Druid religion | 15 | - | 2 | - | - |
 | Guile | sustained lies | 15 | - | 2 | - | - |  
 | Magic Lore | Spirit Powers | 52 | - | 4 + 2 | - | - |  
-| Cult of Diedne | Rituals | 42 | - | 3 | - | - |  
+| Cult of Diedne | Rituals | 50 | - | 4 | - | - |  
 | Profession chamberlain | etiquette | 15 | - | 2 | - | - |  
 | Leadership | Religious | 15 | - | 2 | - | - |
 | Medicine | Influenza | 30 | - | 3 | - | - |
 | Civil and Canon Law | heretic | 11 | - | 1 | - | - |
 | Chirurgie | Birth | 30 | - | 3 | - | - |
 | Concentration | Powers | 15 | - | 2 | - | - |
-| Teaching | small group (3-6) | 17 | - | 2 | - | - |
+| Teaching | small group (3-6) | 30 | - | 3 | - | - |
 | Riding | horse | 5 | - | 1 | - | - |
 | Survival | River | 5 | - | 1 | - | - |
 | Hermetic Order | history | 5 | - | 1 | - | - |
@@ -85,3 +85,4 @@ Damona's power: Purifying water on a river, making it grow more fish and any Aq 
 |1204/3 |Elemental Creatures +11 exp max 5 to Magic Lore
 |1204/4 |Traité de droit avancé +11 exp max 5 to Civil and Canon Law
 |---|---|
+|1205/1 |learning from Camille 16+5 exp 8 exp Cult of Diedne 13 Teaching
