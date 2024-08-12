@@ -91,7 +91,7 @@
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
 | Intelego | 27|  |6 | - | - |
-| Rego | 140 (210) |  | 20 | - | - |
+| Rego | 143 (214,5) |  | 20 | - | - |
 | Animal | 6 |  | 3 | - | - |
 | Corpus | 78 |  | 12 | - | - |
 | Herbam | 15 |  | 5 | - | - |
@@ -373,3 +373,5 @@ Age 50 Season 3 Classical Greek 16 exp
 Age 50 Season 4 Renat teach Music source 14 
 
 Age 51 Age roll 1
+
+Age 51 Season 1 from Communication and Exposure 3 to Rego 
