@@ -106,6 +106,8 @@ Warping - Score 3 - Points: 30
 
 ###  Spells
 
+ReCo 35 Leap Of Homecoming ArM5 135
+
 ReTe 10 Invisible Sling of Vilano HoH:S 38
 
 ReHe 25 Carved Assassin ToME 55
@@ -374,4 +376,4 @@ Age 50 Season 4 Renat teach Music source 14
 
 Age 51 Age roll 1
 
-Age 51 Season 1 from Communication and Exposure 3 to Rego 
+Age 51 Season 1 from Communication and Exposure 3 to Rego learn Leap Of Homecoming
