@@ -86,7 +86,7 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Animal |  1 |  | 1 | - | - |
 | Aquam |  0 |  | 0 | - | - |
 | Auram |  10 |  | 4 | - | - |
-| Corpus |  1 | 42 | 8 | 43 | - |
+| Corpus |  1 | 56 | 10 | 57 | - |
 | Herbam |  1 |  | 1 | - | - |
 | Ignem |  3 |  | 2 | - | - |
 | Imaginem |  55 |  | 10 | - | - |
