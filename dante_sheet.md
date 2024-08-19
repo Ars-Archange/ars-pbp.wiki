@@ -106,6 +106,8 @@ Warping - Score 3 - Points: 30
 
 ###  Spells
 
+ReCo 15 Wizard's Leap HoH:S 36
+
 ReCo 35 Leap Of Homecoming ArM5 135
 
 ReTe 10 Invisible Sling of Vilano HoH:S 38
@@ -117,8 +119,6 @@ ReHe 25 The Mystical Carpenter Cov 51
 ReHe(An) 20 Everlasting Music MoH 124
 
 ReHe 20 Mend Thy Broken Strings MoH 139
-
-ReCo 15 Wizard's Leap HoH:S 36
 
 ReVi 20 Aegis of Heart Ritual
 
