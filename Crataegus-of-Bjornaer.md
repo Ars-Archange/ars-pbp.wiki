@@ -80,7 +80,7 @@
 
 | Art | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
-| **Creo** | 1 | 14 | 5 | 15 |---|
+| **Creo** | 1 | 37 | 8 | 38 |---|
 | **Muto** | 1 | 15 | 5 | 16 |---|
 | **Intellego** | 1 | 14 | 5 | 15 |---|
 | **Perdo** | 1 | 12 | 4 | 13 |---|
@@ -89,7 +89,7 @@
 | _Aquam_ | 0 |---|---|---|---|
 | _Auram_ | 0 |---|---|---|---|
 | _Corpus_ | 0 |---|---|---|---|
-| _Herbam_ | 0 | 4 | 2 |---|---|
+| _Herbam_ | 0 | 32 | 7 | 32 |---|
 | _Ignem_ | 0 |---|---|---|---|
 | _Imaginem_ | 0 |---|---|---|---|
 | _Mentem_ | 214 |---| 20+3 | 214 | Affinity, Puissant |
@@ -101,18 +101,18 @@
 In the forest around the covenant: Stamina +5, Aura +2, Ways +3, Voice +1, Gestures +1; Total +12
 |---| **Creo** | **Muto** | **Intellego** | **Perdo** | **Rego** |
 |---|---|---|---|---|---|
-| _Mentem_ | 40 | 40 | 40 | 39 | 46 |
-| _Herbam_ | 19 | 19 | 19 | 18 | 25 |
-| _Vim_ | 23 | 23 | 23 | 22 | 29 |
+| _Mentem_ | 43 | 40 | 40 | 39 | 46 |
+| _Herbam_ | 27 | 24 | 24 | 23 | 30 |
+| _Vim_ | 26 | 23 | 23 | 22 | 29 |
 
 ### Lab Totals
 
 In an laboratory at the covenant: Intelligence +2, Magic Theory +6 (Inventing Spells), Aura +5, Ways +3; Total +16
 |---| **Creo** | **Muto** | **Intellego** | **Perdo** | **Rego** |
 |---|---|---|---|---|---|
-| _Mentem_ | 44 | 44 | 44 | 43 | 50 |
-| _Herbam_ | 23 | 23 | 23 | 22 | 30 |
-| _Vim_ | 27 | 27 | 27 | 26 | 34 |
+| _Mentem_ | 47 | 44 | 44 | 43 | 50 |
+| _Herbam_ | 31 | 28 | 28 | 27 | 35 |
+| _Vim_ | 30 | 27 | 27 | 26 | 34 |
 
 ###  Spells Invented
 * Lord of Itself: Lord of the Trees (ArM, p.139), but Personal and Diameter - ReHe 15
