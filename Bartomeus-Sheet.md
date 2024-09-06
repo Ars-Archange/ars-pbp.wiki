@@ -94,7 +94,7 @@ Language: Gaelic | TBD | 1 | 0 |   |   |   | 13  |   |  
 Stealth | Hiding | 1 | 5 | 5 |   |   |   |   |  
 Swim | Diving |   |  |   |   |   |  |   |  
 Survival | Forests | 1 | 5 | 5 |   |   |   |   |  
-Teaching  |   |   | 0 | 2  |   |   | 2  |   |  
+Teaching  |   |   | 0 | 4  |   |   | 4  |   |  
   |   |   |   |   |   |   |   |   |  
 Academic Abilities |   |   | 0 |   |   |   |   |   |  
 Artes   Liberales | Ritual Magic | 2 | 18 |   |   | 5 |   | 13  |  
@@ -107,7 +107,7 @@ Code of Hermes | Mundane Relations | 2 | 15 |   |   | 10 | 5 |   |  
 Finesse | Precision | 2 | 15 |   |   | 5 | 10 |   |  
   |   |   | 0 |   |   |   |   |   |  
 Magic Lore | Regiones | 2 | 15 |   |   |   | 15 |   |  
-Magic Theory | Inventing Spells | 5+2 | 50 |   |   | 15 | 35 |   |  
+Magic Theory | Inventing Spells | 5+2 | 78 |   |   | 15 | 35 | 28  |  
 Parma Magica | Mentem | 3 | 30 |   |   | 15 | 15 |   |  
 Penetration | Perdo | 2 | 15 |   |   | 5 | 10 |   |  
   |   |   |   |   |   |   |   |   |  
@@ -122,7 +122,7 @@ Second Sight | Faerie | 2 | 15 |   |   |  | 15 |   |  
 
 Hermetic   Arts | Score | XP Total | At Gauntlet | Post | Affinity XP | Game XP | Notes
 -- | -- | -- | -- | -- | -- | -- | --
-Creo | 10 | 55 | 15 |   |   | 40 |  
+Creo | 10 | 55 | 15 |   |   | 44 |  
 Intellego |18 | 173 | 83 | 6 | 30 | 54 | Affinity
 Muto | 5 | 16 |   | 15 | 1 |   |  
 Perdo | 5 | 15 | 15 |   |   |   |  
