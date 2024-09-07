@@ -4,7 +4,7 @@
 
  Personality Traits : Compassionate +3, Animalistic +1, Reckless +2
 
- Age : 35  [through Summer 1204]
+ Age : 36  [through Winter 1205]
  Born : 1169
 
  Confidence : 1 (3)  
@@ -51,6 +51,8 @@
 | Language: Latin | Hermetic | 4 | 50 | - |
 | Magic Lore | Beasts of Virtue | 1 | 5 | -|
 | Magic Theory | inventing spells | 5 | 103 | - |
+| Org Lore: Cult of Diedne | gods | 3 | 32 | - |
+| Org Lore: Order of Hermes | Personages | 1 | 9 | - |
 | Parma Magica | Mentem | 3 | 30 | - |
 | Shapeshifter | while wounded | 3 | 35 | [Menagerie of Forms](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_menagerie) |
 | Stealth | natural areas | 2 | 15 | - |
@@ -68,14 +70,14 @@
 | Rego | 5 | 15 | - |
 | Animal | 15 | 130 | Affinity |
 | Aquam | 0 | 0 | - |
-| Auram | 0 | 0 | - |
+| Auram | 4 | 14 | - |
 | Corpus | 15 | 126 | Affinity |
-| Herbam | 10 | 57 | - |
+| Herbam | 11 | 71 | - |
 | Ignem | 0 | 0 | - |
 | Imaginem | 0 | 0 | - |
 | Mentem | 0 | 0 | - |
-| Terram | 5 | 15 | - |
-| Vim | 0 | 0 | - |
+| Terram | 7 | 28 | - |
+| Vim | 5 | 20 | - |
 
 ###  Spells
 | Spell | Arts | Level | Comments |
@@ -130,5 +132,12 @@ When Rapax's parens sent him as a representative to a burgeoning covenant of the
 | 1203 Winter | Read _Black Heart of the Silver Tree_ | Herbam | 14 | 
 | 1204 Spring | Scribe Spells | ? | ? | 
 | 1204 Summer | Read _Black Heart of the Silver Tree_ | Herbam | 14 | 
+| 1204 Autumn | Read _Beasts of the Deep_ | Aquam | 14 | 
+| 1204 Winter | Read _Charms of the Primordial World_ | Vim | 10 | 
+| 1205 Spring | Learn Diedne Cult Lore from Camille | Org: Diedne Cult Lore | 16 | 
+| 1205 Summer | Read _Under Our Feet_ | Terram | 13 | 
+| 1205 Autumn | Read _Black Heart of the Silver Tree_ | Herbam | 14 | 
+| 1205 Winter | Read _Charms of the Primordial World_ | Vim | 10 | 
+| 1206 Spring | Learn Diedne Cult Lore from Camille | Org Lore: Diedne Cult | 16 | 
 
 </details>
