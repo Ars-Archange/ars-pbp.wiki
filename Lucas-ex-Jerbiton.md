@@ -65,7 +65,7 @@ Magic Theory | Spells | 50 | 26 | 5 | 76 | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
 Penetration | Mentem | 5 | -- | 1 | -- | --
 Gaelic | Druidic | -- | 14 | 1 | 14 | --
-Brythonic | Welsh | -- | 13 | 2 | 13 | --
+Brythonic | Welsh | -- | 21 | 2 | 21 | --
 Area Lore (Wales) | Villages | -- | 5 | 1 | 5 | --
 Mastery (The Evil Eye) | Still | 5 | -- | 1 | -- | Still
 Mastery (Maintaining the Demanding Spell) | Still | 5 | -- | 1 | -- | Still
