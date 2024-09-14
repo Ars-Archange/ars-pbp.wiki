@@ -9,7 +9,7 @@
 
  Born : 1168
 
- Last Updated : Winter 1204
+ Last Updated : Summer 1205
 
  Confidence : 2 (9)
 
@@ -53,7 +53,7 @@
 | Penetration | Rego | 15 | - | 2 | 15 | - |
 | Finesse | precision | - | 15 | 2 | 15 | - |
 | Concentration | spells | 5 | - | 1 | 5 | - |
-| Magic Theory | spells | 75 | 31 | 6 | 106 | - |
+| Magic Theory | spells | 75 | 31 | 10 | 110 | - |
 | Ride | familiar | 5 | - | 1 | 5 | - |
 | Swim | underwater | 5 | - | 1 | 5 | - |
 | Diedne Lore | experimental scripts | 5 | - | 1 | 5 | - |
@@ -139,8 +139,8 @@ The laboratory was erected using Conjuring the river tower
 Aura: 5
 Size: +7
 Installed Virtues: 2
-Occupied size: +2
-Refinement: 0
+Occupied size: +0
+Refinement: +2
 General Quality: +1
 Upkeep: +1
 Safety: +5
