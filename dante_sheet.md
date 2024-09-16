@@ -5,7 +5,8 @@
  Characteristics : Int +2 Per +2+1 Pre +1 Com +1 Str -2 Sta +3 Dex -1 Qik -2
 
  Personality Traits : Practical +2,  Reliable +2, Temperate +3
-Sympathy : Slow -2
+
+ Sympathy : Slow -2
 
  Age : 51 apparent 50
 
