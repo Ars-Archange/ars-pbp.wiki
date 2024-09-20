@@ -13,7 +13,7 @@
  Born : 1155
 
  Last Updated : end of Autumn 1203
- Confidence : 1 (2)
+ Confidence : 1 (3)
 
 ###  storage in the lab
 
@@ -71,7 +71,7 @@
 | Cult of Diedne | Members | 5 | - | 1 | - | - |
 | Etiquette | Hermetic | 5 | - | 1 | - | - |
 | Faerie Lore | Occitania | 30 | - | 3 | - | - |
-| Faerie Magic | Fearie Vis | 19 | - | 2 | - | - |
+| Faerie Magic | Fearie Vis |24 | - | 2 | - | - |
 | Finesse | Rego Craft Magic | 94 (141) | - | 7+2 | - | - |
 | Folk Ken | Preasants | 5 | - | 1 | - | - |
 | Guile | Body Language | 5 | - | 1 | - | - |
@@ -380,6 +380,7 @@ Age 51 Age roll 1
 
 Age 51 Season 1 from Communication and Exposure 3 to Rego learn Leap Of Homecoming
 
+Age 51 Season 2 Adventure
 _*Lugh looks at Dante, thoughtful. Then, he says:*_
 _"I can grant you a servant. They will meet you soon. Farewell."_
 _*A wind of fate suddenly rises up and takes Dante, whirling, away. He tumbles out of the circle in his laboratory, tired and sluggish.*_
@@ -387,3 +388,5 @@ _(You take 4 warping points)_
 _(You spent no time in Arcadia)_
 _(You now have Negative Sympathy Trait "Slow" at the score of 2)_
 _(You shall meet your new faerie friend on the next adventure you'll go on)_
+5 (24) Faerie Magic 2 / 1 Confidence
+
