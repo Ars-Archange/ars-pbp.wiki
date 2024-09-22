@@ -19,7 +19,6 @@
 <tr><td>Artes Liberales</td><td>De las basas de las arts liberalas</td><td>Summa</td><td>14</td><td>3</td><td>Occitan</td></tr>
 <tr><td>Artes Liberales</td><td>De Inventione </td><td>Tractatus</td><td>10</td><td></td><td>Latin</td></tr>
 <tr><td>Artes Liberales</td><td>De Oratore</td><td>Tractatus</td><td>10</td><td></td><td>Latin</td></tr>
-<tr><td>Teaching</td><td>Summa</td><td>12</td><td>5</td><td>Latin</td></tr>
 <tr><td>Artes Liberales (astrology)</td><td rowspan=3>Tetrabiblos<br></br>(1 season to read)</td><td>Tractatus</td><td>11</td><td></td><td rowspan=3>Ancient Greek</td></tr>
 <tr><td>Philosophiae</td><td>Tractatus</td><td>6</td><td></td></tr>
 <tr><td>Medicine</td><td>Tractatus</td><td>3</td><td></td></tr>
@@ -29,6 +28,7 @@
 <tr><td>Magic lore</td><td>Elemental Creatures</td><td>Summa</td><td>11</td><td>5</td><td>Latin</td></tr>
 <tr><td>Order of Hermes Lore</td><td>Life of the founders</td><td>Tractatus</td><td>9</td><td></td><td>Latin</td></tr>
 <tr><td>Philosophiae</td><td>De Consolatio Philosophiae</td><td>Tractatus</td><td>11</td><td></td><td>Latin</td></tr>
+<tr><td>Teaching</td><td>Ars Docendi Medicinae et Juris</td><td>Summa</td><td>12</td><td>5</td><td>Latin</td></tr>
 <tr><td>Civil & Cannon Law</td><td>Traité de droit avancé</td><td>Summa</td><td>11</td><td>5</td><td>Latin</td></tr>
 </tbody></table>
 
