@@ -19,8 +19,8 @@
 <tr><td>Artes Liberales</td><td>De las basas de las arts liberalas</td><td>Summa</td><td>14</td><td>3</td><td>Occitan</td></tr>
 <tr><td>Artes Liberales</td><td>De Inventione </td><td>Tractatus</td><td>10</td><td></td><td>Latin</td></tr>
 <tr><td>Artes Liberales</td><td>De Oratore</td><td>Tractatus</td><td>10</td><td></td><td>Latin</td></tr>
+<tr><td>Teaching</td><td>Summa</td><td>12</td><td>5</td><td>Latin</td></tr>
 <tr><td>Artes Liberales (astrology)</td><td rowspan=3>Tetrabiblos<br></br>(1 season to read)</td><td>Tractatus</td><td>11</td><td></td><td rowspan=3>Ancient Greek</td></tr>
-<tr><td>Teaching</td><td>Summa</td><td>12</td><td>5</td></tr>
 <tr><td>Philosophiae</td><td>Tractatus</td><td>6</td><td></td></tr>
 <tr><td>Medicine</td><td>Tractatus</td><td>3</td><td></td></tr>
 <tr><td>Hermetic Code</td><td>Collection of decisions of the great tribunal of 982</td><td>Tractatus</td><td>11</td><td></td><td>Latin</td></tr>
