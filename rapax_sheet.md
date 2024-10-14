@@ -68,7 +68,7 @@
 | Muto | 15 | 130 | - |
 | Perdo | 3 | 7 | - |
 | Rego | 5 | 15 | - |
-| Animal | 15 | 130 | Affinity |
+| Animal | 15 | 133 | Affinity |
 | Aquam | 0 | 0 | - |
 | Auram | 4 | 14 | - |
 | Corpus | 15 | 126 | Affinity |
@@ -91,6 +91,7 @@
 | [Hekate's Dark Gift](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_grimoire#hekates-dark-gift) | Muto Corpus | 25 | Req: Animal |
 | Cloak of Black Feathers | Muto Corpus | 30 | Req: Animal. ArM5 p131 |
 | Hunger of the Sea Wolf | Muto Corpus | 30 | Req: Animal. |
+| Wings of the Silent Hunter | Muto Corpus | 30 | Req: Animal. | 
 | Clothe the Naked Form | Creo Herbam | 10 | Magi of Hermes p 58 |
 
 ### Equipment
@@ -132,7 +133,7 @@ When Rapax's parens sent him as a representative to a burgeoning covenant of the
 | 1203 Winter | Read _Black Heart of the Silver Tree_ | Herbam | 14 | 
 | 1204 Spring | Scribe Spells | ? | ? | 
 | 1204 Summer | Read _Black Heart of the Silver Tree_ | Herbam | 14 | 
-| 1204 Autumn | Read _Beasts of the Deep_ | Aquam | 14 | 
+| 1204 Autumn | Lab Work: _Turn to Owl_ | Animal | 2(3) | 
 | 1204 Winter | Read _Charms of the Primordial World_ | Vim | 10 | 
 | 1205 Spring | Learn Diedne Cult Lore from Camille | Org: Diedne Cult Lore | 16 | 
 | 1205 Summer | Read _Under Our Feet_ | Terram | 13 | 
