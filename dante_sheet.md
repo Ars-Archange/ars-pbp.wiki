@@ -153,7 +153,7 @@ Size -2-1+3=0
 Totall: Upkeep 0 Asthetics +2 General Quality +1 Re+4
 From 1205 Winter
 * 3 Refinement (Magic Theory 5+2Int result in 13)
-* Minor Flaw Missing Equipment No Experimentation or Familiar
+* Minor Flaw Cramped -1 General -1 Upkeep -2 Safety -1 Aestetics +1 Spell
 * Major Virtue Greater Feature Statue +2 Aestetics +3 Re
 * Minor Virtue Lesser Feature summon circle +1 Aestetics +1 Spells
 * Free Virtue Dedicated Building +1 Upkeep +1 Asthetics +1 RE
