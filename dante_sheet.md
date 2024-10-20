@@ -158,7 +158,7 @@ From 1205 Winter
 * Minor Virtue Lesser Feature summon circle +1 Aestetics +1 Spells
 * Free Virtue Dedicated Building +1 Upkeep +1 Asthetics +1 RE
 * Free Highly Organized +1 General Quality
-* Free Virtue Superior Tools and Equipment +1 General Quality +2 Safety +1 Vis Extraction + 1 Items (maintained by him self)
+* Free Virtue Superior Tools and Equipment +1 General Quality +2 Safety +1 Vis Extraction + 1 Items (maint. by him self)
  
 
 ### Story
