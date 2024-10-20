@@ -142,14 +142,24 @@ Bag of sling stone, an fresh chalk and an money bag.
 
 ### Lab:
 
-2 Refinement (Magic Theory 5+2Int result in 7 and 21 )
-Minor Flaw  Undecorated -1 Upkeep -1 Asthetics
-Major Virtue Greater Feature Statue +2 Aestetics +3 Re
-Free Virtue Dedicated Building +1 Upkeep +1 Asthetics +1 RE
-Free Highly Organized +1 General Quality
+till 1205 Summer
+* 2 Refinement (Magic Theory 5+2Int result in 7 and 21 )
+* Minor Flaw  Undecorated -1 Upkeep -1 Asthetics
+* Major Virtue Greater Feature Statue +2 Aestetics +3 Re
+* Free Virtue Dedicated Building +1 Upkeep +1 Asthetics +1 RE
+* Free Highly Organized +1 General Quality
 
 Size -2-1+3=0
 Totall: Upkeep 0 Asthetics +2 General Quality +1 Re+4
+From 1205 Winter
+* 3 Refinement (Magic Theory 5+2Int result in 13)
+* Minor Flaw Missing Equipment No Experimentation or Familiar
+* Major Virtue Greater Feature Statue +2 Aestetics +3 Re
+* Minor Virtue Lesser Feature summon circle +1 Aestetics +1 Spells
+* Free Virtue Dedicated Building +1 Upkeep +1 Asthetics +1 RE
+* Free Highly Organized +1 General Quality
+* Free Virtue Superior Tools and Equipment +1 General Quality +2 Safety +1 Vis Extraction + 1 Items (maintained by him self)
+ 
 
 ### Story
 
@@ -380,7 +390,7 @@ Age 51 Age roll 1
 
 Age 51 Season 1 from Communication and Exposure 3 to Rego learn Leap Of Homecoming
 
-Age 51 Season 2 Adventure
+Age 51 Season 2 Adventure & Refine Lab
 _*Lugh looks at Dante, thoughtful. Then, he says:*_
 _"I can grant you a servant. They will meet you soon. Farewell."_
 _*A wind of fate suddenly rises up and takes Dante, whirling, away. He tumbles out of the circle in his laboratory, tired and sluggish.*_
@@ -389,4 +399,6 @@ _(You spent no time in Arcadia)_
 _(You now have Negative Sympathy Trait "Slow" at the score of 2)_
 _(You shall meet your new faerie friend on the next adventure you'll go on)_
 5 (24) Faerie Magic 2 / 1 Confidence
+
+Mage 51 Season 3 Rearrange Lab
 
