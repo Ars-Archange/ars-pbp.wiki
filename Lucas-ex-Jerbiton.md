@@ -1,10 +1,10 @@
 <html><body>
 <!--StartFragment--><h3 id="user-content-john-doe"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#john-doe">Lucas Vagofabulus ex Jerbiton<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><p>Characteristics : Int +3, Per 0, Com +3, Pre +1, Sta +2, Str -3, Dex +2, Qik -3</p>
 <p>Personality Traits : Focused +3, Temperate +2, Talkative +1</p>
-<p>Age : 41</p>
+<p>Age : 42</p>
 <p>Apparent Age : 34</p> 
 <p>Born : 1164</p>
-<p>Last Updated : Winter 1205</p>
+<p>Last Updated : Spring 1206</p>
 <p>Warping Points : 30 (11 years since gauntlet pre-play, 8 years under a longevity ritual)</p>
 <p>Warping Score : 3</p>
 <p>Confidence : 3 (3)</p>
