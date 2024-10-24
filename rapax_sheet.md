@@ -51,7 +51,7 @@
 | Language: Latin | Hermetic | 4 | 50 | - |
 | Magic Lore | Beasts of Virtue | 1 | 5 | -|
 | Magic Theory | inventing spells | 5 | 103 | - |
-| Org Lore: Cult of Diedne | gods | 3 | 32 | - |
+| Org Lore: Cult of Diedne | gods | 2 | 26 | - |
 | Org Lore: Order of Hermes | Personages | 1 | 9 | - |
 | Parma Magica | Mentem | 3 | 30 | - |
 | Shapeshifter | while wounded | 3 | 35 | [Menagerie of Forms](https://github.com/Ars-Archange/ars-pbp/wiki/rapax_menagerie) |
@@ -135,10 +135,10 @@ When Rapax's parens sent him as a representative to a burgeoning covenant of the
 | 1204 Summer | Read _Black Heart of the Silver Tree_ | Herbam | 14 | 
 | 1204 Autumn | Lab Work: _Turn to Owl_ | Animal | 2(3) | 
 | 1204 Winter | Read _Charms of the Primordial World_ | Vim | 10 | 
-| 1205 Spring | Learn Diedne Cult Lore from Camille | Org: Diedne Cult Lore | 16 | 
+| 1205 Spring | Learn Diedne Cult Lore from Camille | Org: Diedne Cult Lore | 13 | 
 | 1205 Summer | Read _Under Our Feet_ | Terram | 13 | 
 | 1205 Autumn | Read _Black Heart of the Silver Tree_ | Herbam | 14 | 
 | 1205 Winter | Read _Charms of the Primordial World_ | Vim | 10 | 
-| 1206 Spring | Learn Diedne Cult Lore from Camille | Org Lore: Diedne Cult | 16 | 
+| 1206 Spring | Learn Diedne Cult Lore from Camille | Org Lore: Diedne Cult | 13 | 
 
 </details>
