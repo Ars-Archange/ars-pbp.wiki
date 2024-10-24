@@ -4,9 +4,9 @@
 <p>Age : 41</p>
 <p>Apparent Age : 34</p> 
 <p>Born : 1164</p>
-<p>Last Updated : Winter 1204</p>
-<p>Warping Points : 29 (11 years since gauntlet pre-play, 7 years under a longevity ritual)</p>
-<p>Warping Score : 2</p>
+<p>Last Updated : Winter 1205</p>
+<p>Warping Points : 30 (11 years since gauntlet pre-play, 8 years under a longevity ritual)</p>
+<p>Warping Score : 3</p>
 <p>Confidence : 3 (3)</p>
 
 ![image](https://github.com/user-attachments/assets/637b6e84-49ba-46b3-a768-e6f43c2e21ce)
@@ -54,7 +54,7 @@ Concentration | Spells | 15 | -- | 2 | -- | --
 Survival | Forests | 5 | -- | 1 | -- | --
 Profession (Troubadour) | Heroic Tales | 75 | -- | 5 | -- | --
 Enchanting Music | Inspiration | 50 | -- | 4 | -- | Puissant +2
-Diedne Lore | -- | 5 | -- | 1 | -- | --
+Diedne Lore | History | 5 | 13 | 2 | 18 | --
 Artes Liberales| Music | 5 | 14 | 2 | 19 | Alphabets: Latin, Ogham
 Latin | Hermetic | 50 | - | 4 | - | -
 Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
@@ -73,6 +73,7 @@ Mastery (Wizard’s Leap) | Fast | 5 | -- | 1 | -- | Fast
 Mastery (Veil of Invisibility) | Quiet | 5 | -- | 1 | -- | Quiet
 Mastery (Posing the Silent Question)| Quiet | 5 | 1 | 1 | 6 | Quiet
 Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
+Mastery (Leap of Homecoming | Quiet | 5 | -- | 1 | -- | Quiet
 
 ###  Arts
 
@@ -94,6 +95,28 @@ Mastery (Fooling the Eye | Quiet | 5 | -- | 1 | -- | Quiet
 | Terram |  2 |  | 1 | - | - |
 | Vim |  5 | 20 | 6 | 25 | - |
 
+<h3 id="user-content-spells"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#spells">Spells<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
+
+* Whispering Wind InAu15 Cast: Aura+15
+* Soothe the Ferocious Bear ReAn10 Cast: Aura+14
+* Trap of Amber ReCo15 Cast: Aura+23
+* Wizard's Leap ReCo15 Mastered Cast: Aura+24
+* Leap of Homecoming ReCo35 Mastered Cast: Aura+24
+* Fooling the Eye CrIm10 Mastered Cast: Aura+14
+* Notes of a Delightful Sound MuIm10 Cast: Aura+17
+* Veil of Invisibility PeIm20 Mastered Cast: Aura+17
+* Perception of the Conflicting Motives InMe15 Cast: Aura+23
+* Posing the Silent Question InMe20 Mastered Cast: Aura+24
+* Touch of Falling Feathers ReMe10 Cast: Aura+25
+* The Evil Eye ReVi15 (Gen) Mastered Cast: Aura+20
+* Maintaining the Demanding Spell ReVi15 (Gen) Mastered Cast: Aura+20
+
+Casting bonuses: Te+Fo+Sta(2)+Mastery(if any)
+
+To be gained (shortlist):
+* Confusion of the Numbed Will ReMe15
+* Loss of But a Moment's Memory ReMe15
+
 
 ### Personal Vis
 2 pawns Mentem
@@ -112,25 +135,6 @@ Fortunately, his hermetic parens understood performance magic, although he was m
 Lucas is in many respects similar to his parens, the little-regarded Melodio ex Jerbiton, (so little-regarded that he was often known by his mundane name, Eric), at least in magical areas of interest. The difference lay in their personalities. Melodio revelled in the abilities he had to impress and bewitch the mundane mind, and indulged himself in the carnal pleasures this afforded. He delayed taking his longevity potion, wishing instead to father many potentially Gifted children, which he saw as his way of helping to rebuild the covenant and the House. </p>
 <p>He was certainly prolific, and conscientiously kept a record of his progeny. He also gathered mundane contacts, but because of his primary goal and the collateral damage of his transient relationships, he struggled to maintain these, so took to gathering intelligence by magical means so as to have fewer mundane connections through which he might be traced. Only his ability with Imagonem prevented his poor mundane reputation from becoming even worse, and there were incidents of outraged families trying to track him down; angry nobles had been known to post a bounty, and Cantus Arborum could not afford a Quaesitorial investigation.</p>
 <p>Finally, after an aging crisis the elders insisted that they would provide him with a longevity potion only once he trained an apprentice. Melodio buckled down in an uncharacteristic way and did as he was bidden. Lucas was the result, and Melodio became quite fond of his adoptive child. However, by the time he could take Lucas back out on the road as a performer in his own right, his age was catching up with him fast, and he did not long survive Lucas’ gauntlet. Lucas more recently (Winter 1201) learned that Melodio was actually corrupted by one or more of the three skulls binding tainted spirits hidden in the inner library, to the point of murdering another magus. As a result, Lucas is motivated to set things right, but as yet unsure how best to do so.</p>
-
-<h3 id="user-content-spells"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#spells">Spells<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
-
-* The Evil Eye ReVi15 (Gen)
-* Maintaining the Demanding Spell ReVi15 (Gen)
-* Soothe the Ferocious Bear ReAn10
-* Touch of Falling Feathers ReMe10
-* Trap of Amber ReCo15
-* Wizard's Leap ReCo15
-* Notes of a Delightful Sound MuIm10
-* Veil of Invisibility PeIm20
-* Posing the Silent Question InMe20
-* Perception of the Conflicting Motives InMe15
-* Fooling the Eye CrIm10
-* Whispering Wind InAu15
-
-To be gained shortly:
-* Confusion of the Numbed Will ReMe15
-* Loss of But a Moment's Memory ReMe15
 
 <h3 id="user-content-equipment"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#equipment">Equipment<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3>
 
@@ -166,7 +170,11 @@ In play:
 <p>Summer 1204: Magic Theory summa 13</p>
 <p>Autumn 1204: Rego summa 15</p>
 <p>Winter 1204: Corpus summa 14</p>
-<p>Spring 1205: Corpus summa…</p>
+<p>Spring 1205: Corpus summa 14</p>
+<p>Summer 1205: Inventing Leap of Homecoming ReCo35</p>
+<p>Autumn 1205: Welsh Travels 8 Brythonic(Welsh)</p>
+<p>Winter 1205: Spell Mastery Leap of Homecoming 5</p>
+<p>Spring 1206: Studying Diedne Lore under Camille 13</p>
 
 <!--EndFragment-->
 </body>
