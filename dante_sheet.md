@@ -3,12 +3,13 @@
 <img src=https://upload.wikimedia.org/wikipedia/commons/b/b9/Cowl_%28PSF%29.png />
 
  Characteristics : Int +2 Per +2+1 Pre +1 Com +1 Str -2 Sta +3 Dex -1 Qik -2
+ Aging Point Per 1
 
  Personality Traits : Practical +2,  Reliable +2, Temperate +3
 
  Sympathy : Slow -2
 
- Age : 51 apparent 50
+ Age : 52 apparent 51
 
  Born : 1155
 
