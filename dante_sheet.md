@@ -94,7 +94,7 @@
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
 | Intelego | 27|  |6 | - | - |
-| Rego | 143 (214,5) |  | 20 | - | - |
+| Rego | 146 (219) |  | 20 | - | - |
 | Animal | 6 |  | 3 | - | - |
 | Corpus | 78 |  | 12 | - | - |
 | Herbam | 15 |  | 5 | - | - |
@@ -401,5 +401,7 @@ _(You now have Negative Sympathy Trait "Slow" at the score of 2)_
 _(You shall meet your new faerie friend on the next adventure you'll go on)_
 5 (24) Faerie Magic 2 / 1 Confidence
 
-Mage 51 Season 3 Rearrange Lab
+Age 51 Season 3 Rearrange Lab 
 
+Age 51 failed Spell development +3 Rego
+Aging roll 16 =1 Aging roll in Per
