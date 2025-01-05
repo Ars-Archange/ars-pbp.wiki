@@ -2,7 +2,6 @@
 
 <img src=https://upload.wikimedia.org/wikipedia/commons/b/b9/Cowl_%28PSF%29.png />
 
-His eye have a white glow that clearly seen as unnatural even in day light.
 He also have many body hair over his torso. 
 
  Characteristics : Int +2 Per +2+1 Pre +1 Com +1 Str -2 Sta +3 Dex -1 Qik -2
