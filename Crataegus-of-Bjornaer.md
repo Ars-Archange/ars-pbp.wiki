@@ -15,7 +15,7 @@
 
 * Sigil : Robustness
 
-* Age : 43
+* Age : 45
 
 * Born : 1161
 
@@ -23,7 +23,7 @@
 
 * Gauntleted : 1185
 
-* Last Updated : Winter 1204
+* Last Updated : Spring 1206
 
 ###  Virtues and Flaws
 
@@ -69,12 +69,12 @@
 | Charm | Pleas | 30 | 0 | 3 | 30 |---|
 | Intrigue | Rumours | 30 | 0 | 3 | 30 |---|
 | Folk Ken | Violence | 30 | 0 | 3 | 30 |---|
-| Guile | Blatant lies | 0 | 9 | 0 | 5 |---|
+| Guile | Blatant lies | 0 | 12 | 0 | 12 |---|
 | Occitan | Provençal | native |---| 5 |---|---|
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|
 | Hermetic Code | Scrying | 11 | 0 | 1 | 11 |---|
 | Montpellier Lore | Intrigues | 0 | 7 | 1 | 7 |---|
-| Lunar Possession | --- | 0 | 5 | 1 | 5 | Penetration |
+| Lunar Possession | --- | 0 | 10 | 1 | 10 | Penetration |
 
 ###  Arts
 
@@ -207,3 +207,7 @@ Lab totals:
 "Room of Napping": Rego 11, Mentem 23, Intelligence +2, Magic Theory (Inventing Spells) +7, Aura +5, Ways +3; Total +50
 "Ring of Elderly Demise": Rego 11, Mentem 23, Intelligence +2, Magic Theory +6, Aura +5, Ways +3, Similar Spell (Room of Napping) +5; Total +54
 * 1203: Reading "Imperium" (15 Rego), Helping Bartomeus (5 Parma, 2 Guile), Establishing a proper Puppet in Bordeaux (5 Lunar Possession)
+* 1204: Reading "Black Heart of the Silver Tree" (not really); Teaching Magic Theory to another scribe (2 Guile); Remy carefully copies 11/18 "Black Heart of the Silver Tree", Reading "Alfredo le vert's journey" (not really); Enchant "Hourglass of Maturity" w/ experiment (2 He); Remy carefully copies 17/17 "Alfredo le vert's journey", Reading "Alfredo le vert's journey" (not really); Enchant "Hourglass of Maturity" w/ experiment (2 He); Remy carefully copies 17/17 "Alfredo le vert's journey", Reading "Black Heart of the Silver Tree " (not really); Enchant "Hourglass of Maturity" w/ experiment (2 He); Remy carefully copies 18/18 "Black Heart of the Silver Tree "
+* 1205: Reading "The Source of life" (13 Cr), Reading "Black heart of the silver tree" (14 He), Reading "The Source of life" (13 Cr), Reading "Black heart of the silver tree" (14 He)
+* 1206: Exploring the old tomb (Lunar Possesion 5, Guile 3), Being taught Guile (TBD), Being taught Guile (TBD), Being taught Guile (TBD)
+* 1207: Being taught Guile (TBD)
