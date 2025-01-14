@@ -56,7 +56,7 @@
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
 | Magic Theory | Inventing Spells | 50 | 0 | 4+2 | 50 | Puissant |
-| Parma Magica | Herbam | 30 | 5 | 3 | 35 |---|
+| Parma Magica | Herbam | 30 | 5 | 3 | 38 |---|
 | Penetration | Vim | 5 | 0 | 1 | 5 |---|
 | Concentration | Trees | 5 | 0 | 1 | 5 |---|
 | Gothic | Initiations | 5 | 0 | 1 | 5 |---|
@@ -69,7 +69,7 @@
 | Charm | Pleas | 30 | 0 | 3 | 30 |---|
 | Intrigue | Rumours | 30 | 0 | 3 | 30 |---|
 | Folk Ken | Violence | 30 | 0 | 3 | 30 |---|
-| Guile | Blatant lies | 0 | 12 | 0 | 12 |---|
+| Guile | Blatant lies | 0 | 50 | 4 | 50 |---|
 | Occitan | Provençal | native |---| 5 |---|---|
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|
 | Hermetic Code | Scrying | 11 | 0 | 1 | 11 |---|
@@ -209,5 +209,5 @@ Lab totals:
 * 1203: Reading "Imperium" (15 Rego), Helping Bartomeus (5 Parma, 2 Guile), Establishing a proper Puppet in Bordeaux (5 Lunar Possession)
 * 1204: Reading "Black Heart of the Silver Tree" (not really); Teaching Magic Theory to another scribe (2 Guile); Remy carefully copies 11/18 "Black Heart of the Silver Tree", Reading "Alfredo le vert's journey" (not really); Enchant "Hourglass of Maturity" w/ experiment (2 He); Remy carefully copies 17/17 "Alfredo le vert's journey", Reading "Alfredo le vert's journey" (not really); Enchant "Hourglass of Maturity" w/ experiment (2 He); Remy carefully copies 17/17 "Alfredo le vert's journey", Reading "Black Heart of the Silver Tree " (not really); Enchant "Hourglass of Maturity" w/ experiment (2 He); Remy carefully copies 18/18 "Black Heart of the Silver Tree "
 * 1205: Reading "The Source of life" (13 Cr), Reading "Black heart of the silver tree" (14 He), Reading "The Source of life" (13 Cr), Reading "Black heart of the silver tree" (14 He)
-* 1206: Exploring the old tomb (Lunar Possesion 5, Guile 3), Being taught Guile (TBD), Being taught Guile (TBD), Being taught Guile (TBD)
-* 1207: Being taught Guile (TBD)
+* 1206: Exploring the old tomb (Lunar Possesion 5, Parma Magica 3), Being taught Guile (Guile 12), Being taught Guile (Guile 12), Being taught Guile (Guile 12)
+* 1207: Being taught Guile (Guile 12)
