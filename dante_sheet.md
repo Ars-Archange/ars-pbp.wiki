@@ -72,7 +72,7 @@ He also have many body hair over his torso.
 | Carouse | Folk Dances | 5 | - | 1 | - | - |
 | Code of Hermes | Fearie | 5 | - | 1 | - | - |
 | Concentration | Observing | 50 | - | 4| - | - |
-| Cult of Diedne | Members | 5 | - | 1 | - | - |
+| Cult of Diedne Lore | Members | 18 | - | 2 | - | - |
 | Etiquette | Hermetic | 5 | - | 1 | - | - |
 | Faerie Lore | Occitania | 30 | - | 3 | - | - |
 | Faerie Magic | Fearie Vis |24 | - | 2 | - | - |
@@ -97,9 +97,9 @@ He also have many body hair over his torso.
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
 | Intelego | 27|  |6 | - | - |
-| Rego | 146 (219) |  | 20 | - | - |
+| Rego | 152 (228) |  | 20 | - | - |
 | Animal | 6 |  | 3 | - | - |
-| Corpus | 78 |  | 12 | - | - |
+| Corpus | 91 |  | 13 | - | - |
 | Herbam | 15 |  | 5 | - | - |
 | Ignem | 15 |  | 5 | - | - |
 | Imaginem | 15 |  | 5 | - | - |
@@ -115,6 +115,8 @@ Warping - Score 3 - Points: 34
 ReCo 15 Wizard's Leap HoH:S 36
 
 ReCo 35 Leap Of Homecoming ArM5 135
+
+ReCo 40 The Touch Of Homecoming ArM5 135
 
 ReTe 10 Invisible Sling of Vilano HoH:S 38
 
@@ -408,3 +410,6 @@ Age 51 Season 3 Rearrange Lab
 
 Age 51 failed Spell development +3 Rego
 Aging roll 16 =1 Aging roll in Per
+
+Age 52 Season 1
+Learn Cult of Diedne from Camille 13 exp
