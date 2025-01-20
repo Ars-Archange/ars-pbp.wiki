@@ -52,7 +52,7 @@ Stealth | Sneak | 15 | -- | 2 | -- | --
 Swim | Rivers | 5 | -- | 1 | -- | --
 Concentration | Spells | 15 | -- | 2 | -- | --
 Survival | Forests | 5 | -- | 1 | -- | --
-Profession (Troubadour) | Heroic Tales | 75 | 6 | 5 | 81 | --
+Profession (Troubadour) | Heroic Tales | 75 | 1 | 5 | 76 | --
 Enchanting Music | Inspiration | 50 | -- | 4 | -- | Puissant +2
 Diedne Lore | History | 5 | 13 | 2 | 18 | --
 Artes Liberales| Music | 5 | 14 | 2 | 19 | Alphabets: Latin, Ogham
@@ -68,6 +68,7 @@ Gaelic | Druidic | -- | 14 | 1 | 14 | --
 Brythonic | Welsh | -- | 50 | 4 | 50 | --
 Area Lore (Wales) | Villages | -- | 20 | 2 | 20 | --
 Organisation Lore (Druidic Remnants) | Wales | -- | 5 | 1 | 5 | --
+Art of Memory | Performance material | -- | 5 | 1 | 5 | --
 Mastery (The Evil Eye) | Still | 5 | -- | 1 | -- | Still
 Mastery (Maintaining the Demanding Spell) | Still | 5 | -- | 1 | -- | Still
 Mastery (Wizard’s Leap) | Fast | 5 | -- | 1 | -- | Fast
