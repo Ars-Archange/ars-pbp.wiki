@@ -111,4 +111,23 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 | [Watching Ward](Iaculatrix-Spells#Watching-Ward) | ReVi | 20 | +21 |  |  |   
 | [Wizard's Leap](Iaculatrix-Spells#Wizards-Leap) | ReCo | 15 | +12 | 5 | F |   
   
+</details>  
+  
+<details>  
+<summary>Advancement</summary>  
+  
+### Free  
+Enigmatic Wisdom 5, Font of Knowledge 5, Gaelic 75,  
+  
+### Childhood  
+Awareness 15, Brawl 5, Folk Ken 15, Guile 5, Stealth 5,  
+  
+### Later Life  
+Latin 15,  
+  
+### Apprenticeship  
+Mentem 13, Vim 36, Artes Liberales 5, Criamon Lore 15, Finesse 5, Font of Knowledge 20, Latin 35, Magic Lore 5, Magic Theory 50, Order of Hermes Lore 5, Parma Magica 5, Penetration 5, Philosophiae 5,  
+  
+### Post-Gauntlet  
+Spell Mastery 5, Enigmatic Wisdom 175, Font of Knowledge 15, Parma Magica 135,  
 </details>
