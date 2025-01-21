@@ -1,10 +1,10 @@
 ## Spells
-_**Solidifying the Demanding Spell (ReVi30)**_  
+#Solidifying the Demanding Spell (ReVi30)
 R: Touch D:Sun T:Ind.  
 Based on Maintaining the Demanding Spell (ArM5 p. 162), but with a duration of Sun, so it affects spells one magnitude lower than its level (in this case, 25).  
 (Base effect, +1 Touch, +2 Sun)  
   
-_**Creating the Intangible Tunnel (ReVi25)**_  
+#Creating the Intangible Tunnel (ReVi25)
 R: Arc. D:Dia. T:Ind.  
 Based on Opening the Intangible Tunnel (ArM5 p. 162), but with duration Diamter.  
 (Base effect, +4 Arcane, +1 Diameter)  
@@ -26,8 +26,8 @@ Similar to Coerce the Spirit of Fire (TMRE p. 28), but with an Eye duration, and
 Rather than coerce it with threats, Iaculatrix' version of the spell confuses the spirit with riddles.  
 (Base 5, +1 Eye, +1 Conc.)  
   
-_**Sustain a Spell of Vim (Ritual) (ReVi20)**_  
-_**Sustain a Spell of Mentem (Ritual) (ReVi20)**_  
+#Sustain a Spell of Vim (Ritual) (ReVi20) 
+#Sustain a Spell of Mentem (Ritual) (ReVi20)
 R: Touch D:Spec. T:Ind.  
 These are special ritual spells designed to be used with Spell Binding. See TMRE p. 27.  
 (General, special)  
