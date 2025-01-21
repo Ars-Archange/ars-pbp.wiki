@@ -7,6 +7,8 @@
  Confidence: 1 (3)  
  Warping: 3 (30)  
   
+Familiar: Gold +2, Silver +0, Bronze +2  
+  
 <details>  
 <summary>Virtues and Flaws</summary>  
   
