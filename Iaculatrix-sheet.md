@@ -57,15 +57,15 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 | Enigmatic Wisdom | Labyrinth Med. | 9+2 | 270 |  
 | Finesse | Crafting | 1 | 5 |  
 | Folk Ken | Magi | 2 | 15 |  
-| Font of Knowledge | Lores | 3 | 40 |  
+| Font of Knowledge | Lores | 4 | 50 |  
 | Gaelic | Highland | 5 | 75 |  
 | Guile | Magi | 1 | 5 |  
 | Latin | Hermetic Usage | 4 | 50 |  
-| Magic Lore | Creatures | 1 | 5 |  
+| Magic Lore | Creatures | 0 | 1 |  
 | Magic Theory | Vim | 5+2 | 75 |  
-| Order of Hermes Lore | History | 1 | 5 |  
+| Order of Hermes Lore | History | 0 | 1 |  
 | Parma Magica | Mentem | 7 | 140 |  
-| Penetration | Vim | 1 | 5 |  
+| Penetration | Vim | 0 | 1 |  
 | Philosophiae | Ceremonial | 1 | 5 |  
 | Stealth | Sneaking | 1 | 5 |  
   
@@ -89,7 +89,7 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 | Herbam | 0 | 0 |   
 | Ignem | 0 | 0 |   
 | Imaginem | 0 | 0 |   
-| Mentem | 4 | 13 |   
+| Mentem | 5 | 15 |   
 | Terram | 0 | 0 |   
 | Vim | 8 | 36 |   
   
@@ -103,7 +103,7 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 | --- | --- | --- | --- | --- | --- |  
 | [Solidifying the Demanding Spell](Iaculatrix-Spells#Solidifying-the-Demanding-Spell) | ReVi | 30 | +19 |  |  |   
 | [Creating the Intangible Tunnel](Iaculatrix-Spells#Creating-the-Intangible-Tunnel) | ReVi | 25 | +19 |  |  |   
-| [A Second Body for My Mind](Iaculatrix-Spells#A-Second-Body-for-My-Mind) | ReMe | 25 | +15 |  |  |   
+| [A Second Body for My Mind](Iaculatrix-Spells#A-Second-Body-for-My-Mind) | ReMe | 25 | +16 |  |  |   
 | [Summon a Magic Spirit](Iaculatrix-Spells#Summon-a-Magic-Spirit) | ReVi | 25 | +19 |  |  |   
 | [Control a Magic Spirit](Iaculatrix-Spells#Control-a-Magic-Spirit) | ReVi | 15 | +19 |  |  |   
 | [Sustain a Spell of Vim](Iaculatrix-Spells#Sustain-a-Spell-of-Vim) | ReVi | 20 | +21 |  |  |   
@@ -117,17 +117,52 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 <summary>Advancement</summary>  
   
 ### Free  
-Enigmatic Wisdom 5, Font of Knowledge 5, Gaelic 75,  
+Enigmatic Wisdom 5, Font of Knowledge 5, Gaelic 75  
   
 ### Childhood  
-Awareness 15, Brawl 5, Folk Ken 15, Guile 5, Stealth 5,  
+Awareness 15, Brawl 5, Folk Ken 15, Guile 5, Stealth 5  
   
 ### Later Life  
-Latin 15,  
+Latin 15  
   
 ### Apprenticeship  
-Mentem 13, Vim 36, Artes Liberales 5, Criamon Lore 15, Finesse 5, Font of Knowledge 20, Latin 35, Magic Lore 5, Magic Theory 50, Order of Hermes Lore 5, Parma Magica 5, Penetration 5, Philosophiae 5,  
+Mentem 15, Vim 36, Artes Liberales 5, Criamon Lore 15, Finesse 5, Font of Knowledge 30, Latin 35, Magic Lore 1, Magic Theory 50, Order of Hermes Lore 1, Parma Magica 5, Penetration 1, Philosophiae 5  
   
 ### Post-Gauntlet  
-Spell Mastery 5, Enigmatic Wisdom 175, Font of Knowledge 15, Parma Magica 135,  
+Spell Mastery 5, Enigmatic Wisdom 175, Font of Knowledge 15, Parma Magica 135  
+</details>  
+  
+<details>  
+<summary>Background and Personality</summary>  
+  
+### Background  
+Iaculatrix attempted to conceal her Diedne magic by joining another house - her lineage was a mixture of ex Miscellanea and Merinita - but while Criamon takes all comers, she did not realize her own personal form of Diedne magic would react so badly with The Enigma. The woman who was formerly very rational and on an even keel went half-mad when she had a vision of what she believes to have been all of creation. That one moment of complete knowledge has overwhelmed her, and buried the rational part of herself deep down, where few can find it. She's tried to correct it, but her first attempt in the Cave of Shadows led to a years-long bout of Twilight, and she's emerged back into reality, confused at how much time has passed, and how everything is different. If she hadn't already formed a familiar bond with an ageless spider, she would likely never have found her way home.  
+  
+### Personality  
+Iaculatrix is barely in control of herself. She has difficulty communicating with others effectively, and often relies on her familiar to handle personal interactions. She detests others trying to control her, and values her own agency above all else. When she finds a goal for herself, however, she sticks to it with maniac fixation, as though it is all she can think about.  
+</details>  
+  
+<details>  
+<summary>Stocks</summary>  
+  
+### Stocks  
+Vis Stocks  
+  
+Translated Lab Texts  
+  
+  
+  
+  
+Personal Lab Texts (Untranslated)  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 </details>
