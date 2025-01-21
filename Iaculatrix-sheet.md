@@ -102,6 +102,8 @@
 <summary>Spells</summary>
 
 ### Spells  
+[[Solidifying the Demanding Spell|Iaculatrix-Spells]]
+
 | Name | TeFo | Lvl | Cast | XP | Mastery |  
 | --- | --- | --- | --- | --- | --- |  
 | [[Solidifying the Demanding Spell|Iaculatrix-Spells]] | ReVi | 30 | +20 |  |  |   
