@@ -106,7 +106,7 @@
 
 | Name | TeFo | Lvl | Cast | XP | Mastery |  
 | --- | --- | --- | --- | --- | --- |  
-| [[Solidifying the Demanding Spell|Iaculatrix-Spells]] | ReVi | 30 | +20 |  |  |   
+| [Solidifying the Demanding Spell](Iaculatrix-Spells#Sustain-a-Spell-of-Vim) | ReVi | 30 | +20 |  |  |   
 | Creating the Intangible Tunnel | ReVi | 25 | +20 |  |  |   
 | A Second Body for My Mind | ReMe | 25 | +16 |  |  |   
 | Summon a Magic Spirit | ReVi | 25 | +20 |  |  |   
