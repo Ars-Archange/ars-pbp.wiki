@@ -27,7 +27,7 @@ Rather than coerce it with threats, Iaculatrix' version of the spell confuses th
 (Base 5, +1 Eye, +1 Conc.)  
   
 ### Sustain a Spell of Vim
-ReVi 20 (Ritual)
+**ReVi 20 (Ritual)**
 R: Touch D:Spec. T:Ind.  
 These are special ritual spells designed to be used with Spell Binding. See TMRE p. 27.  
 (General, special) 
