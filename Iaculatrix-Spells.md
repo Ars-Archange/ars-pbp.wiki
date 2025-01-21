@@ -26,8 +26,14 @@ Similar to Coerce the Spirit of Fire (TMRE p. 28), but with an Eye duration, and
 Rather than coerce it with threats, Iaculatrix' version of the spell confuses the spirit with riddles.  
 (Base 5, +1 Eye, +1 Conc.)  
   
-### Sustain a Spell of Vim (Ritual) (ReVi20) 
-### Sustain a Spell of Mentem (Ritual) (ReVi20)
+### Sustain a Spell of Vim
+ReVi 20 (Ritual)
+R: Touch D:Spec. T:Ind.  
+These are special ritual spells designed to be used with Spell Binding. See TMRE p. 27.  
+(General, special) 
+
+### Sustain a Spell of Mentem
+ReVi 20 (Ritual)
 R: Touch D:Spec. T:Ind.  
 These are special ritual spells designed to be used with Spell Binding. See TMRE p. 27.  
 (General, special)  
