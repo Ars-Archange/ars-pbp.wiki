@@ -1,7 +1,9 @@
 ## Spells
 ### Solidifying the Demanding Spell
 ReVi 30
+
 R:Touch D:Sun T:Ind.
+
 Based on Maintaining the Demanding Spell (ArM5 p. 162), but with a duration of Sun, so it affects spells one magnitude lower than its level (in this case, 25).
 (Base effect, +1 Touch, +2 Sun)
 
