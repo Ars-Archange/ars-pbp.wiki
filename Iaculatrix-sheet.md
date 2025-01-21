@@ -95,3 +95,15 @@
 | Sustain a Spell of Mentem | ReVi | 20 | +20 |  |  |   
 | Watching Ward | ReMe | 20 | +16 |  |  |   
 | Wizard's Leap | ReCo | 15 | +13 | 5 | F | 
+
+{| class="wikitable"
+|+ Caption text
+|-
+! Header text !! Header text !! Header text
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|}
