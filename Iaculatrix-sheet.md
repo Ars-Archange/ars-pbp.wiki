@@ -9,6 +9,9 @@
  Confidence: 1(3)  
  Warping: 2 (28)  
   
+<details>
+<summary>Virtues and Flaws</summary>
+
 ### Virtues  
  Hermetic Maga (Free)  
  The Gift (Free)  
@@ -37,7 +40,12 @@
  Twilight Prone (Major, Hermetic)  
  Legacy (Minor, Story HoH:TL 109)  
  Vow (Special, Mystery)  
+
+</details>
   
+<details>
+<summary>Abilities</summary>
+
 ### Abilities  
 | Ability | Specialty | Level | XP |  
 | --- | --- | --- | --- |  
@@ -63,7 +71,12 @@
 | Stealth | Sneaking | 1 | 5 |  
 | Guile | Magi | 0 | 1 |  
 | Mastery | Special | 1 | 5 |  
+
+</details>
   
+<details>
+<summary>Arts</summary>
+
 ### Arts  
 | Art | Level | XP |  
 | --- | --- | --- |  
@@ -82,7 +95,12 @@
 | Mentem | 4 | 13 |   
 | Terram | 0 | 0 |   
 | Vim | 8 | 36 |   
-  
+
+</details>
+
+<details>
+<summary>Spells</summary>
+
 ### Spells  
 | Name | TeFo | Lvl | Cast | XP | Mastery |  
 | --- | --- | --- | --- | --- | --- |  
@@ -96,14 +114,4 @@
 | Watching Ward | ReMe | 20 | +16 |  |  |   
 | Wizard's Leap | ReCo | 15 | +13 | 5 | F | 
 
-{| class="wikitable"
-|+ Caption text
-|-
-! Header text !! Header text !! Header text
-|-
-| Example || Example || Example
-|-
-| Example || Example || Example
-|-
-| Example || Example || Example
-|}
+</spells>
