@@ -102,7 +102,7 @@
 <summary>Spells</summary>
 
 ### Spells  
-[[Solidifying the Demanding Spell|Iaculatrix-Spells#Sustain-a-Spell-of-Vim]]
+[Solidifying the Demanding Spell](Iaculatrix-Spells#Sustain-a-Spell-of-Vim)
 
 | Name | TeFo | Lvl | Cast | XP | Mastery |  
 | --- | --- | --- | --- | --- | --- |  
