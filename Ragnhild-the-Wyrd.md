@@ -6,7 +6,7 @@
  Age: Unknown (Born Unknown / As of 1200)  
  Confidence: 0 (0)  
  Warping: 0 (0)  
-  
+  Might: 3(3)  
 Familiar Cords: Gold +2, Silver +0, Bronze +2  
   
 <details>  
@@ -30,6 +30,12 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
  Improved Powers (Minor Quality)  
   
 ### Flaws  
+ Magical Friend (Minor, Social Status)  
+ Proud (Minor, Personality)  
+ Ability Block (Religion) (Minor, General)  
+ Visions (Minor Inferiority)  
+ Offensive to Divine (Minor Inferiority)  
+ Reduced Might x2 (Minor Inferiority)  
   
 </details>  
   
@@ -64,11 +70,11 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 ### Spells  
 | Name | TeFo | Lvl | Might |  
 | --- | --- | --- | --- |  
-| [All-Around Vision](Ragnhild the Wyrd-Spells#All-Around-Vision) | InIm | 5 | 0 |   
-| [Touch of the Web](Ragnhild the Wyrd-Spells#Touch-of-the-Web) | InAn | 15 | 0 |   
-| [Transform into Human](Ragnhild the Wyrd-Spells#Transform-into-Human) | MuAn(Co) | 30 | 3 |   
-| [Webclimber](Ragnhild the Wyrd-Spells#Webclimber) | ReAn | 10 | 0 |   
-| [Webspinner](Ragnhild the Wyrd-Spells#Webspinner) | ReVi | 40 | 1 |   
+| [All-Around Vision](Ragnhild-the-Wyrd-Spells#All-Around-Vision) | InIm | 5 | 0 |   
+| [Touch of the Web](Ragnhild-the-Wyrd-Spells#Touch-of-the-Web) | InAn | 15 | 0 |   
+| [Transform into Human](Ragnhild-the-Wyrd-Spells#Transform-into-Human) | MuAn(Co) | 30 | 3 |   
+| [Webclimber](Ragnhild-the-Wyrd-Spells#Webclimber) | ReAn | 10 | 0 |   
+| [Webspinner](Ragnhild-the-Wyrd-Spells#Webspinner) | ReVi | 40 | 1 |   
   
 </details>  
   
