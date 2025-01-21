@@ -45,6 +45,7 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
   
 <details>  
 <summary>Abilities</summary>  
+  
 ### Abilities  
 | Ability | Specialty | Level | XP |  
 | --- | --- | --- | --- |  
