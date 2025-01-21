@@ -16,7 +16,7 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
  Magical Animal (Free, Supernatural)  
  True Friend (Free, General)  
  Independent Study (Minor, General)  
- Affinity with Magic Theory (Minor, General)  
+ Affinity with Hunt (Minor, General)  
  Lightning Reflexes (Minor, General)  
  Ambush Predator (Natural Quality)  
  Grapple (Natural Quality)  
@@ -53,10 +53,10 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 | Folk Ken | Magi | 1 | 5 |  
 | Gaelic | Highland | 5 | 75 |  
 | Guile | Magi | 1 | 5 |  
-| Hunt | Wounded Things | 4 | 50 |  
+| Hunt | Wounded Things | 5 | 75 |  
 | Latin | Hermetic Usage | 4 | 50 |  
 | Magic Lore | Islands | 1 | 5 |  
-| Magic Theory | Rego | 8 | 195 |  
+| Magic Theory | Rego | 6 | 130 |  
 | Penetration | Mentem | 4 | 50 |  
 | Premonitions | Weapons | 5 | 75 |  
 | Stealth | In Webs | 5 | 75 |  
