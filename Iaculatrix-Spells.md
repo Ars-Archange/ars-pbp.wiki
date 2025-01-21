@@ -52,6 +52,5 @@ From ArM5, p. 162. Puts a spell cast at the same time on hold until triggered.
 ### Wizard's Leap  
 ReCo 15  
 R:Pers. D:Mom. T:Ind.  
-R: Pers. D:Mom. T:Ind.  
 From HoH:S p. 36. Transports the caster 50 paces instantly. Mastered to allow Fast Casting.  
 (Base 15)
