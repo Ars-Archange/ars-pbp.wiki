@@ -42,3 +42,16 @@ ReVi 20 (Ritual)
 R:Touch D:Spec. T:Ind.  
 This is a special ritual spell designed to be used with Spell Binding. See TMRE p. 27.  
 (General, special)  
+  
+### Watching Ward  
+ReVi 20 (Ritual)  
+R:Touch D:Spec. T:Ind.  
+From ArM5, p. 162. Puts a spell cast at the same time on hold until triggered.  
+(General, special)  
+  
+### Wizard's Leap  
+ReCo 15  
+R:Pers. D:Mom. T:Ind.  
+R: Pers. D:Mom. T:Ind.  
+From HoH:S p. 36. Transports the caster 50 paces instantly. Mastered to allow Fast Casting.  
+(Base 15)
