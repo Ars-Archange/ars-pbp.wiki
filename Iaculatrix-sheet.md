@@ -31,7 +31,6 @@
  Path of Seeming 2 (Special, Mystery HoH:MC 64)  
   
 ### Flaws  
-  
  Obsession (Codes & Hidden Texts) (Minor, Personality)  
  Rebellious (Major, Personality TC&TC 114)  
  Fragile Constitution (Minor, General)  
@@ -71,6 +70,7 @@
   
 <details>  
 <summary>Arts</summary>  
+  
 ### Arts  
 | Art | Level | XP |  
 | --- | --- | --- |  
@@ -94,6 +94,7 @@
   
 <details>  
 <summary>Spells</summary>  
+  
 ### Spells  
 | Name | TeFo | Lvl | Cast | XP | Mastery |  
 | --- | --- | --- | --- | --- | --- |  
