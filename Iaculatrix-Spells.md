@@ -1,4 +1,4 @@
-"## Spells
+## Spells
 ### Solidifying the Demanding Spell
 ReVi 30
 R:Touch D:Sun T:Ind.
