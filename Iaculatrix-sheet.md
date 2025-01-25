@@ -17,9 +17,9 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
  The Gift (Free, Special)  
  Diedne Magic (Free, House)  
  The Enigma (Minor, House, Mystery)  
- Imbued with the Spirit of Vim (Minor, Hermetic RoP:M 44)  
- Spell Binding (Minor, Hermetic TMRE 27)  
- Mythic Int. (Expans. Know.) (Minor, Heroic HoH:TL 107)  
+ Imbued with Spirit of Vim (Minor, Hermetic RoP:M 44)  
+ Imbued with Spirit of Mentem (Minor, Hermetic TMRE 27)  
+ Spell Binding (Minor, Heroic HoH:TL 107)  
  Affinity (Enigmatic Wisdom) (Minor, General)  
  Affinity (Magic Theory) (Minor, General)  
  Inventive Genius (Minor, Hermetic)  
@@ -52,20 +52,18 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 | Artes Liberales | Ceremonial | 1 | 5 |  
 | Awareness | Alertness | 2 | 15 |  
 | Brawl | Dodging | 1 | 5 |  
-| Concentration | Spell Concentration | 0 | 0 |  
+| Concentration | Spell Concentration | 2 | 15 |  
 | Criamon Lore | Personalities | 2 | 15 |  
-| Enigmatic Wisdom | Labyrinth Med. | 9+2 | 270 |  
+| Enigmatic Wisdom | Labyrinth Med. | 9 | 270 |  
 | Finesse | Crafting | 1 | 5 |  
 | Folk Ken | Magi | 2 | 15 |  
-| Font of Knowledge | Lores | 4 | 50 |  
+| Font of Knowledge | Lores | 2 | 15 |  
 | Gaelic | Highland | 5 | 75 |  
 | Guile | Magi | 1 | 5 |  
 | Latin | Hermetic Usage | 4 | 50 |  
-| Magic Lore | Creatures | 0 | 1 |  
-| Magic Theory | Vim | 5+2 | 75 |  
-| Order of Hermes Lore | History | 0 | 1 |  
+| Magic Theory | Vim | 5 | 75 |  
 | Parma Magica | Mentem | 7 | 140 |  
-| Penetration | Vim | 0 | 1 |  
+| Penetration | Vim | 1 | 5 |  
 | Philosophiae | Ceremonial | 1 | 5 |  
 | Stealth | Sneaking | 1 | 5 |  
   
@@ -81,7 +79,7 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 | Intellego | 0 | 0 |   
 | Muto | 0 | 0 |   
 | Perdo | 0 | 0 |   
-| Rego | 8 | 36 |   
+| Rego | 9 | 45 |   
 | Animal | 0 | 0 |   
 | Aquam | 0 | 0 |   
 | Auram | 0 | 0 |   
@@ -91,7 +89,7 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 | Imaginem | 0 | 0 |   
 | Mentem | 5 | 15 |   
 | Terram | 0 | 0 |   
-| Vim | 8 | 36 |   
+| Vim | 9 | 45 |   
   
 </details>  
   
@@ -101,15 +99,15 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 ### Spells  
 | Name | TeFo | Lvl | Cast | XP | Mastery |  
 | --- | --- | --- | --- | --- | --- |  
-| [Solidifying the Demanding Spell](Iaculatrix-Spells#Solidifying-the-Demanding-Spell) | ReVi | 30 | +19 |  |  |   
-| [Creating the Intangible Tunnel](Iaculatrix-Spells#Creating-the-Intangible-Tunnel) | ReVi | 25 | +19 |  |  |   
-| [A Second Body for My Mind](Iaculatrix-Spells#A-Second-Body-for-My-Mind) | ReMe | 25 | +16 |  |  |   
-| [Summon a Magic Spirit](Iaculatrix-Spells#Summon-a-Magic-Spirit) | ReVi | 25 | +19 |  |  |   
-| [Control a Magic Spirit](Iaculatrix-Spells#Control-a-Magic-Spirit) | ReVi | 15 | +19 |  |  |   
-| [Sustain a Spell of Vim](Iaculatrix-Spells#Sustain-a-Spell-of-Vim) | ReVi | 20 | +21 |  |  |   
-| [Sustain a Spell of Mentem](Iaculatrix-Spells#Sustain-a-Spell-of-Mentem) | ReVi | 20 | +21 |  |  |   
-| [Watching Ward](Iaculatrix-Spells#Watching-Ward) | ReVi | 20 | +21 |  |  |   
-| [Wizard's Leap](Iaculatrix-Spells#Wizards-Leap) | ReCo | 15 | +12 | 5 | F |   
+| [Solidifying the Demanding Spell](Iaculatrix-Spells#Solidifying-the-Demanding-Spell) | ReVi | 30 | +21 |  |  |   
+| [Creating the Intangible Tunnel](Iaculatrix-Spells#Creating-the-Intangible-Tunnel) | ReVi | 25 | +21 |  |  |   
+| [A Second Body for My Mind](Iaculatrix-Spells#A-Second-Body-for-My-Mind) | ReMe | 25 | +17 |  |  |   
+| [Summon a Magic Spirit](Iaculatrix-Spells#Summon-a-Magic-Spirit) | ReVi | 25 | +21 |  |  |   
+| [Control a Magic Spirit](Iaculatrix-Spells#Control-a-Magic-Spirit) | ReVi | 15 | +21 |  |  |   
+| [Sustain a Spell of Vim](Iaculatrix-Spells#Sustain-a-Spell-of-Vim) | ReVi | 20 | +23 |  |  |   
+| [Sustain a Spell of Mentem](Iaculatrix-Spells#Sustain-a-Spell-of-Mentem) | ReVi | 20 | +23 |  |  |   
+| [Watching Ward](Iaculatrix-Spells#Watching-Ward) | ReVi | 20 | +23 |  |  |   
+| [Wizard's Leap](Iaculatrix-Spells#Wizards-Leap) | ReCo | 15 | +13 | 5 | F |   
   
 </details>  
   
@@ -123,13 +121,13 @@ Enigmatic Wisdom 5, Font of Knowledge 5, Gaelic 75
 Awareness 15, Brawl 5, Folk Ken 15, Guile 5, Stealth 5  
   
 ### Later Life  
-Latin 15  
+Concentration 15  
   
 ### Apprenticeship  
-Mentem 15, Vim 36, Artes Liberales 5, Criamon Lore 15, Finesse 5, Font of Knowledge 30, Latin 35, Magic Lore 1, Magic Theory 50, Order of Hermes Lore 1, Parma Magica 5, Penetration 1, Philosophiae 5  
+Mentem 15, Vim 45, Artes Liberales 5, Criamon Lore 15, Finesse 5, Latin 50, Magic Theory 50, Parma Magica 5, Philosophiae 5  
   
 ### Post-Gauntlet  
-Spell Mastery 5, Enigmatic Wisdom 175, Font of Knowledge 15, Parma Magica 135  
+Spell Mastery 5, Enigmatic Wisdom 175, Font of Knowledge 10, Parma Magica 135, Penetration 5  
 </details>  
   
 <details>  
