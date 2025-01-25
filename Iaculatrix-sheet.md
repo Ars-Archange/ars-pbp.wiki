@@ -38,7 +38,7 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
  Fragile Constitution (Minor, General)  
  Infernal Stigmata (Minor, Supernatural Grogs 83)  
  Twilight Prone (Major, Hermetic)  
- Legacy (Minor, Story HoH:TL 109)  
+ Malignant Magus (Minor, Story HoH:MC 73)  
  Vow (Special, Mystery)  
   
 </details>  
