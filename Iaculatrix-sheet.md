@@ -62,8 +62,8 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 | Guile | Magi | 1 | 5 |  
 | Latin | Hermetic Usage | 4 | 50 |  
 | Magic Theory | Vim | 5 | 75 |  
-| Parma Magica | Mentem | 7 | 140 |  
-| Penetration | Vim | 1 | 5 |  
+| Parma Magica | Mentem | 6 | 138 |  
+| Penetration | Vim | 0 | 1 |  
 | Philosophiae | Ceremonial | 1 | 5 |  
 | Stealth | Sneaking | 1 | 5 |  
   
@@ -75,7 +75,7 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 ### Arts  
 | Art | Level | XP |  
 | --- | --- | --- |  
-| Creo | 0 | 0 |   
+| Creo | 3 | 6 |   
 | Intellego | 0 | 0 |   
 | Muto | 0 | 0 |   
 | Perdo | 0 | 0 |   
@@ -127,7 +127,7 @@ Concentration 15
 Mentem 15, Vim 45, Artes Liberales 5, Criamon Lore 15, Finesse 5, Latin 50, Magic Theory 50, Parma Magica 5, Philosophiae 5  
   
 ### Post-Gauntlet  
-Spell Mastery 5, Enigmatic Wisdom 175, Font of Knowledge 10, Parma Magica 135, Penetration 5  
+Spell Mastery 5, Enigmatic Wisdom 175, Font of Knowledge 10, Parma Magica 133, Penetration 1  
 </details>  
   
 <details>  
