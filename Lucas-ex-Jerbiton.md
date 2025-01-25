@@ -1,7 +1,7 @@
 <html><body>
 <!--StartFragment--><h3 id="user-content-john-doe"><a class="heading-link" href="https://github.com/Ars-Archange/ars-pbp/wiki/template#john-doe">Lucas Vagofabulus ex Jerbiton<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><p>Characteristics : Int +3, Per 0, Com +3, Pre +1, Sta +2, Str -3, Dex +2, Qik -3</p>
 <p>Personality Traits : Focused +3, Temperate +2, Talkative +1</p>
-<p>Age : 42</p>
+<p>Age : 43</p>
 <p>Apparent Age : 34</p> 
 <p>Born : 1164</p>
 <p>Last Updated : Spring 1206</p>
@@ -83,8 +83,8 @@ Mastery (Leap of Homecoming | Quiet | 5 | -- | 1 | -- | Quiet
 |---|---|---|---|---|---|
 | Creo |  2 | - | 1 | - | - |
 | Intellego | 15 | 30 | 9 |45 | - |
-| Muto |  15 | - | 5 | - | - |
-| Perdo |  10 | — | 4 | — | - |
+| Muto |  10 | - | 5 | - | - |
+| Perdo |  10 | 12 | 6 | 22 | - |
 | Rego |  15 | 60 | 11 | 75 | - |
 | Animal |  1 |  | 1 | - | - |
 | Aquam |  0 |  | 0 | - | - |
@@ -106,7 +106,7 @@ Mastery (Leap of Homecoming | Quiet | 5 | -- | 1 | -- | Quiet
 * Leap of Homecoming ReCo35 Mastered Cast: Aura+24
 * Fooling the Eye CrIm10 Mastered Cast: Aura+14
 * Notes of a Delightful Sound MuIm10 Cast: Aura+17
-* Veil of Invisibility PeIm20 Mastered Cast: Aura+17
+* Veil of Invisibility PeIm20 Mastered Cast: Aura+19
 * Perception of the Conflicting Motives InMe15 Cast: Aura+23
 * Posing the Silent Question InMe20 Mastered Cast: Aura+24
 * Touch of Falling Feathers ReMe10 Cast: Aura+25
