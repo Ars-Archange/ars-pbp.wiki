@@ -83,7 +83,7 @@ Mastery (Leap of Homecoming | Quiet | 5 | -- | 1 | -- | Quiet
 |---|---|---|---|---|---|
 | Creo |  2 | - | 1 | - | - |
 | Intellego | 15 | 30 | 9 |45 | - |
-| Muto |  10 | - | 5 | - | - |
+| Muto |  10 | - | 4 | - | - |
 | Perdo |  10 | 12 | 6 | 22 | - |
 | Rego |  15 | 60 | 11 | 75 | - |
 | Animal |  1 |  | 1 | - | - |
