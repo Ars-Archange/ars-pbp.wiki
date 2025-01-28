@@ -96,7 +96,8 @@ He also have many body hair over his torso.
 
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
-| Intelego | 27|  |6 | - | - |
+| Creo | 13 |  | 4 | - | - |
+| Intelego | 27|  | 6 | - | - |
 | Rego | 152 (228) |  | 20 | - | - |
 | Animal | 6 |  | 3 | - | - |
 | Corpus | 91 |  | 13 | - | - |
