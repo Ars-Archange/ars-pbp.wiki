@@ -140,7 +140,7 @@ None
 ### Talisman  
 None  
 ### Familiar Enchantments  
-Communication (Maga and spider can mentally communicate in both directions, sending thoughts and images)  
+Communication (Maga and spider can mentally communicate in both directions, sending thoughts and images, ArM5 p. 105)  
 ### Enchanted Items  
 None  
 </details>  
@@ -181,5 +181,5 @@ Spell Mastery 5, Enigmatic Wisdom 175, Font of Knowledge 10, Parma Magica 133, P
 1199 Autumn: Invest Communication into Familiar Link   
 1199 Winter: Invest Communication into Familiar Link   
 </details>  
-
+  
 [Full Google Docs Sheet](https://docs.google.com/spreadsheets/d/1lM8uJ9nb5M3ef4KCMVQ9nVDlime8o23q5A5140qGWwo/edit?usp=sharing)
