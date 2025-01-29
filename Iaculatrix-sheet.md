@@ -124,6 +124,7 @@ Iaculatrix is barely in control of herself. She has difficulty communicating wit
   
 <details>  
 <summary>Stocks</summary>  
+  
 ### Vis Stocks  
 None  
   
@@ -138,7 +139,6 @@ Sustain a Spell of Mentem
 Watching Ward  
 Wizard's Leap  
 Familiar Communication (Lvl 15)  
-  
   
   
   
