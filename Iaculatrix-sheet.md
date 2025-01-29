@@ -183,4 +183,4 @@ Spell Mastery 5, Enigmatic Wisdom 175, Font of Knowledge 10, Parma Magica 133, P
 </details>  
 
 <a href="https://docs.google.com/spreadsheets/d/1lM8uJ9nb5M3ef4KCMVQ9nVDlime8o23q5A5140qGWwo/edit?usp=sharing" target="_blank">Google Docs Sheet</a>  
-[Full Google Docs Sheet](https://docs.google.com/spreadsheets/d/1lM8uJ9nb5M3ef4KCMVQ9nVDlime8o23q5A5140qGWwo/edit?usp=sharing){:target="_blank"}
+[Full Google Docs Sheet](https://docs.google.com/spreadsheets/d/1lM8uJ9nb5M3ef4KCMVQ9nVDlime8o23q5A5140qGWwo/edit?usp=sharing)
