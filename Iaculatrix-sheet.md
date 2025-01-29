@@ -39,7 +39,8 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
  Infernal Stigmata (Minor, Supernatural Grogs 83)  
  Twilight Prone (Major, Hermetic)  
  Malignant Magus (Minor, Story HoH:MC 73)  
- Vow (Special, Mystery)  
+ Disfigured (Stigmata) (Special, Mystery)  
+ Vow (Live Aptly) (Special, Mystery)  
   
 </details>  
   
@@ -112,6 +113,41 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 </details>  
   
 <details>  
+<summary>Background and Personality</summary>  
+  
+### Background  
+Iaculatrix attempted to conceal her Diedne magic by joining another house - her lineage was a mixture of ex Miscellanea and Merinita - but while Criamon takes all comers, she did not realize her own personal form of Diedne magic would react so badly with The Enigma. The woman who was formerly very rational and on an even keel went half-mad when she had a vision of what she believes to have been all of creation. That one moment of complete knowledge has overwhelmed her, and buried the rational part of herself deep down, where few can find it. She's tried to correct it, but her first attempt in the Cave of Shadows led to a years-long bout of Twilight, and she's emerged back into reality, confused at how much time has passed, and how everything is different. If she hadn't already formed a familiar bond with an ageless spider, she would likely never have found her way home.  
+  
+### Personality  
+Iaculatrix is barely in control of herself. She has difficulty communicating with others effectively, and often relies on her familiar to handle personal interactions. She detests others trying to control her, and values her own agency above all else. When she finds a goal for herself, however, she sticks to it with maniac fixation, as though it is all she can think about.  
+</details>  
+  
+<details>  
+<summary>Stocks</summary>  
+### Vis Stocks  
+None  
+  
+### Translated Lab Texts  
+None  
+  
+  
+  
+### Personal Lab Texts (Untranslated)  
+Sustain a Spell of Vim  
+Sustain a Spell of Mentem  
+Watching Ward  
+Wizard's Leap  
+Familiar Communication (Lvl 15)  
+  
+  
+  
+  
+  
+  
+  
+</details>  
+  
+<details>  
 <summary>Advancement</summary>  
   
 ### Free  
@@ -128,39 +164,22 @@ Mentem 15, Vim 45, Artes Liberales 5, Criamon Lore 15, Finesse 5, Latin 50, Magi
   
 ### Post-Gauntlet  
 Spell Mastery 5, Enigmatic Wisdom 175, Font of Knowledge 10, Parma Magica 133, Penetration 1  
-</details>  
   
-<details>  
-<summary>Background and Personality</summary>  
-  
-### Background  
-Iaculatrix attempted to conceal her Diedne magic by joining another house - her lineage was a mixture of ex Miscellanea and Merinita - but while Criamon takes all comers, she did not realize her own personal form of Diedne magic would react so badly with The Enigma. The woman who was formerly very rational and on an even keel went half-mad when she had a vision of what she believes to have been all of creation. That one moment of complete knowledge has overwhelmed her, and buried the rational part of herself deep down, where few can find it. She's tried to correct it, but her first attempt in the Cave of Shadows led to a years-long bout of Twilight, and she's emerged back into reality, confused at how much time has passed, and how everything is different. If she hadn't already formed a familiar bond with an ageless spider, she would likely never have found her way home.  
-  
-### Personality  
-Iaculatrix is barely in control of herself. She has difficulty communicating with others effectively, and often relies on her familiar to handle personal interactions. She detests others trying to control her, and values her own agency above all else. When she finds a goal for herself, however, she sticks to it with maniac fixation, as though it is all she can think about.  
-</details>  
-  
-<details>  
-<summary>Stocks</summary>  
-  
-### Stocks  
-Vis Stocks  
-  
-Translated Lab Texts  
-  
-  
-  
-  
-Personal Lab Texts (Untranslated)  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+### Seasons  
+1185 Spring: Finding Familiar   
+1185 Summer: Binding Familiar   
+1185 Autumn: Open Talisman for Enchantment   
+1185 Winter: Attune Talisman   
+1197 Spring: Path of Seeming 1 Quest   
+1197 Summer: Path of Seeming 1 Initiation (gain Disfigured flaw)   
+1197 Autumn: Invent Sustain a Spell of Vim   
+1197 Winter: Invent Sustain a Spell of Mentem   
+1198 Spring: Path of Seeming 2 Quest   
+1198 Summer: Path of Seeming 2 Initiation (gain Vow flaw)   
+1198 Autumn: Season paying for Longevity Ritual   
+1198 Winter: Longevity Ritual   
+1199 Spring: Invent Watching Ward   
+1199 Summer: Invent Wizard's Leap   
+1199 Autumn: Invest Communication into Familiar Link   
+1199 Winter: Invest Communication into Familiar Link   
 </details>
