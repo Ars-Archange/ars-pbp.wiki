@@ -127,24 +127,20 @@ Iaculatrix is barely in control of herself. She has difficulty communicating wit
   
 ### Vis Stocks  
 None  
-  
 ### Translated Lab Texts  
 None  
-  
-  
-  
 ### Personal Lab Texts (Untranslated)  
 Sustain a Spell of Vim  
 Sustain a Spell of Mentem  
 Watching Ward  
 Wizard's Leap  
 Familiar Communication (Lvl 15)  
-  
-  
-  
-  
-  
-  
+### Talisman  
+None  
+### Familiar  
+Communication (Maga and spider can mentally communicate in both directions, sending thoughts and images)  
+### Enchanted Items  
+None  
 </details>  
   
 <details>  
