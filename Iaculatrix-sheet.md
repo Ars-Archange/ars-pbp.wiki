@@ -3,7 +3,7 @@
   
  Personality Traits: Rebellious +6, Obsessive +3, Precise +3, Brave -1, Cryptic +3     
   
- Age: 36 (Born 1164 / As of 1200)  
+ Age: 36 (Born 1171 / As of 1207)  
  Confidence: 1 (3)  
  Warping: 3 (30)  
   
@@ -54,7 +54,7 @@ Familiar Cords: Gold +2, Silver +0, Bronze +2
 | Awareness | Alertness | 2 | 15 |  
 | Brawl | Dodging | 1 | 5 |  
 | Concentration | Spell Concentration | 2 | 15 |  
-| Criamon Lore | Personalities | 2 | 15 |  
+| Criamon Lore | Path of Seeming | 2 | 15 |  
 | Enigmatic Wisdom | Labyrinth Med. | 9 | 270 |  
 | Finesse | Crafting | 1 | 5 |  
 | Folk Ken | Magi | 2 | 15 |  
