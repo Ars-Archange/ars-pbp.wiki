@@ -22,7 +22,7 @@ He also have many body hair over his torso.
 ###  storage in the lab
 
  * 1 Mentem Vis
- * 5 Faerie Corpus Vis
+ * 7 Faerie Corpus Vis
  * Leap Of Homecoming lab note
 
 ###  Virtues
