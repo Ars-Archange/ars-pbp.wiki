@@ -15,6 +15,8 @@ Current Year: Spring 1205
 
 **The Character Sheet**
 
+[Up to Date Character Sheet w/ Advancement](https://docs.google.com/spreadsheets/d/1nYRRlW4r-ZLEPzYAZ-1cmAH2tYrtrK4wSCgJe27FUbc/edit?gid=195642211#gid=195642211)
+
 [[Bartomeus Bookkeeping]]
 
 Characteristics : Int +3, Per +2, Com 0, Pre 0, Sta +1, Str -2, Dex 0, Qik 0
