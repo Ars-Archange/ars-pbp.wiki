@@ -86,8 +86,8 @@ Damona's power: Purifying water on a river, making it grow more fish and any Aq 
 |1204/4 |Traité de droit avancé +11 exp max 5 to Civil and Canon Law |
 |---|---|
 |1205/1 |learning from Camille 16+5 exp 8 exp Cult of Diedne 13 Teaching |
-|1204/1 |Teaching Children Latin and Artes Liberals +2 Teaching |
-|1204/2 |Religious Service +2 Cult of Diedne |
+|1205/2 |Teaching Children Latin and Artes Liberals +2 Teaching |
+|1205/3 |Religious Service +2 Cult of Diedne |
 |1205/4 |Traité de droit avancé +11 exp max 5 to Civil and Canon Law |
 |---|---|
-|1204/1 |Teaching Children Latin and Artes Liberals +2 Teaching 
+|1206/1 |Teaching Children Latin and Artes Liberals +2 Teaching 
