@@ -8,15 +8,15 @@ He also have many body hair over his torso.
 
  Aging Point Per 1
 
- Personality Traits : Practical +2,  Reliable +2, Temperate +3
+ Personality Traits : Practical +2,  Reliable +2, Temperate +3, Impatient +1
 
  Sympathy : Slow -2
 
- Age : 52 apparent 51
+ Age : 53 apparent 52
 
  Born : 1155
 
- Last Updated : end of Autumn 1203
+ Last Updated : end of Spring 1207
  Confidence : 1 (3)
 
 ###  storage in the lab
@@ -82,14 +82,14 @@ He also have many body hair over his torso.
 | House of Merineta Lore | Path of Arcadia | 30 | - | 3 | - | - |
 | Leadership | Covefolk | 15 | - | 2 | - | - |
 | Music | Singing | 51 | - | 4 | - | - |
-| Magic Theory | Rego | 75 | - | 5 | - | - |
+| Magic Theory | Rego | 88 | - | 5 | - | - |
 | Parma Magica | Teram | 15 | - | 2 | - | - |
 | Penetration | Rego | 30 | - | 3 | - | - |
 | Prof: Scribe | ? | 2 | - | 0 | - | - |
 | Second Sight | Illusory Disguises | 50 | - | 4 | - | - |
 | Survival | Coast | 5 | - | 1 | - | - |
 | - | - | - | - | - | - | - |
-| Mastery Aegis of Heart Ritual | Penetration | 5 | - | 1 | - | - |
+| Mastery Aegis of Heart Ritual level 4 | Penetration | 5 | - | 1 | - | - |
 | Mastery Wizard's Leap | Fast Casting | 5 | - | 1 | - | - |
 
 ###  Arts
@@ -420,6 +420,10 @@ invite The Touch Of Homecoming & 2x (2 Rego +1 Correspondence Rego Exp)
 
 Age 52 Season 4
 Study The Source of life Ql 13 lvl 15
+Aging roll 3 = normal apparently age up
 
+Age 53 Season 1
 
+Study Magus Sententia Magic Theory +13 max 7
 
+long term plans still open
