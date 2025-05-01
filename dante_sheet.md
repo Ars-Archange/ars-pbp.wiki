@@ -418,12 +418,7 @@ Learn Cult of Diedne from Camille 13 exp
 Age 52 Season 2 & 3
 invite The Touch Of Homecoming & 2x (2 Rego +1 Correspondence Rego Exp)  
 
-Age 52 Season 4
-Study The Source of life Ql 13 lvl 15
+Age 52 Season 4 Study The Source of life Ql 13 lvl 15
 Aging roll 3 = normal apparently age up
 
-Age 53 Season 1
-
-Study Magus Sententia Magic Theory +13 max 7
-
-long term plans still open
+Age 53 Season 1 Study Magus Sententia Magic Theory +13 max 7
