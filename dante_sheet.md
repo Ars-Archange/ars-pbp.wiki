@@ -410,7 +410,8 @@ _(You shall meet your new faerie friend on the next adventure you'll go on)_
 Age 51 Season 3 Rearrange Lab 
 
 Age 51 failed Spell development +3 Rego
-**Aging roll 16 =1 Aging roll in Per**
+
+Age 52 Aging roll 16 =1 Aging roll in Per
 
 Age 52 Season 1
 Learn Cult of Diedne from Camille 13 exp
@@ -419,6 +420,7 @@ Age 52 Season 2 & 3
 invent The Touch Of Homecoming & 2x (2 Rego +1 Correspondence Rego Exp)  
 
 Age 52 Season 4 Study The Source of life Ql 13 lvl 15
-**Aging roll 3 = normal apparently age up**
+
+Age 53 Aging roll 3 = normal apparently age up
 
 Age 53 Season 1 Study Magus Sententia Magic Theory +13 max 7
