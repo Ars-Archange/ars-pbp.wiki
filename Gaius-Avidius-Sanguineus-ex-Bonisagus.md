@@ -16,6 +16,8 @@
 
  Confidence : 1 (3)  
 
+ Warping : 1 (3)
+
  Faerie Rank : 0
 
 ***
@@ -67,7 +69,7 @@
 | Irish Gaelic | Poetry | native |  | 5 | - | - |
 | Latin | Hermetic | 50 | - | 4 | - | - |
 | X | X | 5 | - | 1 | - | - |
-| X | X | 15 | - | 2 | - | - |
+| Parma Magica | Mentem | 15 | - | 2 | - | - |
 | X | X | 5 | - | 1 | - | - |
 | X | X | 5 | - | 1 | - | - |
 | X | X | 5 | - | 1 | - | - |
