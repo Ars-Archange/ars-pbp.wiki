@@ -22,11 +22,14 @@
 * Affinity Corpus (+1)
 * Affinity Magic Theory (+1)
 * Affinity Rego (+1)
-* Faerie Background - Sympathies: Blades (Tools & Weapons) +2, Ice & Snow -2 (+0)
-* Mythic Blood - Gaius Avidius Cassius, Mystic General of Ancient Rome (+3)
-* Mythic Blood Feat - PeTe 30 Hauberk of Sublime Lightness (+0)
-* Mythic Blood Minor Magical Focus - Self Transformation (+0)
+* Faerie Background (+0) Ferie & Magical Warping 5 pts, Sympathies: Blades (Tools & Weapons) +2, Ice & Snow -2
+* Inoffensive to Faeries (+1) HoH: MC Page 86, Includes those associated with faerie via virtues or flaws
+* Mythic Blood (+3) Gaius Avidius Cassius, Mystic General of Ancient Rome
+* Mythic Blood Feat (+0) PeTe 30 Hauberk of Sublime Lightness
+* Mythic Blood Minor Magical Focus (+0) Self Transformation
 * Puissant Rego (+1)
+* Second Sight (+1)
+* True Friend (+0) Theodorus, a maritime Redcap Captain, well traveled from the coasts of Hibernia all the way to Provencal Tribunals. They are like brothers. Adelphopoiesis rite, Sundered Eagle Pg 48.
 
 
 
@@ -34,10 +37,11 @@
 
 ###  Virtues
 
-* Dark Secret (free major flaw)
-* Pagan - saga, able to conceal belief (0)
+* Cabal Legacy (-1) story flaw
+* Dark Secret (0) free major flaw
+* Pagan - polytheist, saga, able to conceal belief (0)
 * 
-* Dark
+* 
 
 
 ###  Abilities
