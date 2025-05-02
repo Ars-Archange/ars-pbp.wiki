@@ -12,7 +12,7 @@
 
  Born : 1179
   
- Gauntlet : 
+ Gauntlet : - Spring 1200, Jan. 7.
 
  Last Updated : Current Date - Spring 1207, Jan. 7.   
 
