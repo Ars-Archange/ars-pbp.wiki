@@ -12,6 +12,7 @@
 
  Confidence : 1 (3)  
 
+Puissant Magic Theory (0) House Bonisagus
 
 ###  Virtues
 
@@ -33,10 +34,10 @@
 * True Friend (+0) Theodoros, a maritime Redcap Captain with faerie blood, well traveled from the coasts of Hibernia all the way to Provencal Tribunals. They are like brothers. Adelphopoiesis rite, Sundered Eagle Pg 48.
 
 
+***
 
 
-
-###  Virtues
+###  Flaws
 
 * Cabal Legacy (-1) Order of the Green Cockerel - OotGC (Minor, Story, Page 20 TMRE
 * Dark Secret (0) free major flaw
@@ -47,6 +48,9 @@
 * Busybody (-1) Minor Personality
 * Incompatible Arts (-1) PeAu - Trifold Sacred Oaths - Peace of Storms - Minor Hermetic
 * Temperate (0) Mythic Blood Personality, the General always said "Enjoy but do not dull your faculties."
+
+
+***
 
 
 ###  Abilities
@@ -60,11 +64,18 @@
 | Latin | Hermetic | 50 | - | 4 | - | - |
 
 
+***
+
+
 ###  Arts
 
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
 | Creo |  15 |  | 5 | - | - |
+
+
+***
+
 
 ###  Spells
 
