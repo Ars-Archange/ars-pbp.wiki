@@ -12,7 +12,9 @@
 
  Confidence : 1 (3)  
 
-Puissant Magic Theory (0) House Bonisagus
+
+***
+
 
 ###  Virtues
 
