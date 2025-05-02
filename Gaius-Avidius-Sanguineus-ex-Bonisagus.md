@@ -10,9 +10,11 @@
 
  Age : 28  (Apparent Age 28) 
 
- Born : 1179  
+ Born : 1179
+  
+ Gauntlet : 
 
- Last Updated : Spring 1207  
+ Last Updated : Current Date - Spring 1207, Jan. 7.   
 
  Confidence : 1 (3)  
 
@@ -118,6 +120,21 @@
 
 ###  Spells
 
+
+***
+
+
 ### Equipment
 
+
+***
+
+
 ###  Advancement log
+
+
+
+***
+
+###  History
+
