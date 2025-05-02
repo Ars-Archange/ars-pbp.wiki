@@ -1,4 +1,4 @@
-### John Doe
+### Gaius the Crimson (Gaius Avidius Sanguineus) ex Bonisagus
 
  Characteristics : Int +3, Per +0, Com +0, Pre +1, Sta +0, Str +0, Dex +0, Qik +0
 
@@ -19,6 +19,17 @@
 * the Gift (0)
 * Puissant Magic Theory (0)
 * Diedne Magic (+1)
+* Affinity Corpus (+1)
+* Affinity Magic Theory (+1)
+* Affinity Rego (+1)
+* Faerie Background - Sympathies: Blades (Tools & Weapons) +2, Ice & Snow -2 (+0)
+* Mythic Blood - Gaius Avidius Cassius, Mystic General of Ancient Rome (+3)
+* Mythic Blood Feat - PeTe 30 Hauberk of Sublime Lightness (+0)
+* Mythic Blood Minor Magical Focus - Self Transformation (+0)
+* Puissant Rego (+1)
+
+
+
 
 
 ###  Virtues
