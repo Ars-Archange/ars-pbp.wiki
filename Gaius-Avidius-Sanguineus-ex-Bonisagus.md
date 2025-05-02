@@ -1,5 +1,9 @@
 ### Gaius the Crimson (Gaius Avidius Sanguineus) ex Bonisagus
 
+ Concept: Knightly Bonisagus, Secret Alchemist 
+
+ Description: A knightly, green eyed, black haired, Romanesque warrior - fashionable in fine clothing worn over full chain with longsword, short sword, and buckler.
+
  Characteristics : Int +3, Per +0, Com +0, Pre +1, Sta +0, Str +0, Dex +0, Qik +0
 
  Personality Traits : Brave +3, Organized +3, Loyal +3, Scamp -1, Vain -1
@@ -12,6 +16,7 @@
 
  Confidence : 1 (3)  
 
+ Faerie Rank : 0
 
 ***
 
@@ -61,10 +66,26 @@
 |---|---|---|---|---|---|---|
 | Irish Gaelic | Poetry | native |  | 5 | - | - |
 | Latin | Hermetic | 50 | - | 4 | - | - |
-| Latin | Hermetic | 50 | - | 4 | - | - |
-| Latin | Hermetic | 50 | - | 4 | - | - |
-| Latin | Hermetic | 50 | - | 4 | - | - |
-
+| X | X | 5 | - | 1 | - | - |
+| X | X | 15 | - | 2 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
+| X | X | 5 | - | 1 | - | - |
 
 ***
 
@@ -74,6 +95,18 @@
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
 | Creo |  15 |  | 5 | - | - |
+| Intelego |  15 |  | 5 | - | - |
+| Muto |  15 |  | 5 | - | - |
+| Perdo |  15 |  | 5 | - | - |
+| Rego |  15 |  | 5 | - | - |
+| Animal |  15 |  | 5 | - | - |
+| Aquam |  15 |  | 5 | - | - |
+| Auram |  15 |  | 5 | - | - |
+| Corpus |  15 |  | 5 | - | - |
+| Herbam |  15 |  | 5 | - | - |
+| Ignem |  15 |  | 5 | - | - |
+
+
 
 
 ***
