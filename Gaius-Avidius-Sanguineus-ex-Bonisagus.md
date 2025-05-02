@@ -24,7 +24,7 @@
 ###  Virtues
 
 * Hermetic Magus (0)
-* Independent Knight (0) Much as the Knights of the Green Stone are "Knights" so too does Gaius have this social status. 
+* Independent Knight (0) Much as the Knights of the Green Stone are "Knights" so too does Gaius have this social status. There is also a claim through his Pater's Queen, though this is essentially an empty title she is a Queen and it is a knighthood.  
 * the Gift (0)
 * Diedne Magic (+1)
 * Affinity Corpus (+1)
@@ -105,7 +105,9 @@
 | Corpus |  15 |  | 5 | - | - |
 | Herbam |  15 |  | 5 | - | - |
 | Ignem |  15 |  | 5 | - | - |
-
+| Imagonem |  15 |  | 5 | - | - |
+| Mentem |  15 |  | 5 | - | - |
+| Terram |  15 |  | 5 | - | - |
 
 
 
