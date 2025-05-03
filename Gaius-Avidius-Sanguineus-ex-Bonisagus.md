@@ -250,3 +250,22 @@ W.I.P.
 ### Lab Design
 
 W.I.P.
+
+
+***
+
+
+### Familiar
+
+W.I.P.
+
+
+
+***
+
+
+### Talisman (Sacrificial)
+
+W.I.P.
+
+
