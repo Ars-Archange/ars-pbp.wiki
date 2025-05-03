@@ -176,9 +176,11 @@
 
 ###  Prized Possessions
 
- Leather "Necklace" - Rotating Pebble Collection - Like a belt with belt pouches, this sturdy woolen cord has tiny pouches strung on it, each big enough for a single pebble and having a leather tag on the cord with each. The pebbles are from various locations and they are tagged with the location and date the pebbles were collected. Pebbles are arcane connections that decay in years, so rotating them every month keeps them fresh. The necklace spaces these small pouches out by more than the width of a hand so that they are not too close to each other and do not begin to associate with each other. Each pouch also contains only one pebble, again taking care to store that pebble so it doesn't develop connection to something similar in the same pouch. (Arcane Connection Decay Arm5 Page 84)
+ Leather "Necklace" : Rotating Pebble Collection - Like a belt with belt pouches, this sturdy woolen cord has tiny pouches strung on it, each big enough for a single pebble and having a leather tag on the cord with each. The pebbles are from various locations and they are tagged with the location and date the pebbles were collected. Pebbles are arcane connections that decay in years, so rotating them every month keeps them fresh. The necklace spaces these small pouches out by more than the width of a hand so that they are not too close to each other and do not begin to associate with each other. Each pouch also contains only one pebble, again taking care to store that pebble so it doesn't develop connection to something similar in the same pouch. (Arcane Connection Decay Arm5 Page 84)
 
+ Lab Notes : of the spells he knows (given his Pater was always short on time, he was not taught most spells one to one but given spell texts and told to ""go figure it out"". He retains his personal notes from inventing with those texts, carefully stored for later transcription. "
 
+ Pebble AC Necklace : ...
 
 
 ***
