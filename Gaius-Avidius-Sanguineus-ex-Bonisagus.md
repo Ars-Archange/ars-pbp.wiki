@@ -149,6 +149,7 @@
 * ReCo 15 - Diameter of the Dangling Puppet (Base 4, Voice +2, Dia. +1)
 * MuCo 15 - Touch of Physical Transformation (Base 3, Utterly change appearance, +1 Touch, +2 Sun, +1 Extra effect also utterly change size within human range)
 
+An asterisk * above denotes spell mastery, with level and specialties listed. 
 
 ***
 
