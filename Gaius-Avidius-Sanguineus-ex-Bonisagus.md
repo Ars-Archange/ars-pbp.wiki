@@ -302,7 +302,9 @@ W.I.P.
 ***
 
 
-### Lab Design
+### Lab Design - Speculum of the Primeval Forest
+
+Gaius is comfortable in forests, with faeries of the forest, and with the balance of magics often found in magical woods. His objective with this laboratory design is to make the place a magical mirror of these forces, subtle conditions, the uncaring and natural magics of creation. The forest is not a jungle, it is a place with room for life to flourish - in this case he will explore the forest for Rego, Muto, Corpus, and Mentem advantages among others. 
 
 W.I.P.
 
