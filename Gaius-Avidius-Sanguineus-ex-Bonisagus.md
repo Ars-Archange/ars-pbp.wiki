@@ -160,7 +160,7 @@
 * Leather belt & Pouches
 * Full suit Chainmail
 * Metal Buckler Shield (worn on arm or hip, not usually carried in hand)
-* Soft-Leather cloak with deep cowl, lined with raven feathers (academic style, for carrying things when it's not raining - reversible raven feather black / forest green)
+* Corvus Cloak - Soft-Leather cloak with deep cowl, lined with raven feathers (academic style, for carrying things when it's not raining - reversible raven feather black / forest green)
 * Woolen 3/4 under-cloak (worn in cool or cold seasons)
 * Woolen leggings (doubled up in cold seasons)
 * Hidden change purse (under tunic at a high belt level)
@@ -258,13 +258,21 @@ In both her harsh and her motherly aspects, Queen Aine has taken oaths from Gaiu
 
 ###  Raven Form
 
- Characteristics : Int +3, Per +0, Com +0, Pre +1, Sta +0, Str +0, Dex +0, Qik +0
+ Characteristics : Int +3, Per +3, Com +1, Pre +0, Sta +0, Str -6, Dex +2, Qik +5
 
- Size : 
+ Size : -4
 
  Virtues & Flaws : 
+ * Intuition 
+ * Keen Vision
+ * Compulsion (steal shiny items)
 
- Qualities :
+ Qualities : 
+ * Crafty
+ * Vocal
+ * Mimicry, 
+ * Keen Eyesight
+ * Accomplished Flyer
 
  Abilities : 
 
