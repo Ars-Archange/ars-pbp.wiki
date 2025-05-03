@@ -22,6 +22,10 @@
 
  Faerie Rank : 0
 
+ Bonisagus House Acclaim : 0
+
+ Wizard's Sigil : The sensation of a cool breeze relieving summer heat.
+
  Build Sheet : [https://docs.google.com/spreadsheets/d/17KYccm-fmjn6DilyWj1ARO5tUzLtrIa9vG-sKlXDefg/edit?usp=sharing](https://docs.google.com/spreadsheets/d/17KYccm-fmjn6DilyWj1ARO5tUzLtrIa9vG-sKlXDefg/edit?usp=sharing) 
 
 ***
