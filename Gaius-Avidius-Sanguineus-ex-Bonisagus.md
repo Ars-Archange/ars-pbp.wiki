@@ -130,12 +130,19 @@
 ###  Spells
 
  MuCo(An) - 30 Cloak of Black Feathers *1 (still)
+
  ReMe 25 - Lunar Aura of Rightful Authority *1 (still)
+
  ReCo 35 - Leap of Homecoming *1 (still)
+
  MuAn 15 - Voice of the Bjorner Magus *1 (still)
+
  CrMe 15 - The Welcome Stranger *1 (still)
+
  ReCo 5 - Wizard's Diameter of the Feathery Body
+
  ReCo 15 - Diameter of the Dangling Puppet
+
  MuCo 15 - Touch of Physical Transformation
 
 
