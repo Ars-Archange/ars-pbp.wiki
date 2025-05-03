@@ -108,14 +108,14 @@
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
 | Creo |  15 |  | 5 | - | - |
-| Intelego |  15 |  | 5 | - | - |
-| Muto |  15 |  | 5 | - | - |
-| Perdo |  15 |  | 5 | - | - |
-| Rego |  15 |  | 5 | - | - |
-| Animal |  15 |  | 5 | - | - |
-| Aquam |  15 |  | 5 | - | - |
-| Auram |  15 |  | 5 | - | - |
-| Corpus |  15 |  | 5 | - | - |
+| Intelego |  6 |  | 3 | - | - |
+| Muto |  28 |  | 7 | - | - |
+| Perdo |  0 |  | 0 | - | - |
+| Rego |  17 |  | 70 | - | XP before affinity, 14 + Puissant |
+| Animal |  21 |  | 6 | - | - |
+| Aquam |  4 |  | 10 | - | - |
+| Auram |  0 |  | 0 | - | - |
+| Corpus |  12 |  | 52 | - | XP before affinity |
 | Herbam |  15 |  | 5 | - | - |
 | Ignem |  15 |  | 5 | - | - |
 | Imagonem |  15 |  | 5 | - | - |
@@ -186,13 +186,15 @@
 
  Leather wine skin (slung, usually full of good wine or mead)
 
- Animal Form Rations of dried meat, honey, hard boiled eggs, hard cheese, and fine salt - wrapped in bees-waxed rough vellum
+ Animal Form Rations of dried / smoked meat, blood sausage, honey, hard boiled eggs, hard cheese, and fine salt - wrapped in bees-waxed rough vellum
 
  Medium leather sack, slung under his cloak to the back (usually empty, this is in case he needs a sack)
 
  Pebble Pouch "Necklace" worn under tunic
 
- Folding  Beeswax Writing Tablet w/ Bone Stylus (Made of Boiled Leather, Clamshell closing)
+ Folding Beeswax Writing Tablet w/ Bone Stylus (Made of Boiled Leather, Clamshell closing)
+
+ Skein of Woolen Cordage (longer than the rope, not as strong)
 
 
 ***
