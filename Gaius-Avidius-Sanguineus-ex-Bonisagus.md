@@ -22,6 +22,8 @@
 
  Faerie Rank : 0
 
+ Build Sheet : [https://docs.google.com/spreadsheets/d/17KYccm-fmjn6DilyWj1ARO5tUzLtrIa9vG-sKlXDefg/edit?usp=sharing](https://docs.google.com/spreadsheets/d/17KYccm-fmjn6DilyWj1ARO5tUzLtrIa9vG-sKlXDefg/edit?usp=sharing) 
+
 ***
 
 
