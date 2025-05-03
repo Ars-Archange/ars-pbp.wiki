@@ -68,7 +68,6 @@
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
-| X | X | 5 | - | 1 | - | - |
 | Area Lore: Hibernia Tribunal | Covenants | 5 | - | 1 | - | - |
 | Area Lore: Iberia Tribunal | Population Centers | 5 | - | 1 | - | - |
 | Area Lore: Normandy Tribunal | Covenants | 5 | - | 1 | - | - |
@@ -99,7 +98,7 @@
 | Spell Mastery: Lunar Aura of Rightful Authority | Still | 5 | - | 1 | - | - |
 | Spell Mastery: CrMe 15 - The Welcome Stranger | Still | 5 | - | 1 | - | - |
 | Spell Mastery: MuAn 15 - Voice of the Bjorner Magus | Still | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
+| Survival | Forests | 5 | - | 1 | - | - |
 
 ***
 
@@ -129,6 +128,15 @@
 
 
 ###  Spells
+
+ MuCo(An) - 30 Cloak of Black Feathers *1 (still)
+ ReMe 25 - Lunar Aura of Rightful Authority *1 (still)
+ ReCo 35 - Leap of Homecoming *1 (still)
+ MuAn 15 - Voice of the Bjorner Magus *1 (still)
+ CrMe 15 - The Welcome Stranger *1 (still)
+ ReCo 5 - Wizard's Diameter of the Feathery Body
+ ReCo 15 - Diameter of the Dangling Puppet
+ MuCo 15 - Touch of Physical Transformation
 
 
 ***
