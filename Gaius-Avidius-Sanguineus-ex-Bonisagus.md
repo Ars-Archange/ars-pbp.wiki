@@ -18,13 +18,15 @@
 
  Confidence : 1 (3)  
 
- Warping : 1 (3)
+ Warping : 1 (3) of the 8 pts 3 are Faerie warping
 
  Faerie Rank : 0
 
  Bonisagus House Acclaim : 0
 
  Wizard's Sigil : The sensation of a cool breeze relieving summer heat.
+
+ Voting Sigil : A bronze and brass dagger sheath, engraved with a pattern of oak leaves. His scribal knife and dagger both fit the sheath, and Gaius uses to hold his scribal knife out of sight.  
 
  Build Sheet : [https://docs.google.com/spreadsheets/d/17KYccm-fmjn6DilyWj1ARO5tUzLtrIa9vG-sKlXDefg/edit?usp=sharing](https://docs.google.com/spreadsheets/d/17KYccm-fmjn6DilyWj1ARO5tUzLtrIa9vG-sKlXDefg/edit?usp=sharing) 
 
