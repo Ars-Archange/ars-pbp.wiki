@@ -270,12 +270,22 @@ In both her harsh and her motherly aspects, Queen Aine has taken oaths from Gaiu
  Qualities : 
  * Crafty
  * Vocal
- * Mimicry, 
+ * Mimicry
  * Keen Eyesight
  * Accomplished Flyer
 
  Abilities : 
+ * Awareness 4 (Food)
+ * Athletics 5 (Flying), 
+ * Music 3 (Human Whistles)
+ * Brawl 2 (Dodge)
+ * Survival 3 (Countryside)
 
+ Combat :
+ * Peck: Initiative +5, Attack +4, Defense +7, Damage -6
+ * Stamina: +0
+ * Fatigue Levels: OK, 0, -1, -3, -5, Unconscious
+ * Injury Penalties: -1 (1), -3 (2), -5 (3), Incapacitated (4), Dead (5+)
 
 
 W.I.P.
