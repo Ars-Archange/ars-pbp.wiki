@@ -255,6 +255,14 @@ In both her harsh and her motherly aspects, Queen Aine has taken oaths from Gaiu
 
 ***
 
+###  Combat
+
+ Soak: 9 (Full Chainmail Suit)
+
+
+W.I.P.
+
+***
 
 ###  Raven Form
 
@@ -264,14 +272,14 @@ In both her harsh and her motherly aspects, Queen Aine has taken oaths from Gaiu
 
  Virtues & Flaws : 
  * Intuition 
- * Keen Vision
+ * Keen Vision (+? to all rolls involving...)
  * Compulsion (Steal Shiny iItems)
 
  Qualities : 
  * Crafty
  * Vocal
  * Mimicry
- * Keen Eyesight
+ * Keen Eyesight (+3 to all rolls involving eyesight)
  * Accomplished Flyer
 
  Abilities : 
