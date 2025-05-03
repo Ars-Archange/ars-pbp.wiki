@@ -189,9 +189,6 @@
  
 Gaius has two sets of pebbles, one worn and one stored.
 
-<!--EndFragment-->
-</body>
-</html>
 
  Dublin Wardrobe : What survives of his sartorial splendor was moved via many leaps of homecoming to the "Attic Tenement" in Dublin well before the fall of the old covenant because he often likes to go for a tour around Dublin town in his best attire. The small, one room attic accommodation he rents there is above the home of an apothecary, which is above the apothecaries shop at ground level. He knows Conlae the Apothecary quite well and usually accesses the room via the small dormer window.  Conlae is aware that Gaius is a powerful wizard or "druid", but not specifically knowledgeable about the order. Gaius and the family get along fairly well due to time spent and many applications of CrMe 15 - The Welcome Stranger. Beyond sturdy yet comfortable furniture, a stock of dry rations, and the clothing,  there is little in the small room. 
 
@@ -225,4 +222,6 @@ Gaius Tempestus was the longtime lover and advisor to Queen Aine of the Verdant 
  As a Bonisagus : The entire line of the Cassian Hermetic Lineage has been proudly Bonisagus. They encourage a love for research, for knowledge, for the traditions of literate Magi. Gaius Sanguineous, though not allowed to study there as an apprentice, has been to the Great Library nine times and marvels at the great accumulation of knowledge possible. However, the Cassians also cultivate an attitude of innovation that does not fix on orthodoxy. They quietly support efforts to expand Bonisagu's theory in any way. For four Hermetic generations they have been members of the OotGC, and for seven they have protected the secret knowledge of the Diedne. 
 
  The Stark Contrast : Thus far, six years post gauntlet, has noticed something important. Gaius travelled extensively during his childhood and apprenticeship but usually to Faerie Courts, or to large cities where there are crowds to blend into and most people are strangers to each other. In the last couple of years Gaius Sanguinis has visited villages and towns - even what passes for a city in Hibernia. He has found it strange and bewildering. The ways of people are not his ways, but like some mirror image. He looks the part, but often he has had to use his Rego Mentem to solve tricky social situations. Also, the food and the fashion are both bland.  He is not sure what this contrast means - except that he apparently doesn't know how to interact well with mundane people. He suspects that before, amongst the Fae, he was just swept up in the ebb and flow of the courts. It was the Fae incentivizing him, directing him and he knew how to go along with that. He will need to find those to teach him the bizarre ways of mundane society. Given he hasn't been contacted regularly by the Queen or her courtiers, he reasons his Pater's status supported his own status... now with his Pater gone things will not be the same there either. Still, he likes to go for walks in larger towns and cities where he can be a stranger and not be out of place. After the fall of the old covenant he takes comfort in his walks around Dublin. 
+
+ Childhood Friends : The few survivors of the old Praesis are...
 
