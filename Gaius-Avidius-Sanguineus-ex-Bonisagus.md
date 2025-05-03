@@ -192,6 +192,7 @@
 * Vigil (A small well in the forest outside the covenant Ageis)
 * Paris (A quiet orchard a few hours walk from the city proper0
 * Oxford (A secluded, fresh forest stream a half day's travel from the covenant)
+* Cologne (A copse of woods near a small fresh brook, a few hours travel from the city proper)
  
 Gaius has two sets of pebbles, one worn and one stored.
 
