@@ -152,50 +152,29 @@
 
 ### Standard Equipment
 
- Quality Woolen Tabard, high quality knit & pattern makes him look Handsome / Dashing - Available +? Charm
-
- Appropriate Attire Spell +1 Charm
-
- Persona Aura of Romantic Presence +3 Charm
- 
- "Knightly" Woolen & Leather Clothing in dark green and dark browns
-
- Leather belt & Pouches
-
- Full suit Chainmail
-
- Metal Buckler Shield (worn on arm or hip, not usually carried in hand)
-
- Soft-Leather cloak with deep cowl (academic style, for carrying things when it's not raining - reversible crimson  / forest green)
-
- Woolen 3/4 under-cloak (worn in cool or cold seasons)
-
- Woolen leggings (doubled up in cold seasons)
-
- Hidden change purse (under tunic at a high belt level)
-
- Good Boots, extra woolen socks
-
- "Knightly" hat over a small pate-cap helmet, hat has a nice feather and ties on over the helmet chin strap if desired (he will instinctively do this 
+* Quality Woolen Tabard, high quality knit & pattern makes him look Handsome / Dashing - Available +? Charm
+* Appropriate Attire Spell +1 Charm
+* Persona Aura of Romantic Presence +3 Charm
+* "Knightly" Woolen & Leather Clothing in dark green and dark browns
+* Leather belt & Pouches
+* Full suit Chainmail
+* Metal Buckler Shield (worn on arm or hip, not usually carried in hand)
+* Soft-Leather cloak with deep cowl (academic style, for carrying things when it's not raining - reversible crimson  / forest green)
+* Woolen 3/4 under-cloak (worn in cool or cold seasons)
+* Woolen leggings (doubled up in cold seasons)
+* Hidden change purse (under tunic at a high belt level)
+* Good Boots, extra woolen socks
+* "Knightly" hat over a small pate-cap helmet, hat has a nice feather and ties on over the helmet chin strap if desired (he will instinctively do this 
  in high wind or the like
-
- Obvious (exterior) change purse (only a bit of small coin kept there)
-
- Long sword, short sword, "eating" dagger (actually useful as a standard dagger), scribal knife
-
- Small copper cooking pot (hooked on belt, this is like a large camping cup)
-
- Leather wine skin (slung, usually full of honey in G+6 since casting requisites for aquam are on the edge)
-
- Animal Form Rations of dried / smoked meat, blood sausage, honey, hard boiled eggs, hard cheese, and fine salt - wrapped in bees-waxed rough vellum
-
- Medium leather sack, slung under his cloak to the back (usually empty, this is in case he needs a sack or a pillow)
-
- Pebble Pouch "Necklace" worn under tunic (see prized possessions below)
-
- Folding Beeswax Writing Tablet w/ Bone Stylus (Made of Boiled Leather, Clamshell closing)
-
- Skein of Woolen Cordage (longer than the rope, not as strong)
+* Obvious (exterior) change purse (only a bit of small coin kept there)
+* Long sword, short sword, "eating" dagger (actually useful as a standard dagger), scribal knife
+* Small copper cooking pot (hooked on belt, this is like a large camping cup)
+* Leather wine skin (slung, usually full of honey in G+6 since casting requisites for aquam are on the edge)
+* Animal Form Rations of dried / smoked meat, blood sausage, honey, hard boiled eggs, hard cheese, and fine salt - wrapped in bees-waxed rough vellum
+* Medium leather sack, slung under his cloak to the back (usually empty, this is in case he needs a sack or a pillow)
+* Pebble Pouch "Necklace" worn under tunic (see prized possessions below)
+* Folding Beeswax Writing Tablet w/ Bone Stylus (Made of Boiled Leather, Clamshell closing)
+* Skein of Woolen Cordage (longer than the rope, not as strong)
 
  Casting Requisites Note: All equipment and supplies are currently Animal and Terram, as Gaius at G+6 does not have the casting requisites for Herbam and is on the edge for Aquam (needs  minor dice luck and or a positive aura to shift with liquids). Note that for hydration, the best place for Gaius to currently store water is in his body... so he can leap and drink. 
 
