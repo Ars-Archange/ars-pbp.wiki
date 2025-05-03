@@ -114,8 +114,8 @@
 | Muto |  28 |  | 7 | - | - |
 | Perdo |  0 |  | 0 | - | - |
 | Rego |  70 |  | 17 | - | XP before affinity, 14 + Puissant |
-| Animal |  6 |  | 21 | - | - |
-| Aquam |  4 |  | 10 | - | - |
+| Animal |  21 |  | 6 | - | - |
+| Aquam |  10 |  | 4 | - | - |
 | Auram |  0 |  | 0 | - | - |
 | Corpus |  52 |  | 12 | - | XP before affinity |
 | Herbam |  0 |  | 0 | - | - |
