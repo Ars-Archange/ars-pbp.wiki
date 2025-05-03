@@ -262,6 +262,21 @@ In both her harsh and her motherly aspects, Queen Aine has taken oaths from Gaiu
 
  Soak: 9 (Full Chainmail Suit)
 
+ Buckler: Def +1
+
+ Longsword: 
+
+ Short Sword:
+
+ Dagger:
+
+ Knife:
+
+ ReIm 10 - Wizard's Sidestep
+
+ ReIm 15 - Color Explosion
+
+
 
 W.I.P.
 
