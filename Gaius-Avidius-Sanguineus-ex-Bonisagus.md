@@ -224,33 +224,34 @@ Gaius has two sets of pebbles, one worn and one stored.
 Gaius Avidius Sanguineous, filius Gaius Avidius Tempestus ex Bonisagus, is a researcher deeply interested in secret knowledge - specifically three things: the nature of the fae, the cult of Diedne, and magical Alchemy. His Pater, just recently passed into twilight, was an ancient and high ranked in both cults - though he was more of an Alchemist than a Druid. Tempestus, and by extension Sanguineous, was long know to be somehow involved with the Order of the Green Cockerel.  Alchemy has been well integrated into Hermetic practice for centuries and the OotGC is something of an open secret. Where do the fae fit into it?
 
 Gaius Tempestus was the longtime lover and advisor to Queen Aine of the Verdant Crown  - a Hibernian Queen of Sun, Forest, Wind, Wave and Summer Storms.  Though born in the old covenant of Praesis, Sanguinus was almost never there until mid-apprenticeship. As a boy he was either with his Pater and the Queen on epic travels or left in the care of the Queen's Blade-Maidens (who doted on the little man as if he were a treasured nephew). Both the elder and younger Gaius, along with his older filius (who were not Gaius as their fae blood ran strong rather than the mythic), all share an obvious affectation. They are all Knightley courtiers.  
-*
+* ...
 
  Mythic Blood of the Ancestor : Gaius Avidius Cassius, once a general of Rome and architect of legions, did not die as the Senate proclaimed. Foreseeing treachery in the stars and whispers of his doom in the mouths of seers, he wove a powerful glamour to conjure his own death—a perfect simulacrum left to rot beneath the blades of assassins. While Rome celebrated the end of a usurper, Cassius slipped into shadow, shedding his name and command. From the mist-veiled highlands of Hibernia to the sun-scorched cataracts of Nubia, from the ancient river-temples of Babylon to the silk-clad courts of distant Serica, he journeyed in secret, crossing the length and breadth of the known world. He sought not conquest, but knowledge—rites written in forgotten scripts, stars unknown to Roman skies, truths whispered in the ruins of vanished empires. In the minds of those who walk the paths of hidden wisdom, his name endures—not as a general, but as a ghost of empire who traded glory for the infinite, and became a legend not even death could claim.
-*
+* ...
 
  The Cassius Family : Gaius T., the great grandfather and Pater of  Gaius S. had many children, as did his grandfather, father, and his nephews / nieces. Gaius S. was not interested in marriage, but he has at least five illegitimate offspring, all with Faerie women. He is a bit vain and was unsure he would have such easy access to the means after Gaius senior was gone, so he took his longevity ritual a handful of years before most do - so he can still enjoy the act but will not have more offspring. This is far short of how prolific Gaius the Elder and some of his other apprentices have been - but it does hold with the family tradition of growing the bloodline. He also reasons that he knows enough of the sprawling genealogy that he will be able to help in other ways once established. It is not strictly necessary to for an apprentice in the Cassian Hermetic Line to have true mythic blood of their ancestor, but a high quality magical or faerie heredity is greatly preferred, so Sanguineous will encourage his apprentices strongly to make up for him.
-*
+* ...
 
  A Traveling Childhood : From Faerie Court to Faerie Court, with some respite on trips with his Pater and the the Verdant faerie Queen Aine.... or her maidens. Time at the covenant was brief until mid-apprenticeship when his Pater began to have twilight issues more frequently. 
-*
+* ...
 
  As a Bonisagus : The entire line of the Cassian Hermetic Lineage has been proudly Bonisagus. They encourage a love for research, for knowledge, for the traditions of literate Magi. Gaius Sanguineous, though not allowed to study there as an apprentice, has been to the Great Library nine times and marvels at the great accumulation of knowledge possible. However, the Cassians also cultivate an attitude of innovation that does not fix on orthodoxy. They quietly support efforts to expand Bonisagu's theory in any way. For four Hermetic generations they have been members of the OotGC, and for seven they have protected the secret knowledge of the Diedne. 
-*
+* ...
 
  The Stark Contrast : Thus far, six years post gauntlet, has noticed something important. Gaius travelled extensively during his childhood and apprenticeship but usually to Faerie Courts, or to large cities where there are crowds to blend into and most people are strangers to each other. In the last couple of years Gaius Sanguinis has visited villages and towns - even what passes for a city in Hibernia. He has found it strange and bewildering. The ways of people are not his ways, but like some mirror image. He looks the part, but often he has had to use his Rego Mentem to solve tricky social situations. Also, the food and the fashion are both bland.  He is not sure what this contrast means - except that he apparently doesn't know how to interact well with mundane people. He suspects that before, amongst the Fae, he was just swept up in the ebb and flow of the courts. It was the Fae incentivizing him, directing him and he knew how to go along with that. He will need to find those to teach him the bizarre ways of mundane society. Given he hasn't been contacted regularly by the Queen or her courtiers, he reasons his Pater's status supported his own status... now with his Pater gone things will not be the same there either. Still, he likes to go for walks in larger towns and cities where he can be a stranger and not be out of place. After the fall of the old covenant he takes comfort in his walks around Dublin. 
-*
+* ...
 
  Áine of the Verdant Crown, Queen of the Hibernian Court of Summer Forests : In the wild, green heart of Hibernia, where ancient trees rise like columns of memory and summer storms weave through the canopy, reigns Áine of the Verdant Crown, Faerie Queen of the Hibernian Court of Summer Forests. She is the golden blaze of growth, the sharp wind that clears rot, the power that restores balance when nature is disrupted. Her realm is not of soft petals and idle warmth, but of living root and cracking thunder—where glades bloom from rain-drenched soil and the old ways are remembered in birdsong and mist. Though her presence is seldom named by mortals, she is honored through instinct and ritual: in the turning of the seasons, in the offerings left at ancient trees, in the reverence shown by those who live with the land rather than upon it. She grants favor to farmers who sow with care, to weather-wise druids, and to magi who seek harmony rather than dominion. But to those who defile stream and soil, or twist storm for selfish ends, Áine sends no warning—only wind, rain, and justice.
 
 In both her harsh and her motherly aspects, Queen Aine has taken oaths from Gaius Sanguineous. These trifold oaths helped to shape the youngster, and brought his pater, the queen, and the boy closer together. There was also some magical reason for the Oaths, somehow the oaths aided the causes of his pater Gaius Tempestus - which why the young lad swore them. The First toad in his mouth and the strange sensation of not being able to willingly break a sworn bargain quickly shaped his behavior - whether he liked it or not.
-*
+* ...
 
  The Fianna na Gréine, Warriors of the Sun : At Áine’s command ride the Fianna na Gréine—her warrior-handmaidens, storm-cloaked and sun-bound, drawn from the oldest stories and fiercest dreams of the Hibernian woods. They are the burning heart of her court, not servants but champions, radiant and terrible in equal measure. Cloaked in storm-dyed leathers and crowned in gold leaf and rowan, each bears a blade that gleams with the heat of high summer and strikes like sudden thunder. They are accompanied by faerie beasts: red-eyed stags that vanish into mist, wolves with sunfire fur, or crows that speak riddles in forgotten tongues. Like Áine herself, they honor wisdom, magic, and balance—appearing at the edge of mortal sight to test magi, hunters, and wanderers who tread too near sacred groves or forgotten ways. Among the learned of the Order of Hermes, they are spoken of in hushed tones—respected emissaries of Faerie law. When the Fianna na Gréine appear, it is not as guests. It is as reckoning—summer’s sword raised in defense of the land, its lore, and its living breath.
-*
+* ...
 
  Childhood Friends : The few survivors of the old Praesis are...
-*
+* ...
+
 
 ***
 
