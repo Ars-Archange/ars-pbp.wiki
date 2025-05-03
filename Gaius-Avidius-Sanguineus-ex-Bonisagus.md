@@ -275,14 +275,14 @@ W.I.P.
 
  Virtues & Flaws : 
  * Intuition (6+ on simple to be "right"... ArM5 Page 44)
- * Keen Vision (See farther and more clearly than most, +3 to all rolls involving sight, not including missile attacks)
- * Compulsion (Steal Shiny iItems)
+ * Keen Vision (See farther and more clearly than most, +3 to all rolls involving sight, not including missile attacks - total bonus +6)
+ * Compulsion (Steal Shiny items)
 
  Qualities : 
  * Crafty
  * Vocal
  * Mimicry
- * Keen Eyesight (+3 to all rolls involving eyesight)
+ * Keen Eyesight (+3 to all rolls involving eyesight - total bonus +6)
  * Accomplished Flyer
 
  Abilities : 
