@@ -138,7 +138,7 @@
 
 ###  Spells
 
-* MuCo(An) - 30 Cloak of Black Feathers (*1 still, Base 20, Sun +2)
+* MuCo(An) 30 - Cloak of Black Feathers (*1 still, Base 20, Sun +2)
 * ReMe 25 - Lunar Aura of Rightful Authority (*1 still, Base 5, Eye +1, Moon +3)
 * ReCo 35 - Leap of Homecoming (*1 still, Base 35)
 * MuAn 15 - Voice of the Bjorner Magus (*1 still, Base 5, +2 Sun)
