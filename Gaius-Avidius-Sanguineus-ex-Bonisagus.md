@@ -111,17 +111,17 @@
 | Intelego |  6 |  | 3 | - | - |
 | Muto |  28 |  | 7 | - | - |
 | Perdo |  0 |  | 0 | - | - |
-| Rego |  17 |  | 70 | - | XP before affinity, 14 + Puissant |
-| Animal |  21 |  | 6 | - | - |
+| Rego |  70 |  | 17 | - | XP before affinity, 14 + Puissant |
+| Animal |  6 |  | 21 | - | - |
 | Aquam |  4 |  | 10 | - | - |
 | Auram |  0 |  | 0 | - | - |
-| Corpus |  12 |  | 52 | - | XP before affinity |
+| Corpus |  52 |  | 12 | - | XP before affinity |
 | Herbam |  0 |  | 0 | - | - |
 | Ignem |  0 |  | 0 | - | - |
-| Imagonem |  6 |  | 21 | - | - |
-| Mentem |  2 |  | 3 | - | - |
-| Terram |  6 |  | 21 | - | - |
-| Vim |  3 |  | 6 | - | - |
+| Imagonem |  21 |  | 6 | - | - |
+| Mentem |  3 |  | 2 | - | - |
+| Terram |  21 |  | 6 | - | - |
+| Vim |  6 |  | 3 | - | - |
 
 
 
