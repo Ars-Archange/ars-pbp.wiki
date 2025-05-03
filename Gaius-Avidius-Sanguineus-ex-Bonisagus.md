@@ -271,8 +271,8 @@ W.I.P.
  Size : -4
 
  Virtues & Flaws : 
- * Intuition 
- * Keen Vision (+? to all rolls involving...)
+ * Intuition (6+ on simple to be "right"... ArM5 Page 44)
+ * Keen Vision (See farther and more clearly than most, +3 to all rolls involving sight, not including missile attacks)
  * Compulsion (Steal Shiny iItems)
 
  Qualities : 
