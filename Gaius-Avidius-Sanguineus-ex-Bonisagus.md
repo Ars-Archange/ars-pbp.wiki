@@ -174,8 +174,9 @@
 * Animal Form Rations of dried / smoked meat, blood sausage, honey, hard boiled eggs, hard cheese, and fine salt - wrapped in bees-waxed rough vellum
 * Medium leather sack, slung under his cloak to the back (usually empty, this is in case he needs a sack or a pillow)
 * Pebble Pouch "Necklace" worn under tunic (see prized possessions below)
-* Folding Beeswax Writing Tablet w/ Bone Stylus (Made of Boiled Leather, Clamshell closing)
+* Folding Beeswax Writing Tablet w/ Bone Stylus (Made of Hard Boiled Leather, Clamshell closing)
 * Skein of Woolen Cordage (longer than the rope, not as strong)
+* Hard Boiled Leather Arrow Quiver with a cap, worn tightly slung  (This is actually a little back pack, he sometimes keeps the copper pot in the bottom then fills it with rations, writing materials, rolled clothes, and other small sundries. .
 
  Casting Requisites Note: All equipment and supplies are currently Animal and Terram, as Gaius at G+6 does not have the casting requisites for Herbam and is on the edge for Aquam (needs  minor dice luck and or a positive aura to shift with liquids). Note that for hydration, the best place for Gaius to currently store water is in his body... so he can leap and drink. 
 
