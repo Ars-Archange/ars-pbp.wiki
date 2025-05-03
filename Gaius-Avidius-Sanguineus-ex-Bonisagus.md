@@ -1,5 +1,7 @@
 ### Gaius the Crimson (Gaius Avidius Sanguineus) ex Bonisagus
 
+![Gaius S ex Bonisagus Painting](https://github.com/user-attachments/assets/8ca9e9d0-790f-4bc1-8ad4-cba199f99352)
+
  Concept: Knightly Bonisagus, Semi-Secret Alchemist 
 
  Description: A knightly, emerald eyed, raven haired, Romanesque warrior - fashionable in fine clothing worn over full chain with longsword, short sword, and buckler.
