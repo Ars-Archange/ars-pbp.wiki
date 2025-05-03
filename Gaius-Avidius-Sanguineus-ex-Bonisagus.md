@@ -258,6 +258,18 @@ In both her harsh and her motherly aspects, Queen Aine has taken oaths from Gaiu
 
 ###  Raven Form
 
+ Characteristics : Int +3, Per +0, Com +0, Pre +1, Sta +0, Str +0, Dex +0, Qik +0
+
+ Size : 
+
+ Virtues & Flaws : 
+
+ Qualities :
+
+ Abilities : 
+
+
+
 W.I.P.
 
 
