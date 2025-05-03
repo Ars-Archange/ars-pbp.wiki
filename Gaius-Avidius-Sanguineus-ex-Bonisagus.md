@@ -4,7 +4,7 @@
 
  Concept: Knightly Bonisagus, Semi-Secret Alchemist 
 
- Description: A knightly, emerald eyed, raven haired, Romanesque warrior - fashionable in fine clothing worn over full chain with longsword, short sword, and buckler.
+ Description: A knightly, emerald eyed, raven haired, Romanesque warrior - fashionable in fine clothing worn over full chain with longsword, short sword, dagger, and buckler. Depending on where he is, symbols of the order are openly displayed - but usually he cold be taken for a knight or rich young noble. 
 
  Characteristics : Int +3, Per +0, Com +0, Pre +1, Sta +0, Str +0, Dex +0, Qik +0
 
