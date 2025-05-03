@@ -327,4 +327,13 @@ W.I.P.
 
 W.I.P.
 
+***
+
+
+### Vis Economy
+
+Gaius is decidedly non-Hibernian when it comes to stockpiling vis: he maintains secret stores. This is not being wasteful, or greedy, in his opinion it is simply a matter that his future research will likely be vis intensive. 
+
+W.I.P.
+
 
