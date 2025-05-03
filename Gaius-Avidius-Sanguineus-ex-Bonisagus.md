@@ -143,7 +143,7 @@
 
  ReCo 15 - Diameter of the Dangling Puppet (Base 4, Voice +2, Dia. +1)
 
- MuCo 15 - Touch of Physical Transformation (Base 3  Utterly change appearance +1 Touch +2 Sun +1 Extra effect also utterly change size within human range)
+ MuCo 15 - Touch of Physical Transformation (Base 3, Utterly change appearance, +1 Touch, +2 Sun, +1 Extra effect also utterly change size within human range)
 
 
 ***
@@ -151,11 +151,54 @@
 
 ### Equipment
 
+ Quality Woolen Tabard, high quality knit & pattern makes him look Handsome / Dashing - Available +? Charm
+
+ Appropriate Attire Spell +1 Charm
+
+ Persona Aura of Romantic Presence +3 Charm
+ 
+ "Knightly" Woolen & Leather Clothing in dark green and dark browns
+
+ Leather belt & Pouches
+
+ Full suit Chainmail
+
+ Metal Buckler Shield (worn on arm or hip, not usually carried in hand)
+
+ Soft-Leather cloak with deep cowl (academic style, for carrying things when it's not raining - reversible crimson  / forest green)
+
+ Woolen 3/4 under-cloak (worn in cool or cold seasons)
+
+ Woolen leggings (doubled up in cold seasons)
+
+ Hidden change purse (under tunic at a high belt level)
+
+ Good Boots, extra woolen socks
+
+ "Knightly" hat over a small pate-cap helmet, hat has a nice feather and ties on over the helmet chin strap if desired (he will instinctively do this 
+ in high wind or the like
+
+ Obvious (exterior) change purse (only a bit of small coin kept there)
+
+ Long sword, short sword, "eating" dagger (actually useful as a standard dagger), scribal knife
+
+ Small copper cooking pot (hooked on belt, this is like a large camping cup)
+
+ Leather wine skin (slung, usually full of good wine or mead)
+
+ Rations of dried meat, honey, hard cheese, and fine salt - wrapped in bees-waxed rough vellum
+
+ Medium leather sack, slung under his cloak to the back (usually empty, this is in case he needs a sack)
+
+ Folding  Beeswax Writing Tablet w/ Bone Stylus (Made of Boiled Leather, Clamshell closing)
+
 
 ***
 
 
 ###  Advancement log
+
+ Gauntlet + 6 years is 1206, Advancement in game starts 1207 
 
 
 
