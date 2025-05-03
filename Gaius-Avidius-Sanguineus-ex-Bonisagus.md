@@ -265,7 +265,7 @@ In both her harsh and her motherly aspects, Queen Aine has taken oaths from Gaiu
  Virtues & Flaws : 
  * Intuition 
  * Keen Vision
- * Compulsion (steal shiny items)
+ * Compulsion (Steal Shiny iItems)
 
  Qualities : 
  * Crafty
@@ -276,7 +276,7 @@ In both her harsh and her motherly aspects, Queen Aine has taken oaths from Gaiu
 
  Abilities : 
  * Awareness 4 (Food)
- * Athletics 5 (Flying), 
+ * Athletics 5 (Flying)
  * Music 3 (Human Whistles)
  * Brawl 2 (Dodge)
  * Survival 3 (Countryside)
