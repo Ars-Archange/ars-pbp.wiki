@@ -92,7 +92,7 @@
 | Finesse | Terram | 5 | - | 1 | - | - |
 | Folk Ken | The Opposite Sex | 5 | - | 1 | - | - |
 | Leadership | Intimidation | 5 | - | 1 | - | - |
-| Living Language: Irish Gaelic | Poetry | native |  | 5 | - | - |
+| Living Language: Irish Gaelic | Poetry | Native |  | 5 | - | - |
 | Magic Lore | Hedge Magic | 5 | - | 1 | - | - |
 | Magic Theory | Inventing Spells | 20 | - | 5 | - | - |
 | Org Lore: Diedne Cult | Members | 5 | - | 1 | - | - |
