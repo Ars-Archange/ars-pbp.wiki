@@ -149,7 +149,7 @@
 ***
 
 
-### Equipment
+### Standard Equipment
 
  Quality Woolen Tabard, high quality knit & pattern makes him look Handsome / Dashing - Available +? Charm
 
@@ -186,11 +186,20 @@
 
  Leather wine skin (slung, usually full of good wine or mead)
 
- Rations of dried meat, honey, hard cheese, and fine salt - wrapped in bees-waxed rough vellum
+ Animal Form Rations of dried meat, honey, hard boiled eggs, hard cheese, and fine salt - wrapped in bees-waxed rough vellum
 
  Medium leather sack, slung under his cloak to the back (usually empty, this is in case he needs a sack)
 
+ Pebble Pouch "Necklace" worn under tunic
+
  Folding  Beeswax Writing Tablet w/ Bone Stylus (Made of Boiled Leather, Clamshell closing)
+
+
+***
+
+###  Prized Possessions
+
+
 
 
 ***
