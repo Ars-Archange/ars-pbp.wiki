@@ -116,11 +116,12 @@
 | Aquam |  4 |  | 10 | - | - |
 | Auram |  0 |  | 0 | - | - |
 | Corpus |  12 |  | 52 | - | XP before affinity |
-| Herbam |  15 |  | 5 | - | - |
-| Ignem |  15 |  | 5 | - | - |
-| Imagonem |  15 |  | 5 | - | - |
-| Mentem |  15 |  | 5 | - | - |
-| Terram |  15 |  | 5 | - | - |
+| Herbam |  0 |  | 0 | - | - |
+| Ignem |  0 |  | 0 | - | - |
+| Imagonem |  6 |  | 21 | - | - |
+| Mentem |  2 |  | 3 | - | - |
+| Terram |  6 |  | 21 | - | - |
+| Vim |  3 |  | 6 | - | - |
 
 
 
@@ -188,9 +189,9 @@
 
  Animal Form Rations of dried / smoked meat, blood sausage, honey, hard boiled eggs, hard cheese, and fine salt - wrapped in bees-waxed rough vellum
 
- Medium leather sack, slung under his cloak to the back (usually empty, this is in case he needs a sack)
+ Medium leather sack, slung under his cloak to the back (usually empty, this is in case he needs a sack or a pillow)
 
- Pebble Pouch "Necklace" worn under tunic
+ Pebble Pouch "Necklace" worn under tunic (see prized possessions below)
 
  Folding Beeswax Writing Tablet w/ Bone Stylus (Made of Boiled Leather, Clamshell closing)
 
