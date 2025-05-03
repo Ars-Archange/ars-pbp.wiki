@@ -72,13 +72,17 @@
 | Latin | Hermetic | 50 | - | 4 | - | - |
 | X | X | 5 | - | 1 | - | - |
 | Parma Magica | Mentem | 15 | - | 2 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
+| Area Lore: Hibernia Tribunal | Covenants | 5 | - | 1 | - | - |
+| Area Lore: Iberia Tribunal | Population Centers | 5 | - | 1 | - | - |
+| Area Lore: Normandy Tribunal | Covenants | 5 | - | 1 | - | - |
+| Area Lore: Provencal Tribunal | Covenants | 5 | - | 1 | - | - |
+| Area Lore: Rhine Tribunal | Covenants | 5 | - | 1 | - | - |
+| Artes Liberales | Rituals | 5 | - | 1 | - | - |
+| Athletics | Running | 5 | - | 1 | - | - |
+| Awareness | Searching | 5 | - | 1 | - | - |
+| Brawl | Dagger | 5 | - | 1 | - | - |
+| Charm | The Opposite Sex | 5 | - | 1 | - | - |
+| Concentration | Spells | 5 | - | 1 | - | - |
 | X | X | 5 | - | 1 | - | - |
 | X | X | 5 | - | 1 | - | - |
 | X | X | 5 | - | 1 | - | - |
