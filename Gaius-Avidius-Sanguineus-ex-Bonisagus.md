@@ -129,15 +129,15 @@
 
 ###  Spells
 
- MuCo(An) - 30 Cloak of Black Feathers *1 (still) (Base 20, Sun +2)
+ MuCo(An) - 30 Cloak of Black Feathers (*1 still, Base 20, Sun +2)
 
- ReMe 25 - Lunar Aura of Rightful Authority *1 (still) (Base 5, Eye +1, Moon +3)
+ ReMe 25 - Lunar Aura of Rightful Authority (*1 still, Base 5, Eye +1, Moon +3)
 
- ReCo 35 - Leap of Homecoming *1 (still) (Base 35)
+ ReCo 35 - Leap of Homecoming (*1 still, Base 35)
 
- MuAn 15 - Voice of the Bjorner Magus *1 (still) (Base 5, +2 Sun)
+ MuAn 15 - Voice of the Bjorner Magus (*1 still, Base 5, +2 Sun)
 
- CrMe 15 - The Welcome Stranger *1 (still) (Base 10 , Eye +1, See ArM5 Page 76 for Gift Reactions)
+ CrMe 15 - The Welcome Stranger (*1 still, Base 10 , Eye +1, See ArM5 Page 76 for Gift Reactions)
 
  ReCo 5 - Wizard's Diameter of the Feathery Body (Base 4, Dia. +1)
 
