@@ -45,7 +45,7 @@
 * Affinity Magic Theory (+1)
 * Affinity Rego (+1)
 * Faerie Background (+0) Faerie & Magical Warping 5 of 8 pts pre-gauntlet, Sympathies: Blades (Tools & Weapons) +2, Ice & Snow -2
-* Inoffensive to Faeries (+1) HoH: MC Page 86, Includes those associated with faerie via virtues or flaws
+* Inoffensive to Faeries (+1) HoH: MC Page 86, Includes those associated with faerie via virtues or flaws... his Pater knew Gaius had the silver gift. 
 * Mythic Blood (+3) Gaius Avidius Cassius, Mystic General of Ancient Rome
 * Mythic Blood Feat (+0) PeTe 30 Hauberk of Sublime Lightness
 * Mythic Blood Minor Magical Focus (+0) Self Transformation
