@@ -11,6 +11,7 @@ Other members:
 + [[Dante Caesar of Merineta|dante_sheet]], a Rego & Finesse specialist
 + [[Lucas ex Jerbiton]], a visionary Troubadour with Performance Magic
 + [[Iaculatrix ex Criamon|Iaculatrix sheet]], a half-mad Criamon, twisted by the magic of two houses
++ [[Savaric ex Tytalus]], an elementalist
 
 Unfinished and retired
 + [[Sylvain of Merinita|Sylvain]] (Forest Lore)
@@ -18,6 +19,5 @@ Unfinished and retired
 + [[Hypatia of Tytalus|Hypatia-of-Tytalus]], a maga of many faces
 + [[Lacerta of Bjornaer|NPC-lacerta]], Princeps of the covenant, Death spring 1205
 + [[Rapax ex Miscellanea|rapax_sheet]], a shape-shifting wild magus
-+ [[Savaric ex Tytalus]], an elementalist
 
 [[Template|template]] for mages. Usable for Companions and Grogs too...
