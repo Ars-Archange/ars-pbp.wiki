@@ -160,7 +160,7 @@
 * Leather belt & Pouches
 * Full suit Chainmail
 * Metal Buckler Shield (worn on arm or hip, not usually carried in hand)
-* Soft-Leather cloak with deep cowl (academic style, for carrying things when it's not raining - reversible crimson  / forest green)
+* Soft-Leather cloak with deep cowl, lined with raven feathers (academic style, for carrying things when it's not raining - reversible raven feather black / forest green)
 * Woolen 3/4 under-cloak (worn in cool or cold seasons)
 * Woolen leggings (doubled up in cold seasons)
 * Hidden change purse (under tunic at a high belt level)
