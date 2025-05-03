@@ -1,8 +1,8 @@
 ### Gaius the Crimson (Gaius Avidius Sanguineus) ex Bonisagus
 
- Concept: Knightly Bonisagus, Secret Alchemist 
+ Concept: Knightly Bonisagus, Semi-Secret Alchemist 
 
- Description: A knightly, green eyed, black haired, Romanesque warrior - fashionable in fine clothing worn over full chain with longsword, short sword, and buckler.
+ Description: A knightly, emerald eyed, raven haired, Romanesque warrior - fashionable in fine clothing worn over full chain with longsword, short sword, and buckler.
 
  Characteristics : Int +3, Per +0, Com +0, Pre +1, Sta +0, Str +0, Dex +0, Qik +0
 
@@ -68,8 +68,6 @@
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
-| Irish Gaelic | Poetry | native |  | 5 | - | - |
-| Latin | Hermetic | 50 | - | 4 | - | - |
 | X | X | 5 | - | 1 | - | - |
 | Parma Magica | Mentem | 15 | - | 2 | - | - |
 | Area Lore: Hibernia Tribunal | Covenants | 5 | - | 1 | - | - |
@@ -83,12 +81,14 @@
 | Brawl | Dagger | 5 | - | 1 | - | - |
 | Charm | The Opposite Sex | 5 | - | 1 | - | - |
 | Concentration | Spells | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
+| Dead Language: Latin | Hermetic | 50 | - | 4 | - | - |
+| Faerie Lore | Faerie Courts | 5 | - | 1 | - | - |
+| Finesse | Terram | 5 | - | 1 | - | - |
+| Folk Ken | The Opposite Sex | 5 | - | 1 | - | - |
+| Leadership | Intimidation | 5 | - | 1 | - | - |
+| Living Language: Irish Gaelic | Poetry | native |  | 5 | - | - |
+| Magic Lore | X | 5 | - | 1 | - | - |
+| Magic Theory | X | 20 | - | 5 | - | - |
 | X | X | 5 | - | 1 | - | - |
 | X | X | 5 | - | 1 | - | - |
 | X | X | 5 | - | 1 | - | - |
