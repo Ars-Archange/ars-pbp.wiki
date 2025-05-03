@@ -185,7 +185,7 @@
 
  Small copper cooking pot (hooked on belt, this is like a large camping cup)
 
- Leather wine skin (slung, usually full of good wine or mead)
+ Leather wine skin (slung, usually full of honey in G+6 since casting requisites for aquam are on the edge)
 
  Animal Form Rations of dried / smoked meat, blood sausage, honey, hard boiled eggs, hard cheese, and fine salt - wrapped in bees-waxed rough vellum
 
@@ -196,6 +196,8 @@
  Folding Beeswax Writing Tablet w/ Bone Stylus (Made of Boiled Leather, Clamshell closing)
 
  Skein of Woolen Cordage (longer than the rope, not as strong)
+
+ Casting Requisites Note: All equipment and supplies are currently Animal and Terram, as Gaius at G+6 does not have the casting requisites for Herbam and is on the edge for Aquam (needs  minor dice luck and or a positive aura to shift with liquids). Note that for hydration, the best place for Gaius to currently store water is in his body... so he can leap and drink. 
 
 
 ***
