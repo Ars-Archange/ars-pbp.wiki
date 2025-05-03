@@ -298,6 +298,8 @@ W.I.P.
  * Injury Penalties: -1 (1), -3 (2), -5 (3), Incapacitated (4), Dead (5+)
 
 
+MuAn ?? Beast of Outlandish Size applied to the Corvus form...
+
 W.I.P.
 
 
