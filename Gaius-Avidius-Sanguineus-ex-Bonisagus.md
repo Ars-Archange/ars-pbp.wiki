@@ -69,7 +69,6 @@
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
 | X | X | 5 | - | 1 | - | - |
-| Parma Magica | Mentem | 15 | - | 2 | - | - |
 | Area Lore: Hibernia Tribunal | Covenants | 5 | - | 1 | - | - |
 | Area Lore: Iberia Tribunal | Population Centers | 5 | - | 1 | - | - |
 | Area Lore: Normandy Tribunal | Covenants | 5 | - | 1 | - | - |
@@ -87,12 +86,19 @@
 | Folk Ken | The Opposite Sex | 5 | - | 1 | - | - |
 | Leadership | Intimidation | 5 | - | 1 | - | - |
 | Living Language: Irish Gaelic | Poetry | native |  | 5 | - | - |
-| Magic Lore | X | 5 | - | 1 | - | - |
-| Magic Theory | X | 20 | - | 5 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
-| X | X | 5 | - | 1 | - | - |
+| Magic Lore | Hedge Magic | 5 | - | 1 | - | - |
+| Magic Theory | Inventing Spells | 20 | - | 5 | - | - |
+| Org Lore: Diedne Cult | Members | 5 | - | 1 | - | - |
+| Org Lore:  OoH | Magi | 5 | - | 1 | - | - |
+| Org Lore: OotGC Cult | Members | 5 | - | 1 | - | - |
+| Parma Magica | Mentem | 15 | - | 2 | - | - |
+| Single Weapon | Swords | 5 | - | 1 | - | - |
+| Second Sight | Regios | 0 | - | 1 | - | - |
+| Spell Mastery: MuCo(An) 30 - Cloak of Black Feathers | Still | 5 | - | 1 | - | - |
+| Spell Mastery: ReCo 35 - Leap of Homecoming | Still | 5 | - | 1 | - | - |
+| Spell Mastery: Lunar Aura of Rightful Authority | Still | 5 | - | 1 | - | - |
+| Spell Mastery: CrMe 15 - The Welcome Stranger | Still | 5 | - | 1 | - | - |
+| Spell Mastery: MuAn 15 - Voice of the Bjorner Magus | Still | 5 | - | 1 | - | - |
 | X | X | 5 | - | 1 | - | - |
 
 ***
