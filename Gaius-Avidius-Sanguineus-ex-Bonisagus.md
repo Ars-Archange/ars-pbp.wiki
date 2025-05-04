@@ -253,10 +253,7 @@ In both her harsh and her motherly aspects, Queen Aine has taken oaths from Gaiu
 * ...
 
 
-Gaius Alatar and Gaius Pallando : 
-
-
-
+Gaius Alatar and Gaius Pallando : Though there was not enough time for Gaius the Crimson to meet let alone know all of his Cassius relatives, he knows the other two Binisagus (Diedne) magi in his extended famuly. They are decades older than him and live in the Levant, travelling even farther east than that, so he has not seen them aince his guantlet feast. They are both inclined to secrecy, but have coerresponded with Gaius the Crimaon via Redcap mail. 
 * ...
 
  Childhood Friends : The few survivors of the old Praesis are...
