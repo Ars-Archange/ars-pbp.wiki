@@ -10,7 +10,7 @@
 
  Personality Traits : Brave +3, Organized +3, Loyal +3, Scamp -1, Vain -1
 
- Age : 28  (Apparent Age 28) 
+ Age : 28  (Apparent Age 25) 
 
  Born : 1179
   
@@ -20,7 +20,7 @@
 
  Confidence : 1 (3)  
 
- Warping : 1 (3) of the 8 pts 3 are Faerie warping
+ Warping : 1 (3) of the 8 pts in 1206, 3 are Faerie warping
 
  Faerie Rank : 0
 
