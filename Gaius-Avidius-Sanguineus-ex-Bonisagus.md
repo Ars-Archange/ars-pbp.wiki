@@ -334,6 +334,8 @@ W.I.P.
 
 ### Familiar
 
+Though he has not yet searched for a familiar extensively, Gaius knows that this being must be intelligent and aligned with his goals of discovery. Gaius loves flying, so it should be a bird. Gaius is a Rego Corpus specialist so there must be resonance there - perhaps associated with nobles as the nobility regulates people. 
+
 W.I.P.
 
 
@@ -342,6 +344,8 @@ W.I.P.
 
 
 ### Talisman (Sacrificial)
+
+Gaius was almost initiated into the "Inscription on the Soul" method of turning mind and body into a talisman before the great work of immortality, but his Pater went into twilight before that. One certain thing Gaius does know is he needs to make a sacrificial talisman in preparation for that initiation and others. 
 
 W.I.P.
 
