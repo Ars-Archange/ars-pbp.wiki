@@ -96,7 +96,7 @@
 | Leadership | Intimidation | 5 | - | 1 | - | - |
 | Living Language: Irish Gaelic | Poetry | Native |  | 5 | - | - |
 | Magic Lore | Hedge Magic | 5 | - | 1 | - | - |
-| Magic Theory | Inventing Spells | 20 | - | 5 | - | - |
+| Magic Theory | Inventing Spells | 20 | - | 3+2 | - | - |
 | Org Lore: Diedne Cult | Members | 5 | - | 1 | - | - |
 | Org Lore:  OoH | Magi | 5 | - | 1 | - | - |
 | Org Lore: OotGC Cult | Members | 5 | - | 1 | - | - |
@@ -121,7 +121,7 @@
 | Intelego |  6 |  | 3 | - | - |
 | Muto |  28 |  | 7 | - | - |
 | Perdo |  0 |  | 0 | - | - |
-| Rego |  70 |  | 17 | - | XP before affinity, 14 + Puissant |
+| Rego |  70 |  | 14+3 | - | XP before affinity, 14 + Puissant |
 | Animal |  21 |  | 6 | - | - |
 | Aquam |  10 |  | 4 | - | - |
 | Auram |  0 |  | 0 | - | - |
