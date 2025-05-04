@@ -9,6 +9,7 @@ Other members:
 + [[Bartomeus ex Bonisagus|bartomeus sheet]], a Bonisagus Archaeologist Seeker
 + [[Crataegus of Bjornaer]], a magus of Oak and Mind
 + [[Dante Caesar of Merineta|dante_sheet]], a Rego & Finesse specialist
+* [[Gaius the Crimson ex Bonisagus|Gaius Avidius Sanguineus ex Bonisagus]], a Knightly, semi-secret Alchemist 
 + [[Lucas ex Jerbiton]], a visionary Troubadour with Performance Magic
 + [[Iaculatrix ex Criamon|Iaculatrix sheet]], a half-mad Criamon, twisted by the magic of two houses
 + [[Savaric ex Tytalus]], an elementalist
