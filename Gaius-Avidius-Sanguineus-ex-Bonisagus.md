@@ -252,6 +252,13 @@ In both her harsh and her motherly aspects, Queen Aine has taken oaths from Gaiu
  The Fianna na Gréine, Warriors of the Sun : At Áine’s command ride the Fianna na Gréine—her warrior-handmaidens, storm-cloaked and sun-bound, drawn from the oldest stories and fiercest dreams of the Hibernian woods. They are the burning heart of her court, not servants but champions, radiant and terrible in equal measure. Cloaked in storm-dyed leathers and crowned in gold leaf and rowan, each bears a blade that gleams with the heat of high summer and strikes like sudden thunder. They are accompanied by faerie beasts: red-eyed stags that vanish into mist, wolves with sunfire fur, or crows that speak riddles in forgotten tongues. Like Áine herself, they honor wisdom, magic, and balance—appearing at the edge of mortal sight to test magi, hunters, and wanderers who tread too near sacred groves or forgotten ways. Among the learned of the Order of Hermes, they are spoken of in hushed tones—respected emissaries of Faerie law. When the Fianna na Gréine appear, it is not as guests. It is as reckoning—summer’s sword raised in defense of the land, its lore, and its living breath.
 * ...
 
+
+Gaius Alatar and Gaius Pallando : 
+
+
+
+* ...
+
  Childhood Friends : The few survivors of the old Praesis are...
 * ...
 
