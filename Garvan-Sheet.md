@@ -97,19 +97,19 @@ Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 Total |   |   | 423 | 370 | 0 |  
 General Abilities |   |   |   |   |   |  
 Area Lore (Occitan) | Montpelier | 2 | 15 | 15 |   |  
-Area Lore (Local Area) | Local Forest | 2 | 19 | 15 | 4 |  
+Area Lore (Local Area) | Local Forest | 2 | 27 | 15 | 4 |  
 Athletics | Jumping | 3 | 30 | 30 |   |  
 Awareness | At Night | 4+2 | 50 | 50 |   |  
-Brawl | Claws | 4 | 50 | 30 | 20 |  
+Brawl | Claws | 4 | 72 | 30 | 20 |  
 Guile | Bragging | 2 | 15 | 15 |   |  
-Hunt | Mice | 4 | 55 | 50 | 5 |   |  
+Hunt | Mice | 4 | 75 | 50 | 5 |   |  
 Leadership | Intimidation | 4 | 50 | 50 |   |  
-Stealth | Stalking | 4 | 58 | 50 | 8 |
+Stealth | Stalking | 4 | 65 | 50 | 8 |
   |   |   |   |   |   |  
 Arcane   Abilities |   |   |   |   |   |  
 Faerie Lore |   |   | 0 |   |   |  
 Magic Lore |   |   | 0 |   |   |  
-Magic Theory |   |   | 0 |   |   |  
+Magic Theory |   | 4  | 65 |   |   |  
 Finesse | Terram | 1 | 5 | 5 |   |  
 Penetration | Mentem | 2 | 15 | 15 |   |  
   |   |   |   |   |   |  
@@ -118,7 +118,7 @@ Artes Liberales | Reading | 1 | 11 | 0 | 11 |  |
   |   |   |   |   |   |  
 Supernatural Abilities |   |   |   |   |   |  
 Premonitions | Woodlands | 2 | 15 | 15 |   |  
-Second Sight | Ghosts | 4 | 51 | 30 | 21 |  
+Second Sight | Ghosts | 4 | 53 | 30 | 21 |  
   |   |   |   |   |   |  
 Languages |   |   |   |   |   |  
 Living Language: Occitan | Gascon | 5 |   |   |   | Fam. Bond
