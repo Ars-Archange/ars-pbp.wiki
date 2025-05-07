@@ -10,7 +10,7 @@ While she got older the connection to Saint John the Baptist as Damona also is c
 
 **Personality Traits :** Calm 3, Gentle 2, Kind 1
 
-Age : 26
+Age : 27
 
 Born :  1179
 
@@ -50,20 +50,20 @@ Confidence : 1 (3)
 |---|---|---|---|---|---|---|
 |Language Occitan | Provençal | free | - | 5 | - | - |
 | Latin | Read | 50 | - | 4 | - | - |
-| Gaelic | Read | 43 | - | 3 | - | - |
+| Gaelic | Read | 51 | - | 4 | - | - |
 | Artes Liberales | Latin, Ogham | 15 | - | 2 | - | - |
 | Charm | opposite gender | 15 | - | 2 | - | - |
 | Folk Ken | believer of Druid religion | 15 | - | 2 | - | - |
 | Guile | sustained lies | 15 | - | 2 | - | - |  
 | Magic Lore | Spirit Powers | 52 | - | 4 + 2 | - | - |  
 | Cult of Diedne | Rituals | 52 | - | 4 | - | - |  
-| Profession chamberlain | etiquette | 15 | - | 2 | - | - |  
+| Profession chamberlain | etiquette | 17 | - | 2 | - | - |  
 | Leadership | Religious | 15 | - | 2 | - | - |
 | Medicine | Influenza | 30 | - | 3 | - | - |
 | Civil and Canon Law | heretic | 22 | - | 2 | - | - |
 | Chirurgie | Birth | 30 | - | 3 | - | - |
 | Concentration | Powers | 15 | - | 2 | - | - |
-| Teaching | small group (3-6) | 34 | - | 3 | - | - |
+| Teaching | small group (3-6) | 40 | - | 3 | - | - |
 | Riding | horse | 5 | - | 1 | - | - |
 | Survival | River | 5 | - | 1 | - | - |
 | Hermetic Order | history | 5 | - | 1 | - | - |
@@ -90,4 +90,10 @@ Damona's power: Purifying water on a river, making it grow more fish and any Aq 
 |1205/3 |Religious Service +2 Cult of Diedne |
 |1205/4 |Traité de droit avancé +11 exp max 5 to Civil and Canon Law |
 |---|---|
-|1206/1 |Teaching Children Latin and Artes Liberals +2 Teaching 
+|1206/1 |Teaching Children Latin and Artes Liberals +2 Teaching |
+|1206/2 |Teaching Apprentice 2 Teaching|
+|1206/3 |Profession chamberlain 2 exp|
+|1206/4 |Practice Gaelic with Dramona 8 exp|
+|---|---|
+|1207/1 |Teaching Children +2 Teaching |
+|1207/2 |Teaching Apprentice Adventure exp ??? |
