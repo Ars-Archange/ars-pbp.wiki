@@ -63,8 +63,8 @@
 * Cabal Legacy (-1) Order of the Green Cockerel - OotGC (Minor, Story, Page 20 TMRE
 * Dark Secret (0) free major flaw
 * Pagan (0) polytheist with the dominion having an edge due to magic theory limits, saga, able to conceal belief
-* Greater Malediction (-3) Bound by Bargains (Cradle & Cres. Page 35, 63, Major Supernatural, Trifold Sacred Oaths - Honor
-* Greater Malediction (-3) A toad appears in the mouth every time a lie is knowingly told. Sundered Eagle, Page 48, Major Supernatural Trifold Sacred Oaths - Honesty
+* Greater Malediction (-3) Kmowimgly Bound by Bargains (Cradle & Cres. Page 35, 63, Major Supernatural, Note that he can unkmowingly break a bargain, as any other form of this is beyond his control and would be a logically flawed oath - Trifold Sacred Oaths - Honor
+* Greater Malediction (-3) A toad appears in the mouth every time he knowingly speaks a lie. Sundered Eagle, Page 48, Major Supernatural Trifold Sacred Oaths - Honesty
 * Faerie Upbringing (-1) Dragged from faerie court to faerie court across Hibernia, Normandy, and Provencal - and even minded by faerie nursemaids in his Pater's quarters as a lad. 
 * Busybody (-1) Minor Personality
 * Incompatible Arts (-1) PeAu - Trifold Sacred Oaths - Peace of Storms - Minor Hermetic
