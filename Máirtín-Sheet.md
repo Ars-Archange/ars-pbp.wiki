@@ -78,7 +78,20 @@ Confidence : 1 (3)
 | Vim       | 3        |         | 2     |     |         |
 
 ### Spells
-
+| Known Spells                       | Level | Arts     | Casting Total | Notes                                                            |
+| ---------------------------------- | ----- | -------- | ------------- | ---------------------------------------------------------------- |
+| Told Story                         | 15    | CrIm     |               | Modified from Told Story (Magi of Hermes 124) to be Touch Range. |
+| Aura of the Simple Bard            | 15    | MuIm     |               | Magi of Hermes 125                                               |
+| Bridge of Gnomes                   | 15    | CrAu     |               | Magi of Hermes 122                                               |
+| Soothe the Ferocious Beast         | 5     | ReAn     |               | Definitive Edition 323                                           |
+|                                    | 50    |          |               |                                                                  |
+| Bind Wound                         | 10    | CrCo     |               | DEfinitive Edition 336                                           |
+| Eyes of the Cat                    | 5     | CrCo(An) |               | DE 338                                                           |
+| Preternatural Growth and Shrinking | 15    | CrCo     |               | DE 338                                                           |
+| Rise of the Feathery Body          | 10    | CrCo     |               | DE 342                                                           |
+|                                    | 90    |          |               |                                                                  |
+| Wizard's Sidestep                  | 10    | ReIm     |               | DE 356                                                           |
+|                                    |       |          |               |                                                                  |
 
 ### Equipment
 
