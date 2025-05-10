@@ -84,14 +84,12 @@ Confidence : 1 (3)
 | Aura of the Simple Bard            | 15    | MuIm     |               | Magi of Hermes 125                                               |
 | Bridge of Gnomes                   | 15    | CrAu     |               | Magi of Hermes 122                                               |
 | Soothe the Ferocious Beast         | 5     | ReAn     |               | Definitive Edition 323                                           |
-|                                    | 50    |          |               |                                                                  |
 | Bind Wound                         | 10    | CrCo     |               | DEfinitive Edition 336                                           |
 | Eyes of the Cat                    | 5     | CrCo(An) |               | DE 338                                                           |
 | Preternatural Growth and Shrinking | 15    | CrCo     |               | DE 338                                                           |
 | Rise of the Feathery Body          | 10    | CrCo     |               | DE 342                                                           |
-|                                    | 90    |          |               |                                                                  |
-| Wizard's Sidestep                  | 10    | ReIm     |               | DE 356                                                           |
-|                                    |       |          |               |                                                                  |
+| Color Explosion                    | 15    | ReIm     |               | Magi of Hermes  125                                              |
+| Wizard's Leap                      | 15    | ReCo     |               | HOH Societas 36                                                  |
 
 ### Equipment
 
