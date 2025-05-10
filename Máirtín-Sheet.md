@@ -1,4 +1,4 @@
-### Máirtín
+### Máirtín of Jerbiton
 
 Characteristics : Int +2, Per +1, Com +3, Pre +3 Sta +2, Str -3, Dex +0, Qik -3
 
