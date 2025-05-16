@@ -194,11 +194,12 @@ An asterisk * above denotes spell mastery, with level and specialties listed.
 
  Pebble Necklace Arcane Connections : (see above) for the following locations, refreshed monthly:
 * Dublin (Secluded Fresh Spring, half-day walk from the city)
-* Belfast (In a copse of trees five minutfrom the Giant's Ring henge)
-* Vigil (A small well in the forest outside the covenant Ageis)
-* Paris (A quiet orchard a few hours walk from the city proper0
+* Belfast (In a copse of trees five minute from the Giant's Ring henge)
+* Vigil (A small well in the forest outside the covenant Aegis)
+* Paris (A quiet orchard a few hours walk from the city proper)
 * Oxford (A secluded, fresh forest stream a half day's travel from the covenant)
-* Cologne (A copse of woods near a small fresh brook, a few hours travel from the city proper)
+* Cologne (A copse of woods near a small fresh brook, a few hours travel from the city proper, two days flight from Durenmar)
+* Elk's Run (Woods with a fresh stream an hours walk from the village)
  
 Gaius has two sets of pebbles, one worn and one stored.
 
