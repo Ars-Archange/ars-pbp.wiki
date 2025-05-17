@@ -199,12 +199,17 @@ An asterisk * above denotes spell mastery, with level and specialties listed.
 * Paris (A quiet orchard a few hours walk from the city proper)
 * Oxford (A secluded, fresh forest stream a half day's travel from the covenant)
 * Cologne (A copse of woods near a small fresh brook, a few hours travel from the city proper, two days flight from Durenmar)
+* Chip of an old decorative cut stone from his room in Dublin (equivalent to a pebble).
 * Elk's Run (Woods with a fresh stream an hours walk from the village)
  
 Gaius has two sets of pebbles, one worn and one stored.
 
+AN hour's walk is approximately 4 miles (4 mph given easy terrain such as a light forest or fields), and a raven in average weather can easily fly 25 mph is 9.6 minutes - approximately 10 min). 
+
 
  Dublin Wardrobe : What survives of his sartorial splendor was moved via many leaps of homecoming to the "Attic Tenement" in Dublin well before the fall of the old covenant because he often likes to go for a tour around Dublin town in his best attire. The small, one room attic accommodation he rents there is above the home of an apothecary, which is above the apothecaries shop at ground level. He knows Conlae the Apothecary quite well and usually accesses the room via the small dormer window.  Conlae is aware that Gaius is a powerful wizard or "druid", but not specifically knowledgeable about the order. Gaius and the family get along fairly well due to time spent and many applications of CrMe 15 - The Welcome Stranger. Beyond sturdy yet comfortable furniture, a stock of dry rations, and the clothing,  there is little in the small room. 
+
+ Old Decorative Cut Stone : taken from a fence or old wall and moved into his room at Conlae's place, Gaius uses chips off this large stone (able to barely be lifted by an unseen servant) to take chips off of for arcane connections. This is equivalent to a pebble, and is a part from the whole so points to the large, mostly sedentary, stone). 
 
  Armor : Chainmail - full suit, Buckler
  
