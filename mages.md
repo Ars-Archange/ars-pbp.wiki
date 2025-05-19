@@ -13,6 +13,7 @@ Other members:
 + [[Lucas ex Jerbiton]], a visionary Troubadour with Performance Magic
 + [[Iaculatrix ex Criamon|Iaculatrix sheet]], a half-mad Criamon, twisted by the magic of two houses
 + [[Savaric ex Tytalus]], an elementalist
++ [[Máirtín|Máirtín-Sheet]], a Hermetic Bard native to Ireland.
 
 Unfinished and retired
 + [[Sylvain of Merinita|Sylvain]] (Forest Lore)
