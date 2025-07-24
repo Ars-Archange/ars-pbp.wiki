@@ -57,7 +57,7 @@
 |---|---|---|---|---|---|---|
 | Magic Theory | Inventing Spells | 50 | 0 | 4+2 | 50 | Puissant |
 | Parma Magica | Herbam | 30 | 5 | 3 | 38 |---|
-| Penetration | Vim | 5 | 0 | 1 | 5 |---|
+| Penetration | Vim | 5 | 10 | 2 | 15 |---|
 | Concentration | Trees | 5 | 0 | 1 | 5 |---|
 | Gothic | Initiations | 5 | 0 | 1 | 5 |---|
 | House Bjornaer Lore | Initiating Self | 50 | 0 | 4 | 50 |---|
@@ -74,7 +74,7 @@
 | Latin | Hermetic | 50 | 0 | 4 | 50 |---|
 | Hermetic Code | Scrying | 11 | 0 | 1 | 11 |---|
 | Montpellier Lore | Intrigues | 0 | 7 | 1 | 7 |---|
-| Lunar Possession | --- | 0 | 10 | 1 | 10 | Penetration |
+| Lunar Possession | --- | 0 | 15 | 2 | 15 | Penetration, Fast |
 
 ###  Arts
 
@@ -210,4 +210,4 @@ Lab totals:
 * 1204: Reading "Black Heart of the Silver Tree" (not really); Teaching Magic Theory to another scribe (2 Guile); Remy carefully copies 11/18 "Black Heart of the Silver Tree", Reading "Alfredo le vert's journey" (not really); Enchant "Hourglass of Maturity" w/ experiment (2 He); Remy carefully copies 17/17 "Alfredo le vert's journey", Reading "Alfredo le vert's journey" (not really); Enchant "Hourglass of Maturity" w/ experiment (2 He); Remy carefully copies 17/17 "Alfredo le vert's journey", Reading "Black Heart of the Silver Tree " (not really); Enchant "Hourglass of Maturity" w/ experiment (2 He); Remy carefully copies 18/18 "Black Heart of the Silver Tree "
 * 1205: Reading "The Source of life" (13 Cr), Reading "Black heart of the silver tree" (14 He), Reading "The Source of life" (13 Cr), Reading "Black heart of the silver tree" (14 He)
 * 1206: Exploring the old tomb (Lunar Possesion 5, Parma Magica 3), Being taught Guile (Guile 12), Being taught Guile (Guile 12), Being taught Guile (Guile 12)
-* 1207: Being taught Guile (Guile 12)
+* 1207: Being taught Guile (Guile 12), Attending the Tribunal and moving to Ireland (Lunar Possession 5, Penetration 10)
