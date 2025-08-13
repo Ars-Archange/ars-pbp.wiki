@@ -83,7 +83,7 @@
 | Area Lore: Normandy Tribunal | Covenants | 5 | - | 1 | - | - |
 | Area Lore: Provencal Tribunal | Covenants | 5 | - | 1 | - | - |
 | Area Lore: Rhine Tribunal | Covenants | 5 | - | 1 | - | - |
-| Artes Liberales | Rituals | 5 | - | 1 | - | - |
+| Artes Liberales | Rituals | 5 | 12 | 2 | 17 | Latin, Ogham |
 | Athletics | Running | 5 | - | 1 | - | - |
 | Awareness | Searching | 5 | - | 1 | - | - |
 | Brawl | Dagger | 5 | - | 1 | - | - |
@@ -369,6 +369,10 @@ Gaius is decidedly non-Hibernian when it comes to stockpiling vis: he maintains 
 Claimed 4 Creo or Terram Vis Summer 1207 for Savaric Casting CrTe 20 River Tower.
 
 W.I.P.
+
+***
+
+
 
 ### Advancement Log
 
