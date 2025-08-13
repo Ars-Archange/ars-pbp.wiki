@@ -366,7 +366,16 @@ W.I.P.
 
 Gaius is decidedly non-Hibernian when it comes to stockpiling vis: he maintains secret stores. This is not being wasteful, or greedy, in his opinion it is simply a matter that his future research will likely be vis intensive. 
 
+Claimed 4 Creo or Terram Vis Summer 1207 for Savaric Casting CrTe 20 River Tower.
+
 W.I.P.
+
+### Advancement Log
+
+- Summer 1207 - Learning Artes Liberales / Ogham from Elder Blays SQ 12, Artes Liberales 5 to 17 XP
+- Autumn 1207 - Setting Up Lab Exposure MT 2 XP (3 after Affinity)
+- Winter 1207 - Setting Up Lab Exposure MT 2 XP (3 after Affinity)
+
 
 https://github-wiki-see.page/m/Ars-Archange/ars-pbp/wiki_index 
 
