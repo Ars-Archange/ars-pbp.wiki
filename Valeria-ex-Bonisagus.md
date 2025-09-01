@@ -3,7 +3,7 @@ Apprentice of [[Bartomeus ex Bonisagus|bartomeus sheet]]
 
 ![](https://i.ibb.co/thL1H7j/Alessandra.jpg)
 
-Characteristics : Int +2 (-3), Per +1 (-3), Com -1 (-3), Pre +1 (-3), Sta 0 (-3), Str 0 (-3), Dex +2 (-3), Qik 0 (-3)
+Characteristics : Int +2 (-2), Per +1 (-2), Com -1 (-2), Pre +1 (-2), Sta 0 (-2), Str 0 (-2), Dex +2 (-2), Qik 0 (-2)
 
 Personality Traits : Curious +2, Brave +2
 
@@ -21,7 +21,7 @@ Size: -2
 
 * Apprentice (0)
 * the Gift (0)
-* Future house virtue - Puissant Magic Theory - Progress 4 / 10 seasons with parens 
+* Future house virtue - Puissant Magic Theory - Progress 6 / 10 seasons with parens 
 * Flawless Magic (+3)
 * Mutantum Magic (+1)
 * Apt Student (+1)
