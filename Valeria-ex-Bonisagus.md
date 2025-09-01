@@ -7,11 +7,11 @@ Characteristics : Int +2 (-3), Per +1 (-3), Com -1 (-3), Pre +1 (-3), Sta 0 (-3)
 
 Personality Traits : Curious +2, Brave +2
 
-Age : 9
+Age : 10
 
 Born : 1197
 
-Last Updated : Winter 1206
+Last Updated : Summer 1207
 
 Confidence : 1 (5)  
 
