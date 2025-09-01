@@ -7,13 +7,13 @@ Characteristics : Int +2 (-3), Per +1 (-3), Com -1 (-3), Pre +1 (-3), Sta 0 (-3)
 
 Personality Traits : Curious +2, Brave +2
 
-Age : 8
+Age : 9
 
 Born : 1197
 
-Last Updated : Spring 1205
+Last Updated : Winter 1206
 
-Confidence : 1 (4)  
+Confidence : 1 (5)  
 
 Size: -2
 
@@ -21,7 +21,7 @@ Size: -2
 
 * Apprentice (0)
 * the Gift (0)
-* Future house virtue - Puissant Magic Theory - Progress 2 / 10 seasons with parens 
+* Future house virtue - Puissant Magic Theory - Progress 4 / 10 seasons with parens 
 * Flawless Magic (+3)
 * Mutantum Magic (+1)
 * Apt Student (+1)
@@ -48,7 +48,7 @@ Size: -2
 | Latin | Hermetic | 75 | - | 5 | 75 | - |
 | Stealth | sneaking out | 15 | - | 2 | 15|---|
 | Artes Liberales | ceremonial magic | 0 | 29 | 2 | 29 |---|
-| Magic Theory | spells | 0 | 17 | 2 | 17 |---|
+| Magic Theory | spells | 0 | 21 | 2 | 21 |---|
 |---|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
@@ -59,16 +59,16 @@ Size: -2
 
 | Ability | Start XP | Game XP | Score | XP | Comment |
 |---|---|---|---|---|---|
-| Creo | 0 | 0 | 0 | 0 | - |
+| Creo | 0 | 14 | 4 | 14 | - |
 | Intellego | 0 | 14 | 4 | 14 | - |
 | Muto | 0 | 0 | 0 | 0 | - |
 | Perdo | 0 | 0 | 0 | 0 | - |
 | Rego | 0 | 0 | 0 | 0 | - |
-| Animal | 0 | 0 | 0 | 0 | - |
-| Aquam | 0 | 0 | 0 | 0 | - |
+| Animal | 0 | 13 | 4 | 13 | - |
+| Aquam | 0 | 14 | 4 | 14 | - |
 | Auram | 0 | 0 | 0 | 0 | - |
 | Corpus | 0 | 0 | 0 | 0 | - |
-| Herbam | 0 | 0 | 0 | 0 | - |
+| Herbam | 0 | 14 | 4 | 14 | - |
 | Ignem | 0 | 0 | 0 | 0 | - |
 | Imaginem | 0 | 0 | 0 | 0 | - |
 | Mentem | 0 | 11 | 4 | 11 | - |
