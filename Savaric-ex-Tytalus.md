@@ -5,15 +5,15 @@
 
  Personality Traits : Brave +3, Loyal (Mistral) +3, Loyal (Diedne cause) +2, Secretive +1, Likes to Challenge authority +1
 
- Age : 36 (apparent 35) - longevity ritual -12
+ Age : 37 (apparent 35) - longevity ritual -12
 
  Born : 1168
 
- Last Updated : Summer 1205
+ Last Updated : Summer 1206
 
  Confidence : 2 (9)
 
- Warping : 2 (24.25)
+ Warping : 2 (25.25)
 
  Decrepitude: 0 (0)
 
@@ -53,14 +53,14 @@
 | Penetration | Rego | 15 | - | 2 | 15 | - |
 | Finesse | precision | - | 15 | 2 | 15 | - |
 | Concentration | spells | 5 | - | 1 | 5 | - |
-| Magic Theory | spells | 75 | 31 | 10 | 110 | - |
+| Magic Theory | spells | 75 | 39 | 6 | 114 | - |
 | Ride | familiar | 5 | - | 1 | 5 | - |
 | Swim | underwater | 5 | - | 1 | 5 | - |
 | Diedne Lore | experimental scripts | 5 | - | 1 | 5 | - |
 | Guile | lying to autority | 15 | - | 2 | 15 | - |
 | Folk Ken | magi | 15 | - | 2 | 15 | - |
 | Code of Hermes | loopholes | 5 | - | 1 | 5 | - |
-| Magic Lore | spirits | 5 | 11 | 2 | 16 | - |
+| Magic Lore | spirits | 5 | 11 | 5 | 16 | - |
 | Teaching | familiar | 0 | 2 | 0 | 2 | - |
 | Charm | first impressions | 0 | 5 | 1 | 5 | - |
 | Area Lore - Provence | - | 0 | 3 | 0 | 3 | - |
@@ -75,14 +75,14 @@
 | Perdo | - | - | - | - | - |
 | Rego | 78 | - | 12 | 78 | - |
 | Animal | - | - | - | - | - |
-| Aquam | 120 | 9 | 15 | 129 | Elemental Magic |
-| Auram | 120 | 9 | 15 | 129 | Elemental Magic |
+| Aquam | 120 | 12 | 15 | 132 | Elemental Magic |
+| Auram | 120 | 11 | 15 | 131 | Elemental Magic |
 | Corpus | - | 48 | 9 | 48 | - |
 | Herbam | - | - | - | - | - |
-| Ignem | 120 | 7 | 15 | 127 | Elemental Magic |
+| Ignem | 120 | 10 | 15 | 130 | Elemental Magic |
 | Imaginem | - | - | - | - | - |
 | Mentem | - | 15 | 5 | 15 | - |
-| Terram | 120 | 10 | 15 | 130 | Elemental Magic |
+| Terram | 120 | 12 | 15 | 132 | Elemental Magic |
 | Vim | 21 | - | 6 | 21 | - |
 
 ###  Spells
