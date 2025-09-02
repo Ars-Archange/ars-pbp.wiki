@@ -5,11 +5,11 @@
 
  Personality Traits : Brave +3, Loyal (Mistral) +3, Loyal (Diedne cause) +2, Secretive +1, Likes to Challenge authority +1
 
- Age : 37 (apparent 35) - longevity ritual -12
+ Age : 39 (apparent 35) - longevity ritual -12
 
  Born : 1168
 
- Last Updated : Summer 1206
+ Last Updated : Summer 1207
 
  Confidence : 2 (9)
 
@@ -64,6 +64,9 @@
 | Teaching | familiar | 0 | 2 | 0 | 2 | - |
 | Charm | first impressions | 0 | 5 | 1 | 5 | - |
 | Area Lore - Provence | - | 0 | 3 | 0 | 3 | - |
+| Leadership | magi | 0 | 5 | 1 | 5 | - |
+| Order of Hermes Lore | personalities | 0 | 5 | 1 | 5 | - |
+| SM - Wings of the Soaring Winds | - | 0 | 5 | 1 | 5 | Precise |
 
 ###  Arts
 
@@ -71,14 +74,14 @@
 |---|---|---|---|---|---|
 | Creo | 78 | - | 12 | 78 | - |
 | Intellego | 1 | 18 | 5 | 19 | - |
-| Muto | - | - | - | - | - |
-| Perdo | - | - | - | - | - |
+| Muto | - | 15 | 5 | 15 | - |
+| Perdo | - | 12 | 4 | 12 | - |
 | Rego | 78 | - | 12 | 78 | - |
 | Animal | - | - | - | - | - |
 | Aquam | 120 | 12 | 15 | 132 | Elemental Magic |
 | Auram | 120 | 11 | 15 | 131 | Elemental Magic |
 | Corpus | - | 48 | 9 | 48 | - |
-| Herbam | - | - | - | - | - |
+| Herbam | - | 14 | 4 | 14 | - |
 | Ignem | 120 | 10 | 15 | 130 | Elemental Magic |
 | Imaginem | - | - | - | - | - |
 | Mentem | - | 15 | 5 | 15 | - |
