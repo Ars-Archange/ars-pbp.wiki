@@ -53,7 +53,7 @@
 | Penetration | Rego | 15 | - | 2 | 15 | - |
 | Finesse | precision | - | 15 | 2 | 15 | - |
 | Concentration | spells | 5 | - | 1 | 5 | - |
-| Magic Theory | spells | 75 | 39 | 6 | 114 | - |
+| Magic Theory | spells | 75 | 41 | 6 | 116 | - |
 | Ride | familiar | 5 | - | 1 | 5 | - |
 | Swim | underwater | 5 | - | 1 | 5 | - |
 | Diedne Lore | experimental scripts | 5 | - | 1 | 5 | - |
@@ -138,16 +138,17 @@ Familiar Enchantments: None for the time being
 The laboratory was erected using Conjuring the river tower
 Aura: 5
 Size: +7
-Installed Virtues: 2
-Occupied size: +0
+Installed Virtues: 5
+Occupied size: +3
 Refinement: +2
 General Quality: +1
-Upkeep: +1
-Safety: +5
+Upkeep: +5
+Safety: +6
 Warping: 0
 Health: 0
-Aesthetics: +7
-Major Virtues: None
-Minor Virtues: Spacious
-Free Virtues and Flaws: Idyllic Surroundings, Familiar, Natural Environment - River, Greater Feature - Lofty Ceiling, Dedicated Building, Elevated, Superior Construction, Poorly insulated, Spacious, Mobile, Extensive Stores, Lesser Feature & Lesser Focus - Antechamber, Empty x2
+Aesthetics: +8
+Major Virtues: Greater Expansion
+Minor Virtues: Spacious, Extensive Stores, Lesser Feature - Antechamber
+Free Virtues and Flaws: Idyllic Surroundings, Familiar, Natural Environment - River, Greater Feature - Lofty Ceiling, Dedicated Building, Elevated, Superior Construction, Poorly insulated, Mobile, Empty x2
+Minor Flaws: Lesser Focus - Antechamber
 Specializations: Creo +2, Rego +1, Aquam +2, Auram +4, Experimentation +4
