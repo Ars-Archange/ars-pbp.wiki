@@ -9,7 +9,7 @@
 
  Born : 1168
 
- Last Updated : Summer 1207
+ Last Updated : Fall 1207
 
  Confidence : 2 (9)
 
@@ -53,7 +53,7 @@
 | Penetration | Rego | 15 | - | 2 | 15 | - |
 | Finesse | precision | - | 15 | 2 | 15 | - |
 | Concentration | spells | 5 | - | 1 | 5 | - |
-| Magic Theory | spells | 75 | 41 | 6 | 116 | - |
+| Magic Theory | spells | 75 | 43 | 6 | 118 | - |
 | Ride | familiar | 5 | - | 1 | 5 | - |
 | Swim | underwater | 5 | - | 1 | 5 | - |
 | Diedne Lore | experimental scripts | 5 | - | 1 | 5 | - |
@@ -105,7 +105,7 @@
 | Wings of the Soaring Wind | Cr(Re)Au | 30 | R:Touch, D:Conc, T:Ind | Major Side Effect: All within voice range feel cold. This doesn't actually change the temperature. |
 | Separating the salt from the sea | ReAq(Te) | 35 | R: Touch, D: Mom, T: Part | Extracts the salt from a base individual of water and teleports it at arcane connection range. How much salt is produced will depend on the water the caster touches. Off the coast of Provence, a typical individual of sea water contains about 1,4 ton of salt (which is worth 120 MP per ton). This spell may require a Finesse check for the quantity / dryness of the salt. (Base 25, +1 touch, +1 part, free requisite) |
 | A Flying Tower | ReTe | 35 | R: Touch, D: Sun, T: Str | [Discord link to description] (https://discord.com/channels/1162701816346181682/1174031614142058618/1247584601321246750) |
-| - | - | - | - | - |
+| Bubbly waters of the explorer | Mu(Re)Aq(Au) | 30 | R: Touch, D: Sun, T: Part | [Discord link to description](https://discord.com/channels/1162701816346181682/1174031614142058618/1413905975936684114) |
 | - | - | - | - | - |
 | - | - | - | - | - |
 | - | - | - | - | - |
