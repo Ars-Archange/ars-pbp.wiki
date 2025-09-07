@@ -121,8 +121,8 @@ Artes Liberales | Music | 2 | 22 |   | 22 |  
 Arcane   Abilities |   |   |   |   |   |  
 Faerie Lore | Regiones | 2 | 15 | 15 |   |  
 Magic Lore | Regiones | 2 | 15 | 15 |   |  
-Magic Theory | Auram | 4 | 65 |   | 65 |  
-Finesse | Auram | 1 | 10 | 10 |   |  
+Magic Theory | Auram | 4 | 67 |   | 67 |  
+Finesse | Auram | 2 | 15 | 15 |   |  
 Penetration | Auram | 3 | 30 | 30 |   |  
   |   |   |   |   |   |  
 Supernatural Abilities |   |   |   |   |   |  
