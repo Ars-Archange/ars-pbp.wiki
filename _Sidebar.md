@@ -1,6 +1,6 @@
 * [Home](https://github.com/Ars-Archange/ars-pbp/wiki)
 * [[homebrew]]
-* [[Elk's Run]]
+* [[[Elk's Run]](https://github.com/Ars-Archange/ars-pbp/wiki/elk-run)]
     * [[Covenant Library|Covenant-Library-‐-Elk's-run]] 
 * [[Cantu Arborum|Covenant]]
     * [[Covenant Library|covenant library‐Cantus]] 
