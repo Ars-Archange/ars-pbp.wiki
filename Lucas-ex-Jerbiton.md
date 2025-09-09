@@ -58,15 +58,17 @@ Diedne Lore | History | 5 | 13 | 2 | 18 | --
 Artes Liberales| Music | 5 | 14 | 2 | 19 | Alphabets: Latin, Ogham
 Latin | Hermetic | 50 | - | 4 | - | -
 Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
-Faerie Lore | Montpellier | 5 | 2 | 1 | 7 | --
-Magic Lore | Tales & Legends | 5 | 2 | 1 | 7 | --
+Organisation Lore (Order of Hermes) | Tribunals | -- | 5 | 1 | 5 | --
+Faerie Lore | Montpellier | 5 | 4 | 1 | 9 | --
+Magic Lore | Tales & Legends | 5 | 4 | 1 | 9 | --
 Finesse | Imagonem | 30 | -- | 3 | -- | --
 Magic Theory | Spells | 50 | 26 | 5 | 76 | --
 Parma Magica | Mentem | 15 | -- | 2 | -- | --
 Penetration | Mentem | 5 | -- | 1 | -- | --
-Gaelic | Druidic | -- | 14 | 1 | 14 | --
+Gaelic | Druidic | -- | 15 | 2 | 15 | --
 Brythonic | Welsh | -- | 50 | 4 | 50 | --
 Area Lore (Wales) | Villages | -- | 20 | 2 | 20 | --
+Area Lore (Hibernia) | Elk’s Run | -- | 5 | 1 | 5 | --
 Organisation Lore (Druidic Remnants) | Wales | -- | 5 | 1 | 5 | --
 Art of Memory | Performance material | -- | 5 | 1 | 5 | --
 Mastery (The Evil Eye) | Still | 5 | -- | 1 | -- | Still
