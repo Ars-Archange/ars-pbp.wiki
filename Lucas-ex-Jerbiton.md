@@ -7,7 +7,7 @@
 <p>Last Updated : Winter 1207</p>
 <p>Warping Points : 31 (11 years since gauntlet pre-play, 9 years under a longevity ritual)</p>
 <p>Warping Score : 3</p>
-<p>Confidence : 3 (3)</p>
+<p>Confidence : 5 (5)</p>
 
 ![image](https://github.com/user-attachments/assets/637b6e84-49ba-46b3-a768-e6f43c2e21ce)
 
