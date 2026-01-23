@@ -60,10 +60,10 @@ Latin | Hermetic | 50 | - | 4 | - | -
 Code of Hermes | Mundanes | 5 | -- | 1 | -- | --
 Organisation Lore (Order of Hermes) | Tribunals | -- | 5 | 1 | 5 | --
 Faerie Lore | Montpellier | 5 | 4 | 1 | 9 | --
-Magic Lore | Tales & Legends | 5 | 4 | 1 | 9 | --
+Magic Lore | Tales & Legends | 5 | 10 | 2 | 15 | --
 Finesse | Imagonem | 30 | -- | 3 | -- | --
 Magic Theory | Spells | 50 | 26 | 5 | 76 | --
-Parma Magica | Mentem | 15 | -- | 2 | -- | --
+Parma Magica | Mentem | 15 | 2 | 2 | 17 | --
 Penetration | Mentem | 5 | -- | 1 | -- | --
 Gaelic | Druidic | -- | 15 | 2 | 15 | --
 Brythonic | Welsh | -- | 50 | 4 | 50 | --
