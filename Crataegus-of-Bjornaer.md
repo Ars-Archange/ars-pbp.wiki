@@ -55,7 +55,7 @@
 
 |Ability|Speciality|Start XP|Game XP|Score|XP|Comment|
 |---|---|---|---|---|---|---|
-| Magic Theory | Inventing Spells | 50 | 0 | 4+2 | 50 | Puissant |
+| Magic Theory | Inventing Spells | 50 | 4 | 4+2 | 54 | Puissant |
 | Parma Magica | Herbam | 30 | 5 | 3 | 38 |---|
 | Penetration | Vim | 5 | 10 | 2 | 15 |---|
 | Concentration | Trees | 5 | 0 | 1 | 5 |---|
@@ -210,4 +210,4 @@ Lab totals:
 * 1204: Reading "Black Heart of the Silver Tree" (not really); Teaching Magic Theory to another scribe (2 Guile); Remy carefully copies 11/18 "Black Heart of the Silver Tree", Reading "Alfredo le vert's journey" (not really); Enchant "Hourglass of Maturity" w/ experiment (2 He); Remy carefully copies 17/17 "Alfredo le vert's journey", Reading "Alfredo le vert's journey" (not really); Enchant "Hourglass of Maturity" w/ experiment (2 He); Remy carefully copies 17/17 "Alfredo le vert's journey", Reading "Black Heart of the Silver Tree " (not really); Enchant "Hourglass of Maturity" w/ experiment (2 He); Remy carefully copies 18/18 "Black Heart of the Silver Tree "
 * 1205: Reading "The Source of life" (13 Cr), Reading "Black heart of the silver tree" (14 He), Reading "The Source of life" (13 Cr), Reading "Black heart of the silver tree" (14 He)
 * 1206: Exploring the old tomb (Lunar Possesion 5, Parma Magica 3), Being taught Guile (Guile 12), Being taught Guile (Guile 12), Being taught Guile (Guile 12)
-* 1207: Being taught Guile (Guile 12), Attending the Tribunal and moving to Ireland (Lunar Possession 5, Penetration 10)
+* 1207: Being taught Guile (Guile 12), Attending the Tribunal and moving to Ireland (Lunar Possession 5, Penetration 10), Setting up his laboratory (Magic Theory 2), Setting up his laboratory (Magic Theory 2)
