@@ -97,14 +97,14 @@ Abilities | Specialty | Score | XP | Pre-Game | Game XP | Comments
 Total |   |   | 423 | 370 | 0 |  
 General Abilities |   |   |   |   |   |  
 Area Lore (Occitan) | Montpelier | 2 | 15 | 15 |   |  
-Area Lore (Local Area) | Local Forest | 2 | 27 | 15 | 4 |  
+Area Lore (Local Area) | Local Forest | 3 | 33 | 15 | 10 |  
 Athletics | Jumping | 3 | 30 | 30 |   |  
 Awareness | At Night | 4+2 | 50 | 50 |   |  
 Brawl | Claws | 4 | 72 | 30 | 20 |  
 Guile | Bragging | 2 | 15 | 15 |   |  
 Hunt | Mice | 4 | 75 | 50 | 5 |   |  
 Leadership | Intimidation | 4 | 50 | 50 |   |  
-Stealth | Stalking | 4 | 65 | 50 | 8 |
+Stealth | Stalking | 4 | 71 | 50 | 14 |
   |   |   |   |   |   |  
 Arcane   Abilities |   |   |   |   |   |  
 Faerie Lore |   |   | 0 |   |   |  
