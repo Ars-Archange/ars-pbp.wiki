@@ -9,4 +9,4 @@ Elk's run area
 
 [Covenant Finances](https://docs.google.com/spreadsheets/d/19MFBil4CoFkviwdC63d9aD7pgM__2aNE/edit?usp=sharing&ouid=117112240903156504313&rtpof=true&sd=true)
 
-[Elk Run's Charter]
+[Elk Run's Charter](https://github.com/Ars-Archange/ars-pbp/wiki/Elk-runs-charter)
