@@ -1,4 +1,5 @@
-Charter of the covenant of Elk’s Run
+# Charter of the covenant of Elk’s Run
+
 **Article I: The Charter**
 1. This Charter covers the conditions of Membership in the covenant of Elk’s Run, its Council, the rights and responsibilities of its magi and its covenfolk, and the resources of the covenant.
 2. General principles should be enshrined in the Charter, and day-to-day decisions left to the Council. The Charter restricts the decisions its Council may take.
