@@ -60,5 +60,3 @@
 
 **History:**
 Spring 1208: Initial Version of the Charter Adopted
-
-**Council Decisions:**
