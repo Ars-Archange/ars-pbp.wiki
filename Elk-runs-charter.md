@@ -57,3 +57,8 @@
 1. The Council may impose sanctions if it decides to censure a Member, Officer or covenfolk.
 1. Sanctions against Members may not include death, the loss of a familiar or a Talisman, or violate other hermetic rights guaranteed by Tribunals, but may include compensations in vis and time, formal apologies and other steps the Member must take.
 1. Expulsion as a result of censure can only be done with the unanimous agreement of all other Members.
+
+**History:**
+Spring 1208: Initial Version of the Charter Adopted
+
+**Council Decisions:**
