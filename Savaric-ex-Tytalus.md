@@ -9,9 +9,9 @@
 
  Born : 1168
 
- Last Updated : Fall 1207
+ Last Updated : Winter 1208
 
- Confidence : 2 (9)
+ Confidence : 2 (10)
 
  Warping : 2 (25.25)
 
@@ -63,10 +63,12 @@
 | Magic Lore | spirits | 5 | 11 | 5 | 16 | - |
 | Teaching | familiar | 0 | 2 | 0 | 2 | - |
 | Charm | first impressions | 0 | 5 | 1 | 5 | - |
-| Area Lore - Provence | - | 0 | 3 | 0 | 3 | - |
+| Area Lore - Provence | legends | 0 | 3 | 0 | 3 | - |
 | Leadership | magi | 0 | 5 | 1 | 5 | - |
 | Order of Hermes Lore | personalities | 0 | 5 | 1 | 5 | - |
 | SM - Wings of the Soaring Winds | - | 0 | 5 | 1 | 5 | Precise |
+| SM - Pilum of Fire | - | 0 | 3 | 0 | 3 | - |
+| Area Lore - Ireland | legends | 0 | 1 | 0 | 1 | - |
 
 ###  Arts
 
@@ -78,14 +80,14 @@
 | Perdo | - | 12 | 4 | 12 | - |
 | Rego | 78 | - | 12 | 78 | - |
 | Animal | - | - | - | - | - |
-| Aquam | 120 | 12 | 15 | 132 | Elemental Magic |
-| Auram | 120 | 11 | 15 | 131 | Elemental Magic |
+| Aquam | 120 | 17 | 16 | 137 | Elemental Magic |
+| Auram | 120 | 16 | 16 | 136 | Elemental Magic |
 | Corpus | - | 48 | 9 | 48 | - |
 | Herbam | - | 14 | 4 | 14 | - |
-| Ignem | 120 | 10 | 15 | 130 | Elemental Magic |
+| Ignem | 120 | 15 | 15 | 135 | Elemental Magic |
 | Imaginem | - | - | - | - | - |
 | Mentem | - | 15 | 5 | 15 | - |
-| Terram | 120 | 12 | 15 | 132 | Elemental Magic |
+| Terram | 120 | 17 | 16 | 137 | Elemental Magic |
 | Vim | 21 | - | 6 | 21 | - |
 
 ###  Spells
