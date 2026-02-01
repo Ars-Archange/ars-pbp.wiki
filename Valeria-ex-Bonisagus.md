@@ -7,11 +7,11 @@ Characteristics : Int +2 (-2), Per +1 (-2), Com -1 (-2), Pre +1 (-2), Sta 0 (-2)
 
 Personality Traits : Curious +2, Brave +2
 
-Age : 10
+Age : 11
 
 Born : 1197
 
-Last Updated : Summer 1207
+Last Updated : Fall 1207
 
 Confidence : 1 (5)  
 
@@ -67,7 +67,7 @@ Size: -2
 | Animal | 0 | 13 | 4 | 13 | - |
 | Aquam | 0 | 14 | 4 | 14 | - |
 | Auram | 0 | 0 | 0 | 0 | - |
-| Corpus | 0 | 28 | 7 | 28 | - |
+| Corpus | 0 | 42 | 8 | 42 | - |
 | Herbam | 0 | 14 | 4 | 14 | - |
 | Ignem | 0 | 0 | 0 | 0 | - |
 | Imaginem | 0 | 0 | 0 | 0 | - |
