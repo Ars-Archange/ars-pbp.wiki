@@ -1,5 +1,6 @@
 * [Home](https://github.com/Ars-Archange/ars-pbp/wiki)
 * [[homebrew]]
+* [Activity Log](https://docs.google.com/spreadsheets/d/1me0yQ_QdJCIPzj4kJ-UyZZV7AXDdyQcgy8DNwhAmtg4/edit?usp=sharing)
 * [Elk's Run](https://github.com/Ars-Archange/ars-pbp/wiki/elk-run)
     * [[Covenant Library|Covenant-Library-‐-Elk's-run]]
     * [Covenant Lab Text Library](https://github.com/Ars-Archange/ars-pbp/wiki/Elk-Run's-spell-library)
