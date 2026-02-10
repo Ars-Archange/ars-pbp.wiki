@@ -7,11 +7,11 @@ Characteristics : Int +2 (-2), Per +1 (-2), Com -1 (-2), Pre +1 (-2), Sta 0 (-2)
 
 Personality Traits : Curious +2, Brave +2
 
-Age : 11
+Age : 12
 
 Born : 1197
 
-Last Updated : Fall 1207
+Last Updated : Autumn 1208
 
 Confidence : 1 (5)  
 
@@ -48,7 +48,7 @@ Size: -2
 | Latin | Hermetic | 75 | - | 5 | 75 | - |
 | Stealth | sneaking out | 15 | - | 2 | 15|---|
 | Artes Liberales | ceremonial magic | 0 | 29 | 2 | 29 |---|
-| Magic Theory | spells | 0 | 21 | 2 | 21 |---|
+| Magic Theory | spells | 0 | 34 | 3 | 34 |---|
 |---|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
@@ -63,11 +63,11 @@ Size: -2
 | Intellego | 0 | 14 | 4 | 14 | - |
 | Muto | 0 | 0 | 0 | 0 | - |
 | Perdo | 0 | 0 | 0 | 0 | - |
-| Rego | 0 | 0 | 0 | 0 | - |
+| Rego | 0 | 36 | 8 | 36 | - |
 | Animal | 0 | 13 | 4 | 13 | - |
 | Aquam | 0 | 14 | 4 | 14 | - |
 | Auram | 0 | 0 | 0 | 0 | - |
-| Corpus | 0 | 42 | 8 | 42 | - |
+| Corpus | 0 | 53 | 9 | 53 | - |
 | Herbam | 0 | 14 | 4 | 14 | - |
 | Ignem | 0 | 0 | 0 | 0 | - |
 | Imaginem | 0 | 0 | 0 | 0 | - |
