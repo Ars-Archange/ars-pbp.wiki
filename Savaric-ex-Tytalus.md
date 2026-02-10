@@ -68,7 +68,8 @@
 | Order of Hermes Lore | personalities | 0 | 5 | 1 | 5 | - |
 | SM - Wings of the Soaring Winds | - | 0 | 5 | 1 | 5 | Precise |
 | SM - Pilum of Fire | - | 0 | 3 | 0 | 3 | - |
-| Area Lore - Ireland | legends | 0 | 1 | 0 | 1 | - |
+| Area Lore - Ireland | legends | 0 | 8 | 1 | 8 | - |
+| Gaelic | Irish | 0 | 42 | 3 | 42 | - |
 
 ###  Arts
 
